@@ -1,7 +1,7 @@
 {
   "$schema": "acsmcl-index-v1",
   "version": 1,
-  "updatedAt": "2026-12-14T13:43:49Z",
+  "updatedAt": "2026-12-14T13:51:47Z",
   "instances": [
     {
       "id": "jiwen-chicken-power",
@@ -1209,7 +1209,7 @@
       "pack": {
         "format": "manifest-v2",
         "sha512": "547c0676825484f930730bbe66d5bdd3429fb745db4e911422b0bf977c189b66eb21f7082d90bb2b8b742fb019d17d931632772e8825c56b3b6dab8ca3691137",
-        "versionId": "1.0.1"
+        "versionId": "1.0.2"
       },
       "files": [
         {
