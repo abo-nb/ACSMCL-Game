@@ -6,7 +6,7 @@ entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
 japaneseGlyphVariants:false
-fov:0.0
+fov:1.0
 fovEffectScale:1.0
 darknessEffectScale:1.0
 glintSpeed:0.5
@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["serilum_mod_translations","tacz_resources","vanilla","file/FreshAnimations_v1.11.1_1.20+.zip","vanillabackport:freshly_animated","mod_resources","file/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip","Simulated-Mods-zh_CN-3.0.0.zip","整合包补充汉化.zip","整合包全景图.zip","file/Super Simple 3D Dripstone.zip","file/3D Books 1.21-1.21.1.zip","file/Create Style Interface 1.21.zip","file/[Neoforge]_IE_Reimmersed_v1.1.zip","file/CreateSophBackpacks.zip","file/FA+Player-v1.1.zip","moonlight:merged_pack","探险者指南针结构汉化_v3.3.zip","模拟过山车汉化.zip","Large Meals修复资源包.zip","aeronauticshotairfix:hot_air_fix"]
+resourcePacks:["tacz_resources","vanilla","file/FreshAnimations_v1.11.1_1.20+.zip","vanillabackport:freshly_animated","mod_resources","file/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip","Simulated-Mods-zh_CN-3.0.0.zip","整合包补充汉化.zip","整合包全景图.zip","file/Super Simple 3D Dripstone.zip","file/3D Books 1.21-1.21.1.zip","file/Create Style Interface 1.21.zip","file/[Neoforge]_IE_Reimmersed_v1.1.zip","file/CreateSophBackpacks.zip","file/FA+Player-v1.1.zip","moonlight:merged_pack","探险者指南针结构汉化_v3.3.zip","模拟过山车汉化.zip","Large Meals修复资源包.zip","aeronauticshotairfix:hot_air_fix"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:zh_cn
@@ -332,7 +332,7 @@ key_key.createphantom.open_tunable_portable_ticker:key.keyboard.g
 key_key.unlockIME:key.keyboard.right.shift
 key_gui.xaero_pac_key_open_menu:key.keyboard.apostrophe
 soundCategory_master:1.0
-soundCategory_music:1.0
+soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0
 soundCategory_block:1.0

@@ -7501,13 +7501,13 @@
 				{
 					"name": "iron_view",
 					"parent": "views",
-					"pivot": [0, 11, 15.4375]
+					"pivot": [0, 11, 14.25]
 				},
 				{
 					"name": "refit_view",
 					"parent": "views",
 					"pivot": [24, 9, 0],
-					"rotation": [0, 90, 0]
+					"rotation": [0, 89.9, 0]
 				},
 				{
 					"name": "refit_muzzle_view",
