@@ -1,0 +1,285 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00adb38faf800d4b"
+	group: "761C5561B05165A9"
+	id: "00ADB38FAF800D4B"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4492F4AADDED942F"
+			tasks: [{
+				id: "4C5A47B296769078"
+				item: { count: 1, id: "ratatouille_fried_delights:continuous_fryer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "473ED71269DA7E37"
+			tasks: [{
+				id: "71564B344BB897BF"
+				item: { count: 1, id: "ratatouille_fried_delights:drum_processor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["473ED71269DA7E37"]
+			id: "61941C029533CB90"
+			tasks: [{
+				id: "5D6C2B1EBC317838"
+				item: { count: 1, id: "ratatouille_fried_delights:no.42_concrete_mixing_pasta" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "5CD3AB1B04DE7864"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67691A51B949F30B"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D3A15E470F1FB86"
+				item: { count: 1, id: "ratatouille_fried_delights:burger" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "55B1D7D3D23EC23B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "094F4642EB4604DC"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "05EDBB306A077E2A"
+				item: { count: 1, id: "ratatouille_fried_delights:duo_chicken_bucket" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			id: "10B8EF98D8BF60B7"
+			tasks: [{
+				id: "2F64EBB7BC1EB30A"
+				item: { count: 1, id: "ratatouille_fried_delights:boxed_chicken_nuggets" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "4165A4342667FDAA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62263D35E7B4D7FE"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60005BB3770869F8"
+				item: { count: 1, id: "ratatouille_fried_delights:boxed_fries" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "519AB342524A86A5"
+			tasks: [{
+				id: "53D7B3BFFEE7077F"
+				item: { count: 1, id: "ratatouille_fried_delights:onion_rings" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "60E33E076130225D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E84604D578A785A"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2B3F336936EE06E0"
+				item: { count: 1, id: "ratatouille_fried_delights:hot_dog" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "4BB7B6F35F5CF979"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C561470AB494C4B"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "761583DAAE276BBD"
+				item: { count: 1, id: "ratatouille_fried_delights:original_chicken_drumstick" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "3CFC14A663791A7E"
+			tasks: [{
+				id: "3026C101E9731364"
+				item: { count: 1, id: "ratatouille_fried_delights:french_fries" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "440399BC03859D75"
+			tasks: [{
+				id: "38AB60F3077BA7B8"
+				item: { count: 1, id: "ratatouille_fried_delights:original_chicken_keel" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "3713C00EA652E9DC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BE66FF52A1A2460"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "550EC362192CFA71"
+				item: { count: 1, id: "ratatouille_fried_delights:chicken_nuggets" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "53EEF30B3B09BABE"
+			tasks: [{
+				id: "4D1A3998C4493BDE"
+				item: { count: 1, id: "ratatouille_fried_delights:fillet_o_fish" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "402E71D5C54C82F6"
+			tasks: [{
+				id: "74AAF61E1BC588F3"
+				item: { count: 1, id: "ratatouille_fried_delights:fried_apple_pie" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			id: "464C9F27809CCFFF"
+			tasks: [{
+				id: "0679E6ED65071FC7"
+				item: { count: 1, id: "ratatouille_fried_delights:apple_slices" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			id: "1C697F0FB437B0B4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3477D3B958CCFA90"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2EC46E8D9139BEAF"
+				item: { count: 1, id: "ratatouille_fried_delights:hotcake_meal" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "35358078CDA53AD1"
+			tasks: [{
+				id: "5495C4261ABD1718"
+				item: { count: 1, id: "ratatouille_fried_delights:ketchup_dip_cup" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "18D088A17636060C"
+			tasks: [{
+				id: "4883713480CB230A"
+				item: { count: 1, id: "ratatouille_fried_delights:honey_dip_cup" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			id: "10B9248B5AF91C4D"
+			tasks: [{
+				id: "79490F602F3F588C"
+				item: { count: 1, id: "ratatouille_fried_delights:tartar_dip_cup" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "7BBDE44D1F20A668"
+			tasks: [{
+				id: "4A2C5ADC757DCD2E"
+				item: { count: 1, id: "ratatouille_fried_delights:fried_donut" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "333E8F92EA1D38BC"
+			tasks: [{
+				id: "70A51DE4D7E5A391"
+				item: { count: 1, id: "ratatouille_fried_delights:vanilla_cone" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "70E04F0D7F4F55F8"
+			tasks: [{
+				id: "13C0EAA32D9BBC2F"
+				item: { count: 1, id: "ratatouille_fried_delights:cola" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+	]
+}

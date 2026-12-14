@@ -1,0 +1,225 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "321c489074017d9e"
+	group: "0194D799786DF170"
+	id: "321C489074017D9E"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "56B0B89FF744A90C"
+			tasks: [{
+				id: "3A7B52AB38E9F847"
+				item: { count: 1, id: "northstar:telescope" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "7A759F90E856C82E"
+			tasks: [{
+				id: "509569241831ACA5"
+				item: { count: 1, id: "northstar:astronomy_table" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "736517E8D7311B92"
+			tasks: [{
+				id: "2C98817D841541B0"
+				item: { count: 1, id: "northstar:oxygen_filler" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "403E7D0790084687"
+			tasks: [{
+				id: "1FF99F8C5AE66AC9"
+				item: { count: 1, id: "northstar:oxygen_sealer" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "0521F5DC6AEF79CB"
+			tasks: [{
+				id: "5DA2F9CE59E58E45"
+				item: { count: 1, id: "northstar:iron_space_suit_chestpiece" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			id: "18EF64341EAEBAED"
+			tasks: [{
+				id: "4E624A35346FE417"
+				item: { count: 1, id: "northstar:electrolysis_machine" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "75E62F3D33E783E1"
+			tasks: [{
+				id: "7C99196CDA9761DE"
+				item: { count: 1, id: "northstar:temperature_regulator" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "1CA78FB29A843563"
+			tasks: [{
+				id: "1C4F1E04F6A96692"
+				item: { count: 1, id: "northstar:ice_box" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "173F94B4BC328845"
+			tasks: [{
+				fluid: {
+					amount: 100
+					id: "northstar:liquid_hydrogen"
+				}
+				id: "02F903E708443281"
+				type: "fluid"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "20A0237D0197812C"
+			tasks: [{
+				fluid: {
+					amount: 100
+					id: "northstar:biofuel"
+				}
+				id: "0A1214ABAAFEDAE9"
+				type: "fluid"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "0891A61BD4212517"
+			tasks: [{
+				fluid: {
+					amount: 100
+					id: "northstar:hydrocarbon"
+				}
+				id: "639F9617D232D647"
+				type: "fluid"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "051A365CD9A38E38"
+			tasks: [{
+				fluid: {
+					amount: 100
+					id: "northstar:methane"
+				}
+				id: "3FEC4DD637DD7C4A"
+				type: "fluid"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "37A9CCCA52BF41EE"
+			tasks: [{
+				id: "25301BB161E0E0A9"
+				item: { count: 1, id: "northstar:titanium_space_door" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "31BE83936C2FB02B"
+			tasks: [{
+				id: "5B28A310FDB2B414"
+				item: { count: 1, id: "northstar:rocket_station" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "4AD261422974CE0F"
+			tasks: [{
+				id: "21E936D0D47B7E3E"
+				item: { count: 1, id: "northstar:rocket_thruster" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["162EBA2209AC1B82"]
+			id: "43F719AC442B78B8"
+			tasks: [{
+				id: "68FE48E2807E7DB2"
+				item: { count: 1, id: "northstar:interplanetary_navigator" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "2C26F5E237A16BF1"
+			tasks: [{
+				id: "57012BC771DB3170"
+				item: { count: 1, id: "northstar:rocket_controls" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "01D94228A0BF0721"
+			tasks: [{
+				id: "6364023807916E1D"
+				item: { count: 1, id: "northstar:auto_lander" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			id: "162EBA2209AC1B82"
+			tasks: [{
+				id: "6413D8649DE3E2B2"
+				item: { count: 1, id: "northstar:lunar_sapphire_shard" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "1BC209304A2F8BEA"
+			tasks: [{
+				id: "0FB0FE0C01CECDA3"
+				item: { count: 1, id: "northstar:combustion_engine" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+	]
+}

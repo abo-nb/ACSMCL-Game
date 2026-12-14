@@ -1,0 +1,257 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "447bc0fc4753a2a3"
+	group: "4657D864596C2199"
+	id: "447BC0FC4753A2A3"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependent_lines: true
+			id: "00352E4BDB2DE163"
+			size: 1.5d
+			tasks: [{
+				id: "7EC47C296965B902"
+				item: { count: 1, id: "corn_delight:corn" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "628CEF26851D38EB"
+			tasks: [{
+				id: "4F5B4D9B6DA6BF79"
+				item: { count: 1, id: "corn_delight:corn_seeds" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "420B596FBF146716"
+			tasks: [{
+				id: "47B05BBA561175CD"
+				item: { count: 1, id: "corn_delight:grilled_corn" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "750E1B7D5F00DD46"
+			tasks: [{
+				id: "43DDF4073B33A4A9"
+				item: { count: 1, id: "corn_delight:boiled_corn" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["628CEF26851D38EB"]
+			id: "0BA872EE76311E9A"
+			tasks: [{
+				id: "1D88E06F759B1BB8"
+				item: { count: 1, id: "corn_delight:popcorn" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0BA872EE76311E9A"]
+			id: "626E3DAAF35D6343"
+			tasks: [{
+				id: "49048DA881CD7161"
+				item: { count: 1, id: "corn_delight:caramel_popcorn" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0BA872EE76311E9A"]
+			id: "33726161011C5B7A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2191FE816A382436"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "054AF4613FF92849"
+				item: { count: 1, id: "corn_delight:popcorn_box" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "17F4B235094CDD90"
+			tasks: [{
+				id: "4CAA009CCD93EC36"
+				item: { count: 1, id: "corn_delight:creamy_corn_drink" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "04E37168D3BDF303"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24B78DEC595467BD"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B794A85AB9619ED"
+				item: { count: 1, id: "corn_delight:nachos_block" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["628CEF26851D38EB"]
+			id: "5D15745F218BBCDA"
+			tasks: [{
+				id: "492F5345D8AAC778"
+				item: { count: 1, id: "corn_delight:creamed_corn" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "5A1A802437EC432B"
+			tasks: [{
+				id: "5D07702E3E56A4D9"
+				item: { count: 1, id: "corn_delight:cornbread_batter" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A1A802437EC432B"]
+			id: "70FC35F026CA3D70"
+			tasks: [{
+				id: "4BCD1246373E2FF9"
+				item: { count: 1, id: "corn_delight:cornbread" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5A1A802437EC432B"]
+			id: "112EC4006F9F83BA"
+			tasks: [{
+				id: "43356C3E3A877A92"
+				item: { count: 1, id: "corn_delight:corn_dog" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5A1A802437EC432B"]
+			id: "6D0B0E7A2D8526AD"
+			tasks: [{
+				id: "078AB0C4C245CEA5"
+				item: { count: 1, id: "corn_delight:classic_corn_dog" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "5CC01916A939E72E"
+			tasks: [{
+				id: "37E9A5B614EB68F9"
+				item: { count: 1, id: "corn_delight:tortilla" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5CC01916A939E72E"]
+			id: "2D4639BFF900403C"
+			tasks: [{
+				id: "1F8306F70F74F0D5"
+				item: { count: 1, id: "corn_delight:tortilla_chip" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "6BA264E08E268393"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22C85BD95D302D13"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6F0F1ED1876B8D65"
+				item: { count: 1, id: "corn_delight:taco" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "7BE8085398B0C1BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09F5D4F79CBD3D7F"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "495E3F95816346ED"
+				item: { count: 1, id: "corn_delight:cornbread_stuffing" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "08AE705D34A49DD3"
+			tasks: [{
+				id: "0F380A4EFFF4D3F5"
+				item: { count: 1, id: "corn_delight:corn_popsicle" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["00352E4BDB2DE163"]
+			id: "39FBDB3674433FA4"
+			tasks: [{
+				id: "0150AEB7DA4EC57E"
+				item: { count: 1, id: "corn_delight:cob_pipe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+}

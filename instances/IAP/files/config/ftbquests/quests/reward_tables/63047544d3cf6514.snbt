@@ -1,0 +1,39 @@
+{
+	id: "63047544D3CF6514"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 4
+			id: "2A563C877220690C"
+			item: {
+				count: 1
+				id: "offroad:small_tire"
+			}
+		}
+		{
+			count: 4
+			id: "7017656CB3849FD3"
+			item: {
+				count: 1
+				id: "offroad:tire"
+			}
+		}
+		{
+			count: 4
+			id: "42A3A41FF3B7AD12"
+			item: {
+				count: 1
+				id: "offroad:large_tire"
+			}
+		}
+		{
+			count: 4
+			id: "3ACDAF3BC1959D9C"
+			item: {
+				count: 1
+				id: "offroad:monstrous_tire"
+			}
+		}
+	]
+}

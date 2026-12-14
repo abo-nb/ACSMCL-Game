@@ -1,0 +1,17 @@
+{
+  "tcpEnabled": false,
+  "bindAddress": "127.0.0.1",
+  "port": 9092,
+  "autoIncrementPort": true,
+  "maxPortAttempts": 16,
+  "allowRemote": false,
+  "databasePathOverride": "",
+  "accounts": {
+    "adminUser": "todo_admin",
+    "adminPassword": "vmIc_7Zyv5MP0J5HZWhpdYB5YDwA-Ysh",
+    "readonlyUser": "todo_readonly",
+    "readonlyPassword": "J0oAB_P6LDvs8T0L7UhFRyJ3jyCtMQpQ",
+    "readwriteUser": "todo_readwrite",
+    "readwritePassword": "dcnMh_iApJXswHheSQt_dsCWh_J3QS-k"
+  }
+}

@@ -1,0 +1,6 @@
+[wheel]
+	#Copycat wheel configuration
+	#Rolling resistance coefficient
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	roll = 0.1

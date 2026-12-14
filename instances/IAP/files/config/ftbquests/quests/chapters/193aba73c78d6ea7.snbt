@@ -1,0 +1,52 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "193aba73c78d6ea7"
+	group: "0194D799786DF170"
+	id: "193ABA73C78D6EA7"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6C808FD5B7BD5B29"
+			tasks: [{
+				id: "1EE28871692F6023"
+				item: { count: 1, id: "createphantom:phantomport" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "155714464AAA6A80"
+			tasks: [{
+				id: "7E1FD70719245AC9"
+				item: { count: 1, id: "createphantom:mini_phantom" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "2E59080286B75583"
+			tasks: [{
+				id: "7E2467785790A74E"
+				item: { count: 1, id: "createphantom:storage_channel_extension_card" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "670BA39C1415BC9D"
+			tasks: [{
+				id: "1CD5C15C9E994694"
+				item: { count: 1, id: "createphantom:tunable_portable_ticker" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+	]
+}

@@ -1,0 +1,1340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1fc34152dd0e9d82"
+	group: ""
+	id: "1FC34152DD0E9D82"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4916772EE87A5DD3"
+			tasks: [{
+				id: "4CE96238DE100F91"
+				item: { count: 1, id: "kaleidoscope_cookery:egg_fried_rice" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			id: "5354B863B743F733"
+			tasks: [{
+				id: "104A1CC17738F8C5"
+				item: { count: 1, id: "kaleidoscope_cookery:scramble_egg_with_tomatoes" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			id: "305761C5A61E2A58"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32C6E1D1AE86EF87"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6584B7041327DF88"
+				item: { count: 1, id: "kaleidoscope_cookery:braised_beef" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			id: "649E4B2A8D68A8F1"
+			tasks: [{
+				id: "2F6823B30CAB1A58"
+				item: { count: 1, id: "kaleidoscope_cookery:stir_fried_pork_with_peppers" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "6033713B0A89E796"
+			tasks: [{
+				id: "38BC2C4148810B63"
+				item: { count: 1, id: "kaleidoscope_cookery:sweet_and_sour_pork" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			id: "015037B3F0F689A5"
+			tasks: [{
+				id: "41ED5297AB8B26BE"
+				item: { count: 1, id: "kaleidoscope_cookery:fish_flavored_shredded_pork" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			id: "322DF976921929F9"
+			tasks: [{
+				id: "600155A4F02AD7B0"
+				item: { count: 1, id: "farmersdelight:cooked_rice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			id: "3CBAB8DFDA1909F4"
+			tasks: [{
+				id: "5B7F5AA138421162"
+				item: { count: 1, id: "kaleidoscope_cookery:pork_bone_soup" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			id: "739D34CB01600D13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A534681516D7BCC"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2C9DF3EB076A104C"
+				item: { count: 1, id: "kaleidoscope_cookery:seafood_miso_soup" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			id: "3AA8B2852573E215"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49ED97EEB1D9E01A"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C8DDCCB0BFBAAB0"
+				item: { count: 1, id: "kaleidoscope_cookery:fearsome_thick_soup" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			id: "0A712066A917A9A2"
+			tasks: [{
+				id: "246B96926EBDA8DA"
+				item: { count: 1, id: "kaleidoscope_cookery:lamb_and_radish_soup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "13957CAFA34F077F"
+			tasks: [{
+				id: "2C18459E8AADDD91"
+				item: { count: 1, id: "kaleidoscope_cookery:braised_beef_with_potatoes" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "1FE00D919E735DF5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A45FFA8C98D88B0"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "701E00C5628B4687"
+				item: { count: 1, id: "kaleidoscope_cookery:wild_mushroom_rabbit_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "7664BC6AC7049B70"
+			tasks: [{
+				id: "005F4B9988A7523F"
+				item: { count: 1, id: "kaleidoscope_cookery:dark_cuisine" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			id: "37B4049AD327E4EA"
+			tasks: [{
+				id: "7AE23D29691264B1"
+				item: { count: 1, id: "kaleidoscope_cookery:suspicious_stir_fry" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			id: "48EC4DD32FC8967E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "708667889CEF705E"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6182EFB1465F70C1"
+				item: { count: 1, id: "kaleidoscope_cookery:slime_ball_meal" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			id: "38DD2C3671D45121"
+			tasks: [{
+				id: "07DDC30B1EB53421"
+				item: { count: 1, id: "kaleidoscope_cookery:fondant_pie" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 7.0d
+		}
+		{
+			id: "362BFA7302E4BB75"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "100F60248992D0C6"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1DB5FD20D4E71F94"
+				item: { count: 1, id: "kaleidoscope_cookery:dongpo_pork" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			id: "1014A2B6A45215D9"
+			tasks: [{
+				id: "49AEFB46E4F562AC"
+				item: { count: 1, id: "kaleidoscope_cookery:fondant_spider_eye" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			id: "2080B500D44C1C72"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A887F0822F6BED3"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E2497FC128077E9"
+				item: { count: 1, id: "kaleidoscope_cookery:chorus_fried_egg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "7531931F55D7E02F"
+			tasks: [{
+				id: "2BA9DAEC435DC93B"
+				item: { count: 1, id: "kaleidoscope_cookery:pufferfish_soup" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "78C3161A51B21C4C"
+			tasks: [{
+				id: "7F2E1EA492270978"
+				item: { count: 1, id: "kaleidoscope_cookery:borscht" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			id: "3B549AE07CEA6CF5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "524209114AC54706"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5930AEFAF90C176D"
+				item: { count: 1, id: "kaleidoscope_cookery:beef_meatball_soup" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			id: "4761C0A7450318B7"
+			tasks: [{
+				id: "06C1FDE1C2A42C95"
+				item: { count: 1, id: "kaleidoscope_cookery:chicken_and_mushroom_stew" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "46E3972B6CD06C3A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45988F0292470D40"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "62B70AFA17AE366F"
+				item: { count: 1, id: "kaleidoscope_cookery:beef_noodle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "754CA8CBF4E52781"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A3DCF74C92908BB"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "270E55523B0190FB"
+				item: { count: 1, id: "kaleidoscope_cookery:hui_noodle" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "0E1AF6B0E811CD02"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62AF574FFC86CA4F"
+				table_id: 8061827839504350054L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "4EDB6C8AA40816BE"
+				item: { count: 1, id: "kaleidoscope_cookery:golden_salad" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 10.0d
+		}
+		{
+			id: "5B01F02B75F2BE97"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DF7E349F7824D15"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4E6A24955489AFFB"
+				item: { count: 1, id: "kaleidoscope_cookery:spicy_chicken" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "42F99C7B03ACE2AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22F34F482F67F104"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "70B55B4DCBE6A560"
+				item: { count: 1, id: "kaleidoscope_cookery:pan_seared_knight_steak" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "33B2784B17B3B10F"
+			tasks: [{
+				id: "308F6639E5785A12"
+				item: { count: 1, id: "kaleidoscope_cookery:stargazy_pie" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			id: "534326EA37ECC8AA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7619DE813CEE2E2D"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1731E4A8DA962EEF"
+				item: { count: 1, id: "kaleidoscope_cookery:sweet_and_sour_ender_pearls" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 7.0d
+		}
+		{
+			id: "66D682B5B05D9522"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35DA4783768DAE5A"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "22D1D01E1F319E5F"
+				item: { count: 1, id: "kaleidoscope_cookery:crystal_lamb_chop" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			id: "5B70983C19A5C0CC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26D4A5D65FA009A8"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F3A42CF0F92C769"
+				item: { count: 1, id: "kaleidoscope_cookery:blaze_lamb_chop" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			id: "4459E31A2CF254FF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A26C296C5499350"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C1909E22219A92F"
+				item: { count: 1, id: "kaleidoscope_cookery:frost_lamb_chop" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			id: "1E107AAEE7F3A516"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D09B6AEF6155EC7"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3DDD4D34E867CCDA"
+				item: { count: 1, id: "kaleidoscope_cookery:nether_style_sashimi" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "3B91BC711F8A0651"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "549395DD3EFE83DF"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "766E98F328E13FE1"
+				item: { count: 1, id: "kaleidoscope_cookery:end_style_sashimi" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "3F960D7DEB3DC6DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1B1ADE160DED22CE"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "43C9C7F5F383B722"
+				item: { count: 1, id: "kaleidoscope_cookery:desert_style_sashimi" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "0B2D95583B0F97D9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2573F5A3D98EEEFF"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BED14B0D6C697F2"
+				item: { count: 1, id: "kaleidoscope_cookery:tundra_style_sashimi" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			id: "3BC46860EFBA0C36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49617126E4552F33"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B062BAF9EB6018C"
+				item: { count: 1, id: "kaleidoscope_cookery:cold_style_sashimi" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			id: "067D5E146428B82C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "020B37D9BF0623CB"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5A14401CD43F552E"
+				item: { count: 1, id: "kaleidoscope_cookery:shengjian_mantou" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "121E36A6BF8B50EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A94AF80C25459F3"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B5DF21B4C4A6B78"
+				item: { count: 1, id: "kaleidoscope_cookery:candied_potato" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			id: "30FE74A6344D8325"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50EAF45A4329083B"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4EB474851AA1E255"
+				item: { count: 1, id: "kaleidoscope_cookery:dough_drop_soup" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 9.0d
+		}
+		{
+			id: "68722A4AC56D5C3C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C482E6C35D50FB0"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B30D20E7AC572BC"
+				item: { count: 1, id: "kaleidoscope_cookery:stuffed_tiger_skin_pepper" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.0d
+		}
+		{
+			id: "4CE4EF630FB01270"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12A1BE7EE89E5B78"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "37D4E1044B6E9DE6"
+				item: { count: 1, id: "kaleidoscope_cookery:spicy_rabbit_head" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			id: "1BFC25046BF615A5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33A5D2F78C36A20C"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E63CBCEC5EFEA1D"
+				item: { count: 1, id: "kaleidoscope_cookery:four_joy_meatball_soup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "5B0B6419969CF441"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47A3DE8E94591E93"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6F31E676FF33D9AA"
+				item: { count: 1, id: "kaleidoscope_cookery:numbing_spicy_chicken" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			id: "389BE312834EA8F6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7AE54D4E8CCD6434"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EE94EBF37E4C2E0"
+				item: { count: 1, id: "kaleidoscope_cookery:fried_caterpillar" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "10C1B0D330FE87AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EE447A9829172F3"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6DDF1C5D7DE96FB3"
+				item: { count: 1, id: "kaleidoscope_cookery:fried_spring_roll" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			id: "1DCF820F7F9AAF19"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29A131A1204FDC21"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "547766424E9BD481"
+				item: { count: 1, id: "kaleidoscope_cookery:spicy_blood_stew" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			id: "54562A6F8493BA1E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1C7A40A961AA9E68"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "037890E2D1730D00"
+				item: { count: 1, id: "kaleidoscope_cookery:braised_pork_ribs" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			id: "528E755FF945E443"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11572397D769E401"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2D23D197DA43704F"
+				item: { count: 1, id: "kaleidoscope_cookery:cold_roasted_meat" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			id: "066278A7C1CE8532"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C423D01D8AD07DF"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "48F8321AD4ED687C"
+				item: { count: 1, id: "kaleidoscope_cookery:oil_splashed_fish" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			id: "126A23B2E3CDE91B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06CC37638FA325FA"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3855A225599D6EF9"
+				item: { count: 1, id: "kaleidoscope_cookery:cold_cut_ham_slices" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			id: "50ED078B6633AECF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0EFEA967BCF55524"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0F1A8D29A020B9A0"
+				item: { count: 1, id: "kaleidoscope_cookery:brown_mushroom_pot_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "46116ED1FA1623EF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7CAAEE5A097E70AE"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6646247E76073460"
+				item: { count: 1, id: "kaleidoscope_cookery:red_mushroom_pot_soup" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "7CBBEDF3E613961A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49CBEDBD81749BEF"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "524BA6AC470A34D1"
+				item: { count: 1, id: "kaleidoscope_cookery:warped_fungus_pot_soup" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "076AC3CD192CE154"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1E9FC6D0FAEDB0A0"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61D46599819AA0E1"
+				item: { count: 1, id: "kaleidoscope_cookery:crimson_fungus_pot_soup" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			id: "1416E9F60F06B09C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "278060690ADA7B56"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E3DC20304E55803"
+				item: { count: 1, id: "kaleidoscope_cookery:buddha_jumps_over_the_wall" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			id: "2A40373ADAC514AB"
+			tasks: [{
+				id: "3C64EBBD24F6B0C3"
+				item: { count: 1, id: "kaleidoscope_cookery:teapot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			id: "271CCB6228EBBACF"
+			tasks: [{
+				id: "0D05B4B2AE2A8665"
+				item: { count: 1, id: "kaleidoscope_cookery:trash_can" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			id: "6EE4744F7024CBF2"
+			tasks: [{
+				id: "569822E75463E4B3"
+				item: { count: 1, id: "kaleidoscope_cookery:qingtuan" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "6B2D628E6C914E01"
+			tasks: [{
+				id: "19C426BA31AD550E"
+				item: { count: 1, id: "kaleidoscope_cookery:bamboo_tube_rice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "09089841291534EA"
+			tasks: [{
+				id: "029AEB774B081B2E"
+				item: { count: 1, id: "kaleidoscope_cookery:zongzi" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			id: "1BB239DE848523D0"
+			tasks: [{
+				id: "2FBC4C89AF92A622"
+				item: { count: 1, id: "kaleidoscope_cookery:sticky_candy" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "7F3442D154A3866F"
+			tasks: [{
+				id: "03B94C6DE5A92096"
+				item: { count: 1, id: "kaleidoscope_cookery:sticky_rice_cake" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			id: "3D3B156338766F8F"
+			tasks: [{
+				id: "0DBC4AB734C6E0E3"
+				item: { count: 1, id: "kaleidoscope_cookery:berry_platter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 10.0d
+		}
+		{
+			id: "5328A42039724E36"
+			tasks: [{
+				id: "1A3553108FF99559"
+				item: { count: 1, id: "kaleidoscope_cookery:apple_platter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			id: "416FF47827AF0782"
+			tasks: [{
+				id: "14F6FD4A16B84E60"
+				item: { count: 1, id: "kaleidoscope_cookery:tomato_platter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			id: "01A6619692F41FE8"
+			tasks: [{
+				id: "68F3577F08909C9D"
+				item: { count: 1, id: "kaleidoscope_cookery:watermelon_platter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			id: "13ED96B70A32A771"
+			tasks: [{
+				id: "7AFBAB711BA12DFD"
+				item: { count: 1, id: "kaleidoscope_cookery:chorus_fruit_platter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 10.0d
+		}
+		{
+			id: "352A1654ABD4C220"
+			tasks: [{
+				id: "5CA4EBD52CDB0CC1"
+				item: { count: 1, id: "mechanicalmillstone:mechanical_millstone" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "48A79D38515FEFDE"
+			tasks: [{
+				id: "27C1F538360EC7D9"
+				item: { count: 1, id: "kaleidoscope_cookery:rice" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "24F4900BDD482D6E"
+			tasks: [{
+				id: "2AA14A5555F3E936"
+				item: { count: 1, id: "kaleidoscope_cookery:raw_donkey_meat" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			id: "7B11ADFC11AE0E4D"
+			tasks: [{
+				id: "695D981D8234711D"
+				item: { count: 1, id: "kaleidoscope_cookery:donkey_soup" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			id: "07F4945A5A31C107"
+			tasks: [{
+				id: "15F500764180CCDC"
+				item: { count: 1, id: "kaleidoscope_cookery:tea_egg" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "6C5A905924319257"
+			tasks: [{
+				id: "64001312C99E8864"
+				item: { count: 1, id: "kaleidoscope_cookery:meat_pie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "1F181411DE1BF2C9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D8A60F97CE2A968"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54F65B99A537AA73"
+				item: { count: 1, id: "kaleidoscope_cookery:samsa" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "617CD53CC7D7E218"
+			tasks: [{
+				id: "3339E31EE76CBBDB"
+				item: { count: 1, id: "kaleidoscope_cookery:baozi" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			id: "45388855D8A966F8"
+			tasks: [{
+				id: "763B359BA716696F"
+				item: { count: 1, id: "kaleidoscope_cookery:mantou" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "76EC0297EB49A1EF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1936ADE621EB0C5D"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "48D52688C904596D"
+				item: { count: 1, id: "kaleidoscope_cookery:donkey_burger" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			id: "52636612A306FB5F"
+			tasks: [{
+				id: "0D132189AF86B9C1"
+				item: { count: 1, id: "kaleidoscope_cookery:straw_hat" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			id: "3098F76FA62F9884"
+			tasks: [{
+				id: "61AE93CEDB7DBDE2"
+				item: { count: 1, id: "kaleidoscope_cookery:sashimi" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "24BB051C6EAE9FD2"
+			tasks: [{
+				id: "24D94974DCC37883"
+				item: { count: 1, id: "kaleidoscope_cookery:scarecrow" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "10B7E26326932833"
+			tasks: [{
+				id: "101B30A3A6D3D1C0"
+				item: { count: 1, id: "kaleidoscope_cookery:oil_pot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "4D06F367D814524A"
+			tasks: [{
+				id: "6A8850B8B0FDEA76"
+				item: { count: 1, id: "kaleidoscope_cookery:enamel_basin" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "7E4FAD522E623385"
+			tasks: [{
+				id: "4DA36239C6EC2FD3"
+				item: { count: 1, id: "kaleidoscope_cookery:fruit_basket" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "6125F13EAACEF732"
+			tasks: [{
+				id: "2407EAF0AB32D803"
+				item: { count: 1, id: "kaleidoscope_cookery:kitchenware_racks" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "28A3C1EEAA25E449"
+			tasks: [{
+				id: "5FA664A5C08F9E01"
+				item: { count: 1, id: "kaleidoscope_cookery:transmutation_lunch_bag" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "0BFAE216458A7286"
+			tasks: [{
+				id: "19E4D38246EF5827"
+				item: { count: 1, id: "kaleidoscope_cookery:cooked_meatball" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "2FB7A719371BD780"
+			tasks: [{
+				id: "7C05C70FB8251FBA"
+				item: { count: 1, id: "kaleidoscope_cookery:cooked_cut_small_meats" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "07E053EDD232BC8C"
+			tasks: [{
+				id: "5DA7566B1DAE7770"
+				item: { count: 1, id: "kaleidoscope_cookery:raw_noodles" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			id: "43A7D4274A16F78B"
+			tasks: [{
+				id: "08DEF6937DB7710F"
+				item: { count: 1, id: "kaleidoscope_cookery:raw_dough" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			id: "487D3864DFE9D24E"
+			tasks: [{
+				id: "53B30DB1F2DEC31C"
+				item: { count: 1, id: "farmersdelight:tomato" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "7BE435BCCD08ABF7"
+			tasks: [{
+				id: "325B577E96654C9B"
+				item: { count: 1, id: "kaleidoscope_cookery:lettuce" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "242F2CBFFDEA3A04"
+			tasks: [{
+				id: "14C1C239850C7452"
+				item: { count: 1, id: "kaleidoscope_cookery:green_chili" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "5E9083622F5A6628"
+			tasks: [{
+				id: "3CD11B55717D2911"
+				item: { count: 1, id: "kaleidoscope_cookery:red_chili" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "2AEC9AAB955B7F4B"
+			tasks: [{
+				id: "6D2FEEF81CB2DEB8"
+				item: { count: 1, id: "kaleidoscope_cookery:cooked_lamb_chops" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			id: "45AD127317169F79"
+			tasks: [{
+				id: "0C0A9E384F8A9AC8"
+				item: { count: 1, id: "kaleidoscope_cookery:iron_kitchen_knife" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "610FAC896A7B7AA6"
+			tasks: [{
+				id: "62542C179DC96E78"
+				item: { count: 1, id: "kaleidoscope_cookery:steamer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "607A280B38E2049A"
+			tasks: [{
+				id: "0817015D3FE0FFB3"
+				item: { count: 1, id: "kaleidoscope_cookery:millstone" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "5374A482D80FCC47"
+			tasks: [{
+				id: "6A19142D51945486"
+				item: { count: 1, id: "kaleidoscope_cookery:shawarma_spit" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "403EEDEE69467095"
+			tasks: [{
+				id: "0CEB24320D2A94D8"
+				item: { count: 1, id: "kaleidoscope_cookery:stockpot_lid" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "5AD99CAE190E9718"
+			tasks: [{
+				id: "52F3E3F00255DA9F"
+				item: { count: 1, id: "kaleidoscope_cookery:chopping_board" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "033347D722B1A2DB"
+			tasks: [{
+				id: "2594AA4A0AF8147F"
+				item: { count: 1, id: "kaleidoscope_cookery:stove" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "7852B4B4D893C56D"
+			tasks: [{
+				id: "03572B7D3D55A59C"
+				item: { count: 1, id: "kaleidoscope_cookery:kitchen_shovel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			id: "47077D914985E66A"
+			tasks: [{
+				id: "2F24CB1F49896A76"
+				item: { count: 1, id: "kaleidoscope_cookery:stockpot" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "7FD5965D240ED2CB"
+			tasks: [{
+				id: "40155D6C76BE7B0C"
+				item: { count: 1, id: "kaleidoscope_cookery:pot" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+	]
+}

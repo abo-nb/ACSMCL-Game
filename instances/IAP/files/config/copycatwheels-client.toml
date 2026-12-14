@@ -1,0 +1,6 @@
+[client]
+	#Copycat wheel client configuration
+	#Hide action messages shown above the hotbar when manipulating copycat wheels
+	hideActionMessages = true
+	#Show material hint when applying copycat block. Can be toggled in-game via key bind.
+	showCamoHint = false

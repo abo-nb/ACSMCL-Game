@@ -1,0 +1,101 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "552faf3e163c68ee"
+	group: "0194D799786DF170"
+	id: "552FAF3E163C68EE"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "587DA57965716015"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57C57B630CB549EE"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34A289716C72BF1C"
+				item: { count: 1, id: "createoreexcavation:drilling_machine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "031592E5727C8123"
+			tasks: [{
+				id: "6E35CE070C487B37"
+				item: { count: 1, id: "createoreexcavation:sample_drill" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			id: "711993F62BB76F59"
+			tasks: [{
+				id: "11CE22495101C33A"
+				item: { count: 1, id: "createoreexcavation:extractor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "514B023FDDF7B4CA"
+			tasks: [{
+				id: "04A328C7CC381D1E"
+				item: { count: 1, id: "createoreexcavation:vein_atlas" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "27D3A3A3407A3E46"
+			tasks: [{
+				id: "7F3A3042ABC71FBA"
+				item: { count: 1, id: "createoreexcavation:vein_finder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["587DA57965716015"]
+			id: "0582815954BF7B77"
+			tasks: [{
+				id: "7B9F6B0E8AB2F188"
+				item: { count: 1, id: "createoreexcavation:drill" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0582815954BF7B77"]
+			id: "4372ADAF738477F2"
+			tasks: [{
+				id: "23AB779277829F82"
+				item: { count: 1, id: "createoreexcavation:diamond_drill" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4372ADAF738477F2"]
+			id: "3CCF29807BA8F8FF"
+			tasks: [{
+				id: "721C005888A05092"
+				item: { count: 1, id: "createoreexcavation:netherite_drill" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

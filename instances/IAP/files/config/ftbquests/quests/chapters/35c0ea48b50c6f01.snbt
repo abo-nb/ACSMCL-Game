@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "35c0ea48b50c6f01"
+	group: "7F90E95BF59DD0E5"
+	id: "35C0EA48B50C6F01"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2599A48254A966D0"
+			tasks: [{
+				id: "0BC845564DDDBB8A"
+				item: { count: 1, id: "kaleidoscope_grilling:grill" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "714E5F937608A5F1"
+			tasks: [{
+				id: "5ADC0E29C4E2DD9D"
+				item: { count: 1, id: "kaleidoscope_grilling:oil_press" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "387699FF82E40493"
+			tasks: [{
+				id: "2D35FD9B694CC43F"
+				item: { count: 1, id: "kaleidoscope_grilling:big_vat" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "585236F45C296AF4"
+			tasks: [{
+				id: "6A2F7201538BC559"
+				item: { count: 1, id: "kaleidoscope_grilling:advanced_rack" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "1C64CC62871D829F"
+			tasks: [{
+				id: "5D23EB355FE8316E"
+				item: { components: { "minecraft:custom_data": { RecipeResult: "kaleidoscope_grilling:raw_beef_skewer" } }, count: 1, id: "kaleidoscope_grilling:skewer_recipe_book" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["714E5F937608A5F1"]
+			id: "7CF725E6A8392299"
+			tasks: [{
+				id: "772BC6B3AA169C37"
+				item: { count: 1, id: "kaleidoscope_grilling:canola_oil_bucket" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "17D0DAA59DBB6C76"
+			tasks: [{
+				id: "0352445857740E95"
+				item: { count: 1, id: "kaleidoscope_grilling:secret_chili_oil_bucket" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			id: "275BE6C8C629E83A"
+			tasks: [{
+				id: "60FC37712A012F47"
+				item: { count: 1, id: "kaleidoscope_grilling:premium_chili_oil_bucket" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			id: "0CDEEF4F558F1CC6"
+			tasks: [{
+				id: "4CD2F51E1D564E5E"
+				item: { count: 1, id: "kaleidoscope_grilling:empty_seasoning_bottle" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			id: "696D2A6EA3DBD9EE"
+			optional: true
+			tasks: [{
+				id: "553510A6B6B85A24"
+				item: { components: { "minecraft:custom_data": { Cooked: 1b, FailedSkewerSource: "custom", SkewerIngredients: [ "minecraft:apple", "kaleidoscope_grilling:beef_chunks", "minecraft:brown_mushroom" ], SkewerModelVariants: [I; 1, 2, 3 ] } }, count: 1, id: "kaleidoscope_grilling:mysterious_skewer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			id: "0FA1D8307E5F69D5"
+			optional: true
+			tasks: [{
+				id: "44606E0FA9AAF9C8"
+				item: { components: { "minecraft:custom_data": { FailedSkewerSource: "kaleidoscope_grilling:raw_beef_skewer" } }, count: 1, id: "kaleidoscope_grilling:dark_grilling" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			id: "190896F7E835A33C"
+			tasks: [{
+				id: "05B7D4818441338C"
+				item: { count: 1, id: "kaleidoscope_grilling:roasted_chicken_wing" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			id: "3C17EAC49671BE3D"
+			tasks: [{
+				id: "76A057092B36A04A"
+				item: { count: 1, id: "kaleidoscope_grilling:roasted_sweet_potato" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			id: "5E3320501D17F8B1"
+			tasks: [{
+				id: "40CB495A97D6FF6D"
+				item: { count: 1, id: "kaleidoscope_grilling:sichuan_pepper" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			id: "680D1C112B7D9DD4"
+			tasks: [{
+				id: "04400103A50BF7E2"
+				item: { count: 1, id: "kaleidoscope_grilling:houttuynia" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "5A4F0780764EAC8B"
+			tasks: [{
+				id: "7465F54919FB187E"
+				item: { count: 1, id: "kaleidoscope_grilling:cold_houttuynia" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			id: "039079AE218DC5DC"
+			tasks: [{
+				id: "0D1FC25FB62F6D41"
+				item: { count: 1, id: "kaleidoscope_grilling:houttuynia_stir_fried_pork" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "73CAEBAB6F3FA71E"
+			tasks: [{
+				id: "16680FDF7F4F57D2"
+				item: { count: 1, id: "kaleidoscope_grilling:sugared_tomato" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "1925A047DD51D476"
+			tasks: [{
+				id: "18DB8A59BFAFC03F"
+				item: { count: 1, id: "kaleidoscope_grilling:pepper_honey" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "06D8547A4FB7CADD"
+			tasks: [{
+				id: "6BAB8B69436E84B7"
+				item: { count: 1, id: "kaleidoscope_grilling:green_pepper_squid_tentacles" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "5912A3B8C937987F"
+			tasks: [{
+				id: "4F1D038F7E190F68"
+				item: { count: 1, id: "kaleidoscope_grilling:braised_chicken_wings" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			id: "1272031D9DE67956"
+			tasks: [{
+				id: "0AB53A228482F16D"
+				item: { count: 1, id: "kaleidoscope_grilling:potato_beef_stew" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			id: "54CEF6543DBD9C34"
+			tasks: [{
+				id: "313685684B59E3A6"
+				item: { count: 1, id: "kaleidoscope_grilling:red_sweet_potato_porridge" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			id: "670A2952F3C14D4D"
+			optional: true
+			rewards: [{
+				count: 3
+				id: "1794C01E147FE4CF"
+				item: {
+					count: 1
+					id: "minecraft:totem_of_undying"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C95DA537165DF6C"
+				item: { count: 1, id: "kaleidoscope_grilling:ordinary_skewer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+	]
+}

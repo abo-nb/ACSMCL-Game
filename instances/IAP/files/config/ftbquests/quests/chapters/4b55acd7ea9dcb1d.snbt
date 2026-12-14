@@ -1,0 +1,33 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4b55acd7ea9dcb1d"
+	group: "0194D799786DF170"
+	id: "4B55ACD7EA9DCB1D"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			id: "43DCD8283FDE936B"
+			tasks: [{
+				id: "08D743213C78B583"
+				item: { count: 1, id: "create_power_loader:andesite_chunk_loader" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43DCD8283FDE936B"]
+			id: "169ECC534152C2DB"
+			tasks: [{
+				id: "6F8866D6A1CEADAF"
+				item: { count: 1, id: "create_power_loader:brass_chunk_loader" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+	]
+}

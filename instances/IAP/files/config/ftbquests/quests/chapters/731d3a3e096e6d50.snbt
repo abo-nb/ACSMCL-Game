@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "731d3a3e096e6d50"
+	group: "0194D799786DF170"
+	id: "731D3A3E096E6D50"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["48E6EA4FCCBA884E"]
+			id: "177FDB79B05FC503"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44FA6E48034FFC4A"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "769253499989255B"
+				item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["48E6EA4FCCBA884E"]
+			id: "684DAC1AEF8CAAB4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "610F01407F20114B"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15A5F9C1160099AA"
+				item: { count: 1, id: "create_enchantment_industry:blaze_forger" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48E6EA4FCCBA884E"]
+			id: "7ECB699F7C7079E2"
+			tasks: [{
+				id: "6C73E8B07F86E362"
+				item: { count: 1, id: "create_enchantment_industry:printer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "6FB53DA0ABB04AD8"
+			tasks: [{
+				id: "383C923A870BFE65"
+				item: { count: 1, id: "create_dragons_plus:fluid_hatch" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6FB53DA0ABB04AD8"]
+			id: "3B2DF23BAD410216"
+			tasks: [{
+				id: "0D48219BA8A896EF"
+				item: { count: 1, id: "create_enchantment_industry:experience_hatch" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["01B7554428AE377F"]
+			id: "48E6EA4FCCBA884E"
+			tasks: [{
+				fluid: {
+					amount: 10
+					id: "create_enchantment_industry:experience"
+				}
+				id: "3877AD5C8C14C657"
+				type: "fluid"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "01B7554428AE377F"
+			tasks: [{
+				id: "151090D53D7DD1B8"
+				item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

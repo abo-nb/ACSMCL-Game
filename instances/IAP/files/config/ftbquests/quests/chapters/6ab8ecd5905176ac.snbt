@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6ab8ecd5905176ac"
+	group: ""
+	id: "6AB8ECD5905176AC"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "16663DD5B4272203"
+			tasks: [{
+				id: "70C650441F830AF5"
+				item: { count: 1, id: "exposure:camera" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			id: "376DCA9D5FA1A3F6"
+			tasks: [{
+				id: "1A21607F542295C0"
+				item: { count: 1, id: "exposure:camera_stand" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			id: "175B5BF758F55FCF"
+			tasks: [{
+				id: "7437222085378247"
+				item: { count: 1, id: "exposure_polaroid:instant_camera" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			id: "70D6A0F004DDB6CB"
+			tasks: [{
+				id: "247085074065E77B"
+				item: { count: 1, id: "exposure:black_and_white_film" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			id: "75E8D748DD297094"
+			tasks: [{
+				id: "6902BBED8FC962AD"
+				item: { count: 1, id: "exposure:color_film" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			id: "574588303F5A4369"
+			tasks: [{
+				id: "63EA2F2EF3F09D2F"
+				item: { count: 1, id: "exposure:lightroom" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			id: "300B41E512D17BBE"
+			tasks: [{
+				id: "141607CB780B0176"
+				item: { count: 1, id: "exposure:interplanar_projector" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			id: "71E23F8906801DA9"
+			tasks: [{
+				id: "36D5487B8C511354"
+				item: { count: 1, id: "exposure:album" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			id: "2C5E5B0263C4785E"
+			tasks: [{
+				id: "2F485C01D821B0F6"
+				item: { count: 1, id: "exposure:photograph_frame" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+	]
+}

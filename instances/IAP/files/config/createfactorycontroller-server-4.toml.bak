@@ -1,0 +1,17 @@
+#Maximum number of components a single Factory Controller may hold.
+#Higher values increase the controller's saved data and its GUI sync packet size.
+# Default: 256
+# Range: 1 ~ 1024
+maxComponents = 256
+#Largest square mechanical-crafter grid a recipe may be laid out into in the recipe screen
+# Default: 10
+# Range: 3 ~ 32
+maxCraftGridSize = 10
+#When hovering the Stock Keeper's Send button over an order containing Production Patterns,
+#compute and show whether the network has enough ingredients to produce the order.
+#Must also be enabled in the client config to show. Disable to skip the server-side computation.
+checkIngredientsOnSend = false
+#Preserve a Factory Controller's board setup (gauge connections, request amounts and modes)
+#on the dropped controller item when the block is broken, restoring it when re-placed.
+#When off, the controller drops empty and its gauges drop as separate items instead.
+preserveControllerData = true

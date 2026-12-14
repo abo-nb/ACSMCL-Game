@@ -1,0 +1,367 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "39e80b86c9011a83"
+	group: "4657D864596C2199"
+	id: "39E80B86C9011A83"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "38F1417BB29D4769"
+			tasks: [{
+				id: "0422054D973036CB"
+				item: { count: 1, id: "trailandtales_delight:bamboo_tube_rice_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "181ADD3FBF2750ED"
+			tasks: [{
+				id: "302C64A8A43044C3"
+				item: { count: 1, id: "trailandtales_delight:bamboo_basket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "063E156A9E198413"
+			tasks: [{
+				id: "6067792A46584F22"
+				item: { count: 1, id: "trailandtales_delight:cooked_pitcher_taro" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "33CC517A656841DA"
+			tasks: [{
+				id: "523992C80FA65FDE"
+				item: { count: 1, id: "trailandtales_delight:ancient_popcorn" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			id: "1C0D4F0C80FD83D7"
+			tasks: [{
+				id: "4F11A6D6038C9FE3"
+				item: { count: 1, id: "trailandtales_delight:ice_bucket" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "57398688E629DA9A"
+			tasks: [{
+				id: "0E9E9EEE3A382B79"
+				item: { count: 1, id: "trailandtales_delight:big_wooden_spoon" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "2860BD705B1F66DF"
+			rewards: [{
+				id: "05B5B3099CB82BCC"
+				item: {
+					count: 1
+					id: "minecraft:sniffer_egg"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0FABF3BC1E4C08D8"
+				item: { count: 1, id: "trailandtales_delight:cooked_sniffer_egg_block" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "65D9E27B2023B97A"
+			tasks: [{
+				id: "6713EE972617E40C"
+				item: { count: 1, id: "trailandtales_delight:stuffed_sniffer_egg_block" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "442F0F7BDE8845FF"
+			tasks: [{
+				id: "5AF7C8C7DCF6DA17"
+				item: { count: 1, id: "trailandtales_delight:sniffer_egg_soup_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "64FD7CD25DF14280"
+			tasks: [{
+				id: "67D5737923221C38"
+				item: { count: 1, id: "trailandtales_delight:mud_stove" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "6EBDD9076114AE39"
+			tasks: [{
+				id: "360946BE8AF5796F"
+				item: { count: 1, id: "trailandtales_delight:pottery_cooking_pot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "023C9E90ABBB4A53"
+			tasks: [{
+				id: "3819DE9BE4C051FD"
+				item: { count: 1, id: "trailandtales_delight:crystal_crabapple" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			id: "7CDB58F9B1A28170"
+			tasks: [{
+				id: "09E49125EC02E66F"
+				item: { count: 1, id: "trailandtales_delight:cherry_petal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			id: "59BBD09B0F13DFDB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "219528768C8087EB"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D110DF77D4DB8CD"
+				item: { count: 1, id: "trailandtales_delight:cheese_wheel" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			id: "1A00CB4AC488689A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4694BD527BF36DE0"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "499D43704F5607AE"
+				item: { count: 1, id: "trailandtales_delight:crystal_crabapple_pie" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "36B85CD1C7DE5EFB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "047587A180CDA413"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C9198585B625856"
+				item: { count: 1, id: "trailandtales_delight:cherry_cheese_pie" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			id: "7EFD7D25F53CBC3B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24DA046F63823725"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "67978D50AE9C7D54"
+				item: { count: 1, id: "trailandtales_delight:lantern_fruit_cheesecake" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "4787BDFA9DF996FD"
+			tasks: [{
+				id: "06C17B917EB70DDE"
+				item: { count: 1, id: "trailandtales_delight:lantern_fruit" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			id: "6E93A10B1A0573C2"
+			tasks: [{
+				id: "5CFAA7A157DDEE8C"
+				item: { count: 1, id: "trailandtales_delight:cherry_cake" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			id: "27731D0DD0FF5455"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B0B71CEA3555247"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "264343FBAA744479"
+				item: { count: 1, id: "trailandtales_delight:crystal_crabapple_ice_cream" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "5DC861BE4C042A3B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02E2BEAF718558CA"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61149140EA5B601E"
+				item: { count: 1, id: "trailandtales_delight:ancient_coffee" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			id: "1EFFB8A7A13BB2B5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17211215B1A135EE"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6813E78278BDC10B"
+				item: { count: 1, id: "trailandtales_delight:torchflower_tea" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "59C4AE2D380D3329"
+			tasks: [{
+				id: "73B9246DB244D836"
+				item: { count: 1, id: "trailandtales_delight:cherry_petal_tea" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "75643FB48F3F2EDE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C380169E4D48609"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77D231EA0B81729C"
+				item: { count: 1, id: "trailandtales_delight:pitcher_plant_tea" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "2CDDDD63E5812B26"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FB2E2D9555BBBC9"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7D15D31B4E0FEA78"
+				item: { count: 1, id: "trailandtales_delight:crystal_crabapple_cider" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["27731D0DD0FF5455"]
+			id: "66762B1238AEEBEC"
+			tasks: [
+				{
+					id: "7A7621FD832103CD"
+					item: { count: 1, id: "trailandtales_delight:apple_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "1468C25F616F1728"
+					item: { count: 1, id: "trailandtales_delight:sweet_berry_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "4C2F311EFE953BE1"
+					item: { count: 1, id: "trailandtales_delight:glow_berry_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "3ADC0F8DB3BA6F4B"
+					item: { count: 1, id: "trailandtales_delight:milk_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "6DE9B924B72A0D0E"
+					item: { count: 1, id: "trailandtales_delight:rice_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "417C389912E6D692"
+					item: { count: 1, id: "trailandtales_delight:lantern_fruit_ice_cream" }
+					type: "item"
+				}
+				{
+					id: "47FAB1E408F7CD4B"
+					item: { count: 1, id: "trailandtales_delight:sour_crystal_crabapple_ice_cream" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.0d
+		}
+	]
+}

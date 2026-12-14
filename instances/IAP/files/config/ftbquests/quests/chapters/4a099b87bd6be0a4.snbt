@@ -1,0 +1,238 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4a099b87bd6be0a4"
+	group: "0194D799786DF170"
+	id: "4A099B87BD6BE0A4"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "49D38E8BB5FCA267"
+			tasks: [{
+				id: "423D379B947E14FE"
+				item: { count: 1, id: "create_connected:encased_chain_cogwheel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4105D24BF81A81A8"
+			tasks: [{
+				id: "0A535D2058915EFE"
+				item: { count: 1, id: "create_connected:inverted_clutch" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "0CD77E67F74C0BAC"
+			tasks: [{
+				id: "11A3EA0355A46E8E"
+				item: { count: 1, id: "create_connected:inverted_gearshift" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "2BF5E063CFB24A57"
+			tasks: [{
+				id: "729D30C6077AD58C"
+				item: { count: 1, id: "create_connected:parallel_gearbox" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "5598971A12C79038"
+			tasks: [{
+				id: "22311A9D03EBE1A0"
+				item: { count: 1, id: "create_connected:six_way_gearbox" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "40A91A95784D1662"
+			tasks: [{
+				id: "1CC1C514BA6866E3"
+				item: { count: 1, id: "create_connected:cross_connector" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "73F8C4CA50381BCA"
+			tasks: [{
+				id: "3FDA34D979A83483"
+				item: { count: 1, id: "create_connected:shear_pin" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "103F5DAF56A418E4"
+			tasks: [{
+				id: "15600B34EB066A05"
+				item: { count: 1, id: "create_connected:brake" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "30B11422C317BF37"
+			tasks: [{
+				id: "550E17700BD0C2A7"
+				item: { count: 1, id: "create_connected:overstress_clutch" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "1AB349A4C90776DC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61B06649326E5047"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "066B9575A1D9CD66"
+				item: { count: 1, id: "create_connected:kinetic_bridge" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			id: "30B9D6E57C847FA1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B7BB180B4EAC25D"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36FC3EFA375B1351"
+				item: { components: { "create_connected:kinetic_battery_charge": 3.6864E7d }, count: 1, id: "create_connected:kinetic_battery" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			id: "210DEB220A30B82B"
+			tasks: [{
+				id: "042588E855D8DE22"
+				item: { count: 1, id: "create_connected:item_silo" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "785AEB9157A3699B"
+			tasks: [{
+				id: "306D6B5BC2EF5630"
+				item: { count: 1, id: "create_connected:fluid_vessel" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "766D89A2261BD7B8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E6C57EE1C77C850"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7CC531DF2FFC34B4"
+				item: { count: 1, id: "create_connected:inventory_access_port" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "2E20EE1048197451"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DD7903358226A0C"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3A0D02362B294653"
+				item: { count: 1, id: "create_connected:inventory_bridge" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "667C0C7107F4F1A7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0670BC11225E5F7D"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59CC296DF0664E62"
+				item: { count: 1, id: "create_connected:brass_chute" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "22AD4F8D3B27C0D8"
+			tasks: [{
+				id: "0C97BF0B93137216"
+				item: { count: 1, id: "create_connected:dashboard" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "2E7A2C78D9E9DE6D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BCB0FE9CD59E50A"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "414DA3F5AA8FDAFE"
+				item: { count: 1, id: "create_connected:sequenced_pulse_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "2F7A643617624B08"
+			tasks: [{
+				id: "6B0071A6ABD360F4"
+				item: { count: 1, id: "create_connected:linked_transmitter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+	]
+}

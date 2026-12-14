@@ -1,0 +1,101 @@
+{
+	id: "2CF0365E5AE3D957"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 3
+			id: "6A9EAED43224C8FC"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:nether_caterpillar"
+			}
+		}
+		{
+			id: "288AAF4F7A27E1EC"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:ghast_tentacle"
+			}
+			weight: 0.5f
+		}
+		{
+			count: 3
+			id: "76E14CB104904E0A"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:raw_piglin_meat"
+			}
+			weight: 0.7f
+		}
+		{
+			count: 5
+			id: "60F6500A8DD018CE"
+			item: {
+				count: 1
+				id: "minecraft:warped_fungus"
+			}
+		}
+		{
+			count: 5
+			id: "0688C85317C0293C"
+			item: {
+				count: 1
+				id: "minecraft:crimson_fungus"
+			}
+		}
+		{
+			count: 3
+			id: "74389EF5791F9231"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:crimson_fruit"
+			}
+		}
+		{
+			count: 3
+			id: "71C654F4224CCBE3"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:warped_fruit"
+			}
+		}
+		{
+			id: "3B3CEBB03C7DEF1C"
+			type: "xp"
+			xp: 100
+		}
+		{
+			id: "7AB32D1E06EFDD13"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:star_dust"
+			}
+			weight: 0.2f
+		}
+		{
+			count: 3
+			id: "4AE8D2E24D690C35"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:soul_pepper"
+			}
+		}
+		{
+			count: 3
+			id: "3AC56334EF8135BF"
+			item: {
+				count: 1
+				id: "kaleidoscope_nether:poisonous_fruit"
+			}
+		}
+		{
+			count: 3
+			id: "19FA3F7C45F58C1F"
+			item: {
+				count: 1
+				id: "minecraft:gold_nugget"
+			}
+		}
+	]
+}

@@ -1,0 +1,272 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1662c098dfa7cfe6"
+	group: "0194D799786DF170"
+	id: "1662C098DFA7CFE6"
+	images: [{
+		click_action: "open_uri:https://www.bilibili.com/video/BV1eJeY6MEFv"
+		height: 1.0d
+		id: "3EACC8E80CD97C71"
+		image: "minecraft:item/chain"
+		rotation: 0.0d
+		width: 1.0d
+		x: 1.0d
+		y: 0.0d
+	}]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6A7ED8B6A33B9148"
+			tasks: [{
+				id: "4EC2D07EB13F6B37"
+				item: { count: 1, id: "createnuclear:raw_uranium" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6A7ED8B6A33B9148"]
+			id: "2957BAD5E13DBF92"
+			tasks: [{
+				fluid: {
+					amount: 25
+					id: "createnuclear:uranium"
+				}
+				id: "43D620D6D85B81F9"
+				type: "fluid"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2957BAD5E13DBF92"]
+			id: "63817702E0239F03"
+			tasks: [{
+				id: "1C322FCE66A25123"
+				item: { count: 1, id: "createnuclear:yellowcake" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["63817702E0239F03"]
+			id: "1ACE5F39AF83E85E"
+			tasks: [{
+				id: "55C62409585A2F8A"
+				item: { count: 1, id: "createnuclear:enriched_yellowcake" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1ACE5F39AF83E85E"]
+			id: "2584569298FCD2C7"
+			tasks: [{
+				id: "5C6455DD1452121D"
+				item: { count: 1, id: "createnuclear:uranium_rod" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3D753FB4A0FA1204"]
+			id: "555C61D26E252BA5"
+			tasks: [{
+				id: "1E033205A7EA2D6E"
+				item: { count: 1, id: "createnuclear:graphene" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7CF0EEF2A4EE8CB7"
+				"555C61D26E252BA5"
+			]
+			id: "31F254F57EA1E1C9"
+			tasks: [{
+				id: "2D74DA3D89C419AE"
+				item: { count: 1, id: "createnuclear:graphite_rod" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7CF0EEF2A4EE8CB7"]
+			id: "75515E14F1960295"
+			tasks: [{
+				id: "7F4CB781B340834D"
+				item: { count: 1, id: "createnuclear:reactor_casing" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"2957BAD5E13DBF92"
+				"75515E14F1960295"
+			]
+			id: "13EA538E3173D678"
+			tasks: [{
+				id: "6110F67AE8B081EA"
+				item: { count: 1, id: "createnuclear:reactor_core" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"2957BAD5E13DBF92"
+				"75515E14F1960295"
+			]
+			id: "57632E076A9ED1A0"
+			tasks: [{
+				id: "38E97FA4537B9A8C"
+				item: { count: 1, id: "createnuclear:reactor_frame" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "3D753FB4A0FA1204"
+			tasks: [{
+				id: "1939FE34B493DD39"
+				item: { count: 1, id: "createnuclear:coal_dust" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "7CF0EEF2A4EE8CB7"
+			tasks: [{
+				id: "4357B7E1552A4F2C"
+				item: { count: 1, id: "createnuclear:steel_ingot" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["75515E14F1960295"]
+			id: "50AED0DC634C8779"
+			tasks: [{
+				id: "127C20D1F53C5519"
+				item: { count: 1, id: "createnuclear:reactor_cooler" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["75515E14F1960295"]
+			id: "517C0D0CF9761FFB"
+			tasks: [{
+				id: "647E07B14281C42E"
+				item: { count: 1, id: "createnuclear:reactor_output" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["75515E14F1960295"]
+			id: "1FDAC5AE93586C2C"
+			tasks: [{
+				id: "3A8DE6A83AEFF35C"
+				item: { count: 1, id: "createnuclear:reactor_controller" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["75515E14F1960295"]
+			id: "1E1D1C99223D630C"
+			tasks: [
+				{
+					id: "020038F5553B5092"
+					item: { count: 1, id: "createnuclear:reactor_rod_input" }
+					type: "item"
+				}
+				{
+					id: "11EBDB27F2825BB6"
+					item: { count: 1, id: "createnuclear:reactor_fluid_input" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["75515E14F1960295"]
+			id: "1C45B41808205CEF"
+			tasks: [{
+				id: "62C84F1764FB1383"
+				item: { count: 1, id: "createnuclear:reactor_alarm" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "61460CCCB192E439"
+			tasks: [{
+				id: "05C330EBBFC03861"
+				item: { count: 1, id: "createnuclear:raw_thorium" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			id: "7A9DF6D4EA05A53F"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "createnuclear:nitrogen"
+				}
+				id: "5934C5877201B9C1"
+				type: "fluid"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["61460CCCB192E439"]
+			id: "3E150175F757BCAC"
+			tasks: [{
+				fluid: {
+					amount: 25
+					id: "createnuclear:thorium"
+				}
+				id: "7EE760DE9DDF9EA5"
+				type: "fluid"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3E150175F757BCAC"]
+			id: "511B37329DDCAE3D"
+			tasks: [{
+				id: "54D79C4997EA9443"
+				item: { count: 1, id: "createnuclear:thorium_rod" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+	]
+}

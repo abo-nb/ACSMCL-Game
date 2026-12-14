@@ -1,0 +1,162 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_aeroworks"
+	group: "0194D799786DF170"
+	id: "2F6C1A4C97EFB2CA"
+	images: [ ]
+	order_index: 24
+	quest_links: [ ]
+	quests: [
+		{
+			id: "20ADF02A0FBCEFD8"
+			tasks: [{
+				id: "4D945CDDC2ABF804"
+				item: { count: 1, id: "aeroworks:gyroscope" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "54F725DA20363DCB"
+			tasks: [{
+				id: "1A3FE31318854E3F"
+				item: { count: 1, id: "aeroworks:joystick" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "617B86106FA881D8"
+			tasks: [{
+				id: "09F65F472B65BCC7"
+				item: { count: 1, id: "aeroworks:mechanical_servo" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "3AAABABF58EB926B"
+			tasks: [{
+				id: "7EBA15C862DE4036"
+				item: { count: 1, id: "aeroworks:stepper_servo" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "1936C5607E371AD2"
+			tasks: [{
+				id: "42E79EC93FEAB825"
+				item: { count: 1, id: "aeroworks:control_desk" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "5B318E27D26B628F"
+			tasks: [{
+				id: "101BE96E679BEA0B"
+				item: { count: 1, id: "aeroworks:yoke_module" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "59504B11028D069B"
+			tasks: [{
+				id: "62C66933AA775134"
+				item: { count: 1, id: "aeroworks:throttle_quadrant_module" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "28C8C3C8FAFA06BB"
+			tasks: [{
+				id: "765669689EFB0F10"
+				item: { count: 1, id: "aeroworks:pedal_module" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "2F06CD086A3DE818"
+			tasks: [{
+				id: "73AD60E6CF53046C"
+				item: { count: 1, id: "aeroworks:button_keypad_module" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "0EE3430B57BE23FC"
+			tasks: [{
+				id: "25ECF8756AFF6204"
+				item: { count: 1, id: "aeroworks:button_module" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "27AEE570C31C3897"
+			tasks: [{
+				id: "05B4936B87FB2E5C"
+				item: { count: 1, id: "aeroworks:wheel_module" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "0F21936A59588A6D"
+			tasks: [{
+				id: "79E3C162B19B2B31"
+				item: { count: 1, id: "aeroworks:button_panel_module" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "13B1CD6E87D94B7C"
+			tasks: [{
+				id: "5B3529724F3811E8"
+				item: { count: 1, id: "aeroworks:joystick_module" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "1EE0C9C2A2E018EB"
+			tasks: [{
+				id: "702CD312AAFBF8CE"
+				item: { count: 1, id: "aeroworks:control_stand" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "7868167C98354E89"
+			tasks: [{
+				id: "73E80106D8675C7F"
+				item: { count: 1, id: "aeroworks:lever_module" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+	]
+}

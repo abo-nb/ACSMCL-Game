@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2c85f2d6118c3d29"
+	group: "0194D799786DF170"
+	id: "2C85F2D6118C3D29"
+	images: [ ]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2DD84093371E0D16"
+			tasks: [{
+				id: "40A6536E35B16244"
+				item: { count: 1, id: "bits_n_bobs:chain_pulley" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "02422B4AC2886696"
+			tasks: [{
+				id: "3BA2857E5BA06043"
+				item: { count: 1, id: "bits_n_bobs:girder_strut" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "39FFBF75E11BE6A7"
+			tasks: [{
+				id: "0B1C7C9A167133E8"
+				item: { count: 1, id: "bits_n_bobs:headlamp" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "3A6EF9F70C30872E"
+			tasks: [{
+				id: "2E33EB14CC31D9D5"
+				item: { count: 1, id: "bits_n_bobs:lightbulb" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "440906F313786EAF"
+			tasks: [{
+				id: "22D75CF33EDC4ED7"
+				item: { count: 1, id: "bits_n_bobs:large_nixie_tube" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "5F9F96838996CB76"
+			tasks: [{
+				id: "22EBFF8BADA24E17"
+				item: { count: 1, id: "bits_n_bobs:nixie_board" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "2837EAF3909DCB2A"
+			tasks: [{
+				id: "2BAD2431DEAB6280"
+				item: { count: 1, id: "bits_n_bobs:brass_lamp" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "35FDFB3E048B62FB"
+			tasks: [{
+				id: "3E62D85149498B72"
+				item: { count: 1, id: "bits_n_bobs:small_flanged_cogwheel" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "517D6618795305E9"
+			tasks: [{
+				id: "5D5869F7D6C3FD76"
+				item: { count: 1, id: "bits_n_bobs:large_flanged_cogwheel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
+}

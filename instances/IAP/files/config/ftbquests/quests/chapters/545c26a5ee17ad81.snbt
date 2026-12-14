@@ -1,0 +1,968 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "545c26a5ee17ad81"
+	group: "7F90E95BF59DD0E5"
+	id: "545C26A5EE17AD81"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1E84918E15172805"
+			tasks: [{
+				id: "7B09EF632FD75CC0"
+				item: { count: 1, id: "kaleidoscope_nether:blowgun" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "47650312FE2B0D55"
+			tasks: [{
+				id: "3E23980E823DA872"
+				item: { count: 1, id: "kaleidoscope_nether:primitive_machete" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "04B5F8483CEFD0B1"
+			tasks: [{
+				id: "746650C26820587B"
+				item: { count: 1, id: "kaleidoscope_nether:nether_stove" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "203BEC0B6C15777C"
+			tasks: [{
+				id: "51A02975207D750E"
+				item: { count: 1, id: "kaleidoscope_nether:roasted_ghast_tentacle" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			id: "4257332C419168CF"
+			tasks: [{
+				id: "1F790E2895207C3A"
+				item: { count: 1, id: "kaleidoscope_nether:ham_slice" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "2F938BB298E30342"
+			tasks: [{
+				id: "41B6523E54281A80"
+				item: { count: 1, id: "kaleidoscope_nether:ham" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "0C6C54302F6B3DC2"
+			tasks: [{
+				id: "029FA935C4BE4EEB"
+				item: { count: 1, id: "kaleidoscope_nether:nether_caterpillar" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "113EE5E19222C6D2"
+			tasks: [{
+				id: "53C0EFE324B4265B"
+				item: { count: 1, id: "kaleidoscope_nether:cooked_piglin_meat" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "3AAB6BD1318876D1"
+			tasks: [{
+				id: "53E01904F5EBB23F"
+				item: { count: 1, id: "kaleidoscope_nether:cooked_strider_meat" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			id: "72D81272843530BD"
+			tasks: [{
+				id: "262BC9B34A698B70"
+				item: { count: 1, id: "kaleidoscope_nether:blaze_heart" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "1F22360A3D70EE7D"
+			tasks: [{
+				id: "46430E871E40CC53"
+				item: { count: 1, id: "kaleidoscope_nether:crimson_fruit" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "4BBBCC41948F9216"
+			tasks: [{
+				id: "4D63E5F49DF75EF8"
+				item: { count: 1, id: "kaleidoscope_nether:warped_fruit" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "1157598961C4540E"
+			tasks: [{
+				id: "16E7F0C126BAB91D"
+				item: { count: 1, id: "kaleidoscope_nether:soul_pepper" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "2DC899ADFC280EBB"
+			tasks: [{
+				id: "3B2E4F1753B54B07"
+				item: { count: 1, id: "kaleidoscope_nether:poisonous_fruit" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			id: "106DB0D6F80C1377"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "329ED2DB65876303"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "555615DEC0404EF3"
+				item: { count: 1, id: "kaleidoscope_nether:lava_roasted_chicken" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "5A8A8319EA64A00B"
+			tasks: [{
+				id: "7DA37437E536A73C"
+				item: { count: 1, id: "kaleidoscope_nether:roujiamo" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "22539624B9024126"
+			tasks: [{
+				id: "5AB3ABA0D4A04E84"
+				item: { count: 1, id: "kaleidoscope_nether:spicy_pot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			id: "011B95556C112802"
+			tasks: [{
+				id: "22D0587AF62865EB"
+				item: { count: 1, id: "kaleidoscope_nether:magma_cream_stir_fry" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			id: "168FC8180EC5EE33"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FE5554162AED46B"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "05858423B1F42C79"
+				item: { count: 1, id: "kaleidoscope_nether:soul_stir_fry_meat" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			id: "23ACD99B1ECFD618"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "714EECAFC8ACCB7A"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "55A3BFCFC3821761"
+				item: { count: 1, id: "kaleidoscope_nether:star_dust" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "77986DC6F895275C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0433383AFF741B29"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "28A3E37E664F7EFE"
+				item: { count: 1, id: "kaleidoscope_nether:caramel_nether_caterpillar" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			id: "155A620286062230"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EAEF87A306A0269"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B0EFE42DE4A656E"
+				item: { count: 1, id: "kaleidoscope_nether:star_stew" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			id: "1158DD5372D21F2E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "727F58293F0A1B9B"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "482C4E70EA4A686D"
+				item: { count: 1, id: "kaleidoscope_nether:soul_soup" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			id: "3ECA4179C0CAE555"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3579CA47A528559F"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77C0AEB98F11B220"
+				item: { count: 1, id: "kaleidoscope_nether:blaze_soup" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			id: "6AD4209BC967950C"
+			tasks: [{
+				id: "531241F36D114A78"
+				item: { count: 1, id: "kaleidoscope_nether:magma_cream_soup" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			id: "347ECCDFFF895D2A"
+			tasks: [{
+				id: "4E6304A02A06E70D"
+				item: { count: 1, id: "kaleidoscope_nether:wither_bone_soup" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			id: "42172BF9AD2B8D15"
+			tasks: [{
+				id: "199A59B0010E53B4"
+				item: { count: 1, id: "kaleidoscope_nether:poisonous_soup" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			id: "35811375ACC2FF3E"
+			tasks: [{
+				id: "2B0E54C5A09F4574"
+				item: { count: 1, id: "kaleidoscope_nether:chongqing_noodles" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			id: "5272B2AC4FB42585"
+			tasks: [{
+				id: "353EA03C45D5132D"
+				item: { count: 1, id: "kaleidoscope_nether:luosifen" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			id: "7F4BC712E8426640"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A26337F5D98ED23"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4B4F146E8A7181A0"
+				item: { count: 1, id: "kaleidoscope_nether:spicy_hoglin_ramen" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			id: "2F06E432C4A3DF21"
+			tasks: [{
+				id: "1167795C646CFFD3"
+				item: { count: 1, id: "kaleidoscope_nether:sauerkraut_fish" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "0163F79C41FDCF6F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49B944578AB90EC2"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "41FED67FA63301EC"
+				item: { count: 1, id: "kaleidoscope_nether:soul_return_rice" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			id: "125C7F7D09EF8CAB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E655ECA6A0F1D56"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "67DFC24EDCD21CB7"
+				item: { count: 1, id: "kaleidoscope_nether:strider_nether_wart_stew" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "31211390E8E0B10B"
+			tasks: [{
+				id: "36E532C75EEAEBEF"
+				item: { count: 1, id: "kaleidoscope_nether:warped_salad" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			id: "09FC4DCDBE3ACB87"
+			tasks: [{
+				id: "6B6C39EC874FCA25"
+				item: { count: 1, id: "kaleidoscope_nether:crimson_salad" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			id: "4370363754D17AF2"
+			tasks: [{
+				id: "2E4E5013F9D1EADA"
+				item: { count: 1, id: "kaleidoscope_nether:braised_strider" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			id: "2105F13AC82D8693"
+			tasks: [{
+				id: "7129639F54A601C3"
+				item: { count: 1, id: "kaleidoscope_nether:warped_hoglin_tenderloin_stew" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			id: "26008FA5DDE7940C"
+			tasks: [{
+				id: "2B95498EA0F3DA3D"
+				item: { count: 1, id: "kaleidoscope_nether:ghast_pasta" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			id: "1C1EF6F2790D8A07"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49FE67BC07B0C0CC"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C6D94B17CA29F2F"
+				item: { count: 1, id: "kaleidoscope_nether:star_ghast_pasta" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			id: "203CEA17A2954ECD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0A80DCD5731C43F6"
+					table_id: 4565428742916229598L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F470E821D06AB80"
+					table_id: 3238147910959094103L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0003D921983FA1F5"
+				item: { count: 1, id: "kaleidoscope_nether:soul_glazed_roast" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "15BA05F83FD15176"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77AB92EBC59FD126"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F85C8815FBDDDB7"
+				item: { count: 1, id: "kaleidoscope_nether:magma_cream_pudding" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 7.0d
+		}
+		{
+			id: "65A57E71D7B25CA8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "350699E9E9ABC0DA"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "586F9EFB8DC64CD3"
+				item: { count: 1, id: "kaleidoscope_nether:ghast_pudding" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			id: "269D728CC0EFAEDC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14C29162F6EB47E3"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1746282F12F3A2EF"
+				item: { count: 1, id: "kaleidoscope_nether:gilded_barbaric_roast" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "6FC1AA51BA915462"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "72E0E916CAA3CCA7"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6970D9EE55070CE5"
+				item: { count: 1, id: "kaleidoscope_nether:crimson_magma_stew" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "5983CBC4CEDF3090"
+			tasks: [{
+				id: "079D4A5830C24ED5"
+				item: { count: 1, id: "kaleidoscope_nether:poisonous_ghast_roast" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "39F37BF6C6669D35"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1BA668C86AF3BAFD"
+					table_id: 4565428742916229598L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27647F882D8DA774"
+					table_id: 3238147910959094103L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "36C5076759368AFA"
+				item: { count: 1, id: "kaleidoscope_nether:star_stew_meat" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "2E30168334ACFBF4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15E7CD2B8AFCF505"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "387A7B73554DBED8"
+				item: { count: 1, id: "kaleidoscope_nether:warped_cake" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			id: "372576CA8FA7D8E0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "243E18E59F661536"
+					table_id: 8061827839504350054L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68D95F185D1C8A62"
+					table_id: 3238147910959094103L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "70F33B731BC7FAC0"
+				item: { count: 1, id: "kaleidoscope_nether:golden_roast" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "7C49714BF70BE4E7"
+			tasks: [{
+				id: "14F16FD22FE87C96"
+				item: { count: 1, id: "kaleidoscope_nether:lava_jelly" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			id: "745F04B1C95FCB59"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "554FCE11C04295D5"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1359083C2FF4D058"
+				item: { count: 1, id: "kaleidoscope_nether:nether_caterpillar_sashimi" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			id: "3FED333FF342531A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08FA3E3F5928754F"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "689401827FED5967"
+				item: { count: 1, id: "kaleidoscope_nether:nether_fries_platter" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			id: "71630DEAF8288962"
+			tasks: [{
+				id: "52736FD2F911EBAC"
+				item: { count: 1, id: "kaleidoscope_nether:hoglin_tusk_braised_meat" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "69F1BEEEBB86A7B4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4FB7D99F5C86E353"
+					table_id: 4565428742916229598L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28569801FBB26AEE"
+					table_id: 3238147910959094103L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2E57A3C40C3BF7D5"
+				item: { count: 1, id: "kaleidoscope_nether:soul_pepper_stir_fry" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			id: "4CAB73B334ED010B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "755FDF0B9BE6B3F2"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59F9278697DC6D3B"
+				item: { count: 1, id: "kaleidoscope_nether:strider_shell_stir_fry" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			id: "68508D4E6D8070DD"
+			tasks: [{
+				id: "6A6995F4C44D6365"
+				item: { count: 1, id: "kaleidoscope_nether:fruit_platter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 7.0d
+		}
+		{
+			id: "4B60EDF8505A124C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B147A166125C3C7"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "177F0CBE5B5B8852"
+				item: { count: 1, id: "kaleidoscope_nether:ham_yogurt" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			id: "291AB8285D7C5931"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "71F65D3AF370FA2B"
+					table_id: 4565428742916229598L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "219A3765F30F569A"
+					table_id: 3238147910959094103L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "756305A2E425F15C"
+				item: { count: 1, id: "kaleidoscope_nether:soul_lamb_chop" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			id: "35089DB16FE256A2"
+			tasks: [{
+				id: "786AAC55F04E7E53"
+				item: { count: 1, id: "kaleidoscope_nether:ghast_kabob" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 9.0d
+		}
+		{
+			id: "7D80A1C8E5E4AB24"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5515A826B5395A86"
+					table_id: 4565428742916229598L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38EA7BF24BBFAFBF"
+					table_id: 3238147910959094103L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "42E0BE3EC44EC22E"
+				item: { count: 1, id: "kaleidoscope_nether:soul_strider_kabob" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 9.0d
+		}
+		{
+			id: "42A01571B89B8BD9"
+			tasks: [{
+				id: "375D8458C8CC543C"
+				item: { count: 1, id: "kaleidoscope_nether:golden_kabob" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			id: "6E65C30DE9969CED"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BE10643612D4B08"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "77D8BD5AC7ED13B0"
+				item: { count: 1, id: "kaleidoscope_nether:blazing_kabob" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			id: "43DA2EF8EF3FB345"
+			tasks: [{
+				id: "38E107C65C24E04D"
+				item: { count: 1, id: "kaleidoscope_nether:crimson_kabob" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			id: "6D5EF9D740C5C6EB"
+			tasks: [{
+				id: "1051FBBF2C4E3DEB"
+				item: { count: 1, id: "kaleidoscope_nether:warped_kabob" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			id: "08CB13DEFCD4259E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "546775A8D922F8A8"
+				table_id: 3238147910959094103L
+				type: "random"
+			}]
+			tasks: [{
+				id: "57E5B7995C431828"
+				item: { count: 1, id: "kaleidoscope_nether:forgetfulness_soup" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 10.0d
+		}
+		{
+			id: "22A2BC6F256D0496"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0455E2D3B79F99F3"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6254E7A5A946318B"
+				item: { count: 1, id: "kaleidoscope_nether:braised_lion_head" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "5070A4ACA7B2C097"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3841038A7D10FE1D"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0F9FB05CB0477E24"
+				item: { count: 1, id: "kaleidoscope_nether:braised_pork_rice" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			id: "74D7A604D46B6783"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45046B085EA46302"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "47DF31853E1C4210"
+				item: { count: 1, id: "kaleidoscope_nether:garlic_oysters" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			id: "2C638EF1C63F23E7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23F34DEE7B97D4A3"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "055264A39DB7BFE7"
+				item: { count: 1, id: "kaleidoscope_nether:couples_lung_slice" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			id: "7456A5EBE6CD0478"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "689613017464E7E0"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7373AD249FED5B10"
+				item: { count: 1, id: "kaleidoscope_nether:pepper_pork_belly_chicken_soup" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			id: "61EAA6EDA12C523F"
+			tasks: [{
+				id: "704E5B078721CEB8"
+				item: { count: 1, id: "kaleidoscope_nether:corn_carrot_pork_rib_soup" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			id: "11EF5A8E8AB1ECD3"
+			tasks: [{
+				id: "6C0F75D9991544BA"
+				item: { count: 1, id: "kaleidoscope_nether:mapo_tofu" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+	]
+}

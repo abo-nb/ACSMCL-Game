@@ -1,0 +1,53 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2d3924fb74413b99"
+	group: "761C5561B05165A9"
+	id: "2D3924FB74413B99"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["28F15203EBD1A1AC"]
+			id: "6A352868E8F45A65"
+			tasks: [{
+				id: "4D830E8A5620579B"
+				item: { count: 1, id: "create_integrated_farming:chicken_roost" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "6233BEB0854E7A42"
+			tasks: [{
+				id: "7D3EF138EA76D44F"
+				item: { count: 1, id: "create_integrated_farming:fishing_net" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "28F15203EBD1A1AC"
+			tasks: [{
+				id: "43DE75DE61208EF4"
+				item: { count: 1, id: "create_integrated_farming:roost" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0F484BF71C8C0BD9"
+			tasks: [{
+				id: "56D29DE5163A96AA"
+				item: { count: 1, id: "create_integrated_farming:vacuum_harvester" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+}

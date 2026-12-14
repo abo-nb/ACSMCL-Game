@@ -1,0 +1,138 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0153194cb82af542"
+	group: "0194D799786DF170"
+	id: "0153194CB82AF542"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2138782F4C561037"
+			tasks: [{
+				id: "18AC2CB0188D3E65"
+				item: { count: 1, id: "createimp:andesite_scrap_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "63F0F12DA0487519"
+			tasks: [{
+				id: "3B41E452C53E4791"
+				item: { count: 1, id: "createimp:network_manager" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "2D71453FBD2B3C1B"
+			tasks: [{
+				id: "3E61CAE45D0CD3E9"
+				item: { count: 1, id: "createimp:labeled_redstone_link" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "44B15F3BB84802DB"
+			rewards: [{
+				count: 2
+				id: "59C25E645C720B71"
+				item: {
+					count: 1
+					id: "create:sturdy_sheet"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2655E40A08D6360F"
+				item: { count: 1, id: "createimp:batch_mechanical_crafter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "66DF01A031B93426"
+			tasks: [{
+				id: "2633B4268032D64D"
+				item: { count: 1, id: "createimp:batch_repackager" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "4A10C99E8E577E1F"
+			tasks: [{
+				id: "40848347E468BA60"
+				item: { count: 1, id: "createimp:template_panel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "1C950A41C991DAD3"
+			rewards: [{
+				count: 2
+				id: "10AFFA56DA15E054"
+				item: {
+					count: 1
+					id: "create:sturdy_sheet"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "278E67FBDAABDDC1"
+				item: { count: 1, id: "createimp:work_warehouse" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "7AD85968A707C17A"
+			rewards: [{
+				count: 2
+				id: "70F9DA550E52EA75"
+				item: {
+					count: 1
+					id: "create:sturdy_sheet"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "726BF8036647B0BD"
+				item: { count: 1, id: "createimp:process_manager" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "35274391DBC02C33"
+			rewards: [{
+				count: 2
+				id: "38198BD4B35AAC14"
+				item: {
+					count: 1
+					id: "create:sturdy_sheet"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "28407CAC924101F9"
+				item: { count: 1, id: "createimp:redstone_link_router" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+	]
+}

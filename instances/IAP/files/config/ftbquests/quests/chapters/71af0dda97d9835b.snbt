@@ -1,0 +1,92 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "71af0dda97d9835b"
+	group: "0194D799786DF170"
+	id: "71AF0DDA97D9835B"
+	images: [ ]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3E8E7A631FBAE8BD"
+			tasks: [{
+				id: "7B7FBC0125D17AFD"
+				item: { count: 1, id: "aeronautics_utility_objects:brass_universal_joint" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "654B0CC72C332E2B"
+			tasks: [{
+				id: "49C5B71CA8311BE3"
+				item: { count: 1, id: "aeronautics_utility_objects:universal_joint_rod2" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "19E20582F5AFBB18"
+			tasks: [{
+				id: "222AB5DD9419CB24"
+				item: { count: 1, id: "aeronautics_utility_objects:universal_joint_rod" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "72AFD99604D13BD6"
+			tasks: [{
+				id: "75B88A654040E723"
+				item: { count: 1, id: "aeronautics_utility_objects:hydraulic_connection_head" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "461ED3EF723FC477"
+			tasks: [{
+				id: "64DCA7380088B423"
+				item: { count: 1, id: "aeronautics_utility_objects:hydraulic_hinge_head" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "774D0E6A90464883"
+			tasks: [{
+				id: "2A86F3DF63E5B3A8"
+				item: { count: 1, id: "aeronautics_utility_objects:hydraulic_regulator" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "1BA22564A5F5CE9C"
+			tasks: [{
+				id: "08EE20FA755EEEC9"
+				item: { count: 1, id: "aeronautics_utility_objects:hydraulic_rod" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "49F5FFF29BF9A7A7"
+			tasks: [{
+				id: "10B073A9C9725861"
+				item: { count: 1, id: "aeronautics_utility_objects:damping_stress_bearing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+	]
+}

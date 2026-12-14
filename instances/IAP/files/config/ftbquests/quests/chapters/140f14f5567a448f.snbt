@@ -1,0 +1,841 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "140f14f5567a448f"
+	group: ""
+	id: "140F14F5567A448F"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "486C49F519440AFC"
+			tasks: [{
+				id: "1296606639D0BF91"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "5ABAE21DD1A9B42B"
+			rewards: [{
+				id: "55D829319E0B6011"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "32F2BA0641913D7D"
+				item: { count: 1, id: "farmersdelight:milk_bottle" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			id: "5D50B4767AF70E37"
+			tasks: [{
+				id: "7A176A554CFF0867"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "40DADC0E3FD35030"
+			tasks: [{
+				id: "46FE3673428C5FD5"
+				item: { count: 1, id: "farmersdelight:iron_knife" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "3470E63450040915"
+			tasks: [{
+				id: "07E4E06D9895134C"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			id: "06ECF458EC3B1810"
+			tasks: [{
+				id: "6F25799E72050395"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "40A0D964E98277EE"
+			tasks: [{
+				id: "2EFCE88DF2A6CA17"
+				item: { count: 1, id: "farmersdelight:onion" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "36E1AA360D6E1F6B"
+			tasks: [{
+				id: "56B004EF714D3D64"
+				item: { count: 1, id: "farmersdelight:cabbage" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			id: "76981B84D698AF42"
+			tasks: [{
+				id: "663A1D8A787F3184"
+				item: { count: 1, id: "farmersdelight:tomato" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			id: "708170B6C0C9B877"
+			tasks: [{
+				id: "7BB554426C3F9A9D"
+				item: { count: 1, id: "farmersdelight:bamboo_basket" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "086DC359C9017D63"
+			tasks: [{
+				id: "113DEA9369B0F138"
+				item: { count: 1, id: "farmersdelight:rice" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "63600B8BFA1EC2FE"
+			tasks: [{
+				id: "7C1482C5C1F24669"
+				item: { count: 1, id: "farmersdelight:cooked_rice" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "69C4949114224A8D"
+			tasks: [{
+				id: "6ACFEF307C0725A9"
+				item: { count: 1, id: "farmersdelight:pumpkin_slice" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			id: "0FBC09F4373A7E16"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67967BF4606A75BD"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E661BF6A6037FC6"
+				item: { count: 1, id: "farmersdelight:stuffed_pumpkin_block" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "077612549B87EF5D"
+			tasks: [{
+				id: "11653217D68BCD00"
+				item: { count: 1, id: "farmersdelight:tomato_sauce" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "3B231335BBBE7BED"
+			tasks: [{
+				id: "635D5796DFD4B381"
+				item: { count: 1, id: "farmersdelight:melon_popsicle" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			id: "5B75D8CB1D76F361"
+			tasks: [{
+				id: "3077B8266D44739B"
+				item: { count: 1, id: "farmersdelight:cabbage_rolls" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "7AAEBC06924E41EC"
+			tasks: [{
+				id: "3524D03BB14E486E"
+				item: { count: 1, id: "farmersdelight:apple_pie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "053F6BCBA9BFE70C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B05B54BFB6B5DD3"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D034F3CEC70385B"
+				item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "7EFF576B9B4AAAB6"
+			tasks: [{
+				id: "7F562F86FA33BB63"
+				item: { count: 1, id: "farmersdelight:chocolate_pie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "7B0EDA736793C47A"
+			tasks: [{
+				id: "5DC92E59AAA3A74A"
+				item: { count: 1, id: "farmersdelight:rope" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "6E317FF71ABD1778"
+			tasks: [{
+				id: "3866770A279D1F73"
+				item: { count: 1, id: "farmersdelight:sweet_berry_cookie" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "74B35E39D5EA518C"
+			tasks: [{
+				id: "62FBCE8CBC89EF36"
+				item: { count: 1, id: "farmersdelight:honey_cookie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "04A8D00CE7DDB8F2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59FE0CF9CE500DAF"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0A083E56FA4F0D70"
+				item: { count: 1, id: "farmersdelight:glow_berry_custard" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "35FFEC909DC6DC36"
+			tasks: [{
+				id: "77653D7EB9A2FE08"
+				item: { count: 1, id: "farmersdelight:bacon_and_eggs" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "096AE04277A61C22"
+			tasks: [{
+				id: "4DAE6EE564A6D79D"
+				item: { count: 1, id: "farmersdelight:fried_egg" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "47E507E2E3C133F0"
+			tasks: [{
+				id: "10822007F3D11ED2"
+				item: { count: 1, id: "farmersdelight:hot_cocoa" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			id: "7F7E8A394543C281"
+			tasks: [{
+				id: "2CEE8D27B6E690ED"
+				item: { count: 1, id: "farmersdelight:mixed_salad" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			id: "5ED2187231454AB9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66AE1E78801A1839"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "615467C834DDD59D"
+				item: { count: 1, id: "farmersdelight:nether_salad" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			id: "6F0979482D7F7448"
+			tasks: [{
+				id: "29FF1A36AB547302"
+				item: { count: 1, id: "farmersdelight:apple_cider" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			id: "72E145563BE44C2C"
+			tasks: [{
+				id: "521891B015341F20"
+				item: { count: 1, id: "farmersdelight:melon_juice" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			id: "4A102254E49BA9B5"
+			tasks: [{
+				id: "4F5E12B39008FE07"
+				item: { count: 1, id: "farmersdelight:beef_patty" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			id: "43F8901182B1E1A4"
+			tasks: [{
+				id: "03BA04CC9DC04323"
+				item: { count: 1, id: "farmersdelight:cooked_chicken_cuts" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			id: "450EAD323C209B03"
+			tasks: [{
+				id: "44B6F19CC3D22755"
+				item: { count: 1, id: "farmersdelight:cooked_bacon" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			id: "531BF51B0835D64A"
+			tasks: [{
+				id: "15911FDB4B0754D8"
+				item: { count: 1, id: "farmersdelight:barbecue_stick" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			id: "1121ECA2A716FC8D"
+			tasks: [{
+				id: "62A660343BFBAD0F"
+				item: { count: 1, id: "farmersdelight:kelp_roll_slice" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			id: "4631D8FA2544A580"
+			tasks: [{
+				id: "5612ACDFA23B6CBA"
+				item: { count: 1, id: "farmersdelight:fruit_salad" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			id: "723E8D377BF1127E"
+			tasks: [{
+				id: "0E302C88B11F02F6"
+				item: { count: 1, id: "farmersdelight:salmon_roll" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "43690D9CFE2BA06B"
+			tasks: [{
+				id: "0A0FC608B3C448A5"
+				item: { count: 1, id: "farmersdelight:cod_roll" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			id: "1FC2F995259AD052"
+			tasks: [{
+				id: "305A6D6F280D47FD"
+				item: { count: 1, id: "farmersdelight:wild_beetroots" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			id: "4F7ED00F015BCF65"
+			tasks: [{
+				id: "257C0C1D6C4F00AD"
+				item: { count: 1, id: "farmersdelight:egg_sandwich" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			id: "4A252C1AB4FB8207"
+			tasks: [{
+				id: "7C724C4CE17A4C32"
+				item: { count: 1, id: "farmersdelight:chicken_sandwich" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			id: "033E9D8E5849FB00"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "356F5D1C44906D45"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "088734A3ABB3A1C0"
+				item: { count: 1, id: "farmersdelight:hamburger" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			id: "572CF124BF64FACE"
+			tasks: [{
+				id: "686266CD3828E369"
+				item: { count: 1, id: "farmersdelight:bacon_sandwich" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			id: "1770FEC048B873B2"
+			tasks: [{
+				id: "56F1333EC75893DC"
+				item: { count: 1, id: "farmersdelight:mutton_wrap" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			id: "1C50B3E8D127E7E0"
+			tasks: [{
+				id: "46159A2104A06BAD"
+				item: { count: 1, id: "farmersdelight:dumplings" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			id: "0015E01998E8355B"
+			tasks: [{
+				id: "3B71666CCA3BE375"
+				item: { count: 1, id: "farmersdelight:stuffed_potato" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			id: "6643236150CFE8EA"
+			tasks: [{
+				id: "575A1CA9A36C8A80"
+				item: { count: 1, id: "farmersdelight:bone_broth" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			id: "58A90DEEE6B8E9DE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3DED47BE761D5C66"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1975F25085EF1BD1"
+				item: { count: 1, id: "farmersdelight:beef_stew" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			id: "2A19993186241575"
+			tasks: [{
+				id: "543AFB09274671CD"
+				item: { count: 1, id: "farmersdelight:chicken_soup" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			id: "051A536E7963BC03"
+			tasks: [{
+				id: "6A8EAED0FE8F3273"
+				item: { count: 1, id: "farmersdelight:fish_stew" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "7FC16231C33750D9"
+			tasks: [{
+				id: "4CA55C74863C6F86"
+				item: { count: 1, id: "farmersdelight:vegetable_soup" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			id: "7539BD7708C90DD3"
+			tasks: [{
+				id: "361973F1CE406519"
+				item: { count: 1, id: "farmersdelight:fried_rice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			id: "49D6F52C05420E23"
+			tasks: [{
+				id: "2CFFDF80670B63E0"
+				item: { count: 1, id: "farmersdelight:pumpkin_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			id: "3FCA7AA280CAC93F"
+			tasks: [{
+				id: "6AC58D572D59AEC9"
+				item: { count: 1, id: "farmersdelight:mushroom_rice" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			id: "7A8FCBC07E54E012"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F3A517E17E630E7"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "117DD2A43B362483"
+				item: { count: 1, id: "farmersdelight:baked_cod_stew" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			id: "1B17B86FE4B91810"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37F206A3B50BDD29"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "770132F9C2958680"
+				item: { count: 1, id: "farmersdelight:roasted_mutton_chops" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "6EACFA44C26204EA"
+			tasks: [{
+				id: "737931542BD0B0ED"
+				item: { count: 1, id: "farmersdelight:noodle_soup" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			id: "041E54A141A1CA42"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4584FCD9B195C268"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "28CF3ADDE47304DF"
+				item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "3D91A58B3B5374B7"
+			tasks: [{
+				id: "2FF53FB01879A1D7"
+				item: { count: 1, id: "farmersdelight:pasta_with_mutton_chop" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "1992BBCC4D1F1CC6"
+			tasks: [{
+				id: "132C0CAB45057013"
+				item: { count: 1, id: "farmersdelight:vegetable_noodles" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "781A4C57DE0FE5F8"
+			tasks: [{
+				id: "1A094FAC874D01E7"
+				item: { count: 1, id: "farmersdelight:steak_and_potatoes" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "6C73DC45BC3517DB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7638A00117B08000"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BDDE3F3465C0BCE"
+				item: { count: 1, id: "farmersdelight:ratatouille" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			id: "0AA474F943ACDE73"
+			tasks: [{
+				id: "4B935FFDBAC2FE0D"
+				item: { count: 1, id: "farmersdelight:squid_ink_pasta" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "14AB3B9C4AFA35F7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48D1E537C322586D"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E3D4C443EC13D21"
+				item: { count: 1, id: "farmersdelight:roast_chicken_block" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "443769C682FE66CC"
+			tasks: [{
+				id: "0003AE0D451E7F46"
+				item: { count: 1, id: "farmersdelight:grilled_salmon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "382A25F2B57745A7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0011908F9EBBA1AA"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "621A9AB84CC4701C"
+				item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "4BB47E362C834CC6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "644C387EB22032C3"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "706460D5D47B686C"
+				item: { count: 1, id: "farmersdelight:shepherds_pie_block" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			id: "5DF4C9BE8A8BCE55"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5CFE505EB524F398"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "72FBBF71E3178234"
+				item: { count: 1, id: "farmersdelight:rice_roll_medley_block" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "55736C53F7604FF6"
+			tasks: [{
+				id: "34910230212FD8E9"
+				item: { count: 1, id: "farmersdelight:dog_food" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "4AF6F30E0A823681"
+			tasks: [{
+				id: "30FE5D9FDD39DECC"
+				item: { count: 1, id: "farmersdelight:horse_feed" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			id: "3843B1AEC9180A84"
+			tasks: [{
+				id: "7FFAAED94D7EE2E8"
+				item: { count: 1, id: "farmersdelight:onion_soup" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "172E10C67A1BCDA6"
+			tasks: [{
+				id: "0B2273ABB4B5A5F8"
+				item: { count: 1, id: "farmersdelight:gleaming_salad_block" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			id: "46638E1BA3173C8A"
+			tasks: [{
+				id: "54E1F54EB91BF54C"
+				item: { count: 1, id: "farmersdelight:raw_pasta" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+	]
+}

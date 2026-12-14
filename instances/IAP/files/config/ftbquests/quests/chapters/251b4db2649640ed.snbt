@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "251b4db2649640ed"
+	group: "0194D799786DF170"
+	id: "251B4DB2649640ED"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7FA0D3536C3B9B26"
+			tasks: [{
+				id: "086BF67C20D51F22"
+				item: { count: 1, id: "createfirefightingadd:fire_hose" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "3BE11D3F1D927E74"
+			tasks: [{
+				id: "7D68BE23D38FCBB3"
+				item: { count: 1, id: "createfirefightingadd:high_pressure_pump" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "76FD78C8246B6677"
+			tasks: [{
+				id: "16ABE48B9478EBB5"
+				item: { count: 1, id: "createfirefightingadd:water_intake" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "48D597EBD33C7815"
+			tasks: [{
+				id: "71B58A2D8544AE3A"
+				item: { count: 1, id: "createfirefightingadd:cone_nozzle" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "470AFD64101FA9AC"
+			tasks: [{
+				id: "7D017961E18EEB4B"
+				item: { count: 1, id: "createfirefightingadd:flat_nozzle" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "723EB32B9A59B6B0"
+			tasks: [{
+				id: "22AD2254601B22BC"
+				item: { count: 1, id: "createfirefightingadd:bucket_controller" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "0945AFDE2660908A"
+			tasks: [{
+				id: "38D435FBF26581AB"
+				item: { count: 1, id: "createfirefightingadd:fire_hose_connector" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "0A7004C9DA2C9C7D"
+			tasks: [{
+				id: "58266ED8BD12376C"
+				item: { count: 1, id: "createfirefightingadd:pipeline_turbine" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "3B975D79822A761D"
+			tasks: [{
+				id: "3233538739CFC2C6"
+				item: { count: 1, id: "createfirefightingadd:fire_pole" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "542BD4DA1468AF3F"
+			tasks: [{
+				id: "6594CCB26F72A58C"
+				item: { count: 1, id: "createfirefightingadd:fluid_flow_meter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "70C34EB595EE19F1"
+			tasks: [{
+				id: "13D7795C62123D8B"
+				item: { count: 1, id: "createfirefightingadd:fire_hydrant_cabinet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "4B5ED693E5934EA7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48E41D724E289F09"
+				table_id: 3634588411079423172L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "223DF72B1318AC2E"
+				item: { count: 1, id: "createfirefightingadd:pneumatic_hammer" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "388238DC379EA54F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F2EAB2D0F3A55EE"
+				table_id: 3634588411079423172L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "57B696FD24913568"
+				item: { components: { "create:banktank_air": 900 }, count: 1, id: "createfirefightingadd:multipurpose_backtank" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "65A66AA58F5103E7"
+			tasks: [{
+				id: "5F58316A5DB50D78"
+				item: { count: 1, id: "createfirefightingadd:handheld_nozzle_controller" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+	]
+}

@@ -1,0 +1,58 @@
+{
+	id: "764E2C19BBDD020F"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 10
+			id: "37FAEBBC62548360"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 0.75f
+		}
+		{
+			count: 16
+			id: "3253B8A438387E9D"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+		}
+		{
+			count: 6
+			id: "68BCE403B052E982"
+			item: {
+				count: 1
+				id: "create:sturdy_sheet"
+			}
+			weight: 0.5f
+		}
+		{
+			count: 16
+			id: "397C6AA1E57084FA"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+		}
+		{
+			count: 6
+			id: "4466F81199FBB596"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 0.65f
+		}
+		{
+			id: "77DAB9A83C6C1C6C"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 0.5f
+		}
+	]
+}

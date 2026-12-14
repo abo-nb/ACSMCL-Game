@@ -1,0 +1,89 @@
+{
+	id: "3270A6E72B23F4C4"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			count: 3
+			id: "78E6E64A9D7255C7"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+		}
+		{
+			count: 3
+			id: "7AE403EBDF3DC68E"
+			item: {
+				count: 1
+				id: "simulated:gyroscopic_mechanism"
+			}
+		}
+		{
+			count: 2
+			id: "02CCD4B695869AC2"
+			item: {
+				count: 1
+				id: "northstar:hardened_precision_mechanism"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "299EA2326073B474"
+			item: {
+				count: 1
+				id: "createnetherindustry:mysterious_ancient_mechanism"
+			}
+			weight: 0.25f
+		}
+		{
+			count: 5
+			id: "684421EC51CDF214"
+			item: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+		}
+		{
+			count: 10
+			id: "63A9D9F7752E28AA"
+			item: {
+				count: 1
+				id: "create:mechanical_crafter"
+			}
+		}
+		{
+			count: 2
+			id: "051A5487F67ED9DC"
+			item: {
+				count: 1
+				id: "create:crushing_wheel"
+			}
+		}
+		{
+			count: 32
+			id: "7F816436BBE9BA89"
+			item: {
+				count: 1
+				id: "create:track"
+			}
+			weight: 0.7f
+		}
+		{
+			count: 8
+			id: "1DD997B70A3A8D34"
+			item: {
+				count: 1
+				id: "create:factory_gauge"
+			}
+		}
+		{
+			count: 8
+			id: "73DD53010022A988"
+			item: {
+				count: 1
+				id: "create:stock_link"
+			}
+		}
+	]
+}

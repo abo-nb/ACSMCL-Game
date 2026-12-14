@@ -1,0 +1,159 @@
+{
+	id: "3F5BA940C4E149DE"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 8
+			id: "64C8E340C151DB71"
+			item: {
+				count: 1
+				id: "minecraft:beef"
+			}
+		}
+		{
+			count: 8
+			id: "7D65186D6C777862"
+			item: {
+				count: 1
+				id: "minecraft:mutton"
+			}
+		}
+		{
+			count: 8
+			id: "33A8C5BFE185AF1A"
+			item: {
+				count: 1
+				id: "minecraft:chicken"
+			}
+		}
+		{
+			count: 5
+			id: "6A54D6AC221CFDEA"
+			item: {
+				count: 1
+				id: "minecraft:rabbit"
+			}
+		}
+		{
+			count: 3
+			id: "6C7C50FEC3488D99"
+			item: {
+				count: 1
+				id: "ends_delight:shulker_meat"
+			}
+		}
+		{
+			count: 8
+			id: "52F57C8BDDABD2BF"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:raw_pork_belly"
+			}
+		}
+		{
+			count: 3
+			id: "6E7A1139740C382C"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:red_chili"
+			}
+		}
+		{
+			count: 4
+			id: "6E35B2DF91628714"
+			item: {
+				count: 1
+				id: "minecraft:beef"
+			}
+		}
+		{
+			count: 4
+			id: "0C7BC95B34CA7C9F"
+			item: {
+				count: 1
+				id: "minecraft:mutton"
+			}
+		}
+		{
+			count: 4
+			id: "601ECD5CA4462C2F"
+			item: {
+				count: 1
+				id: "minecraft:chicken"
+			}
+		}
+		{
+			count: 3
+			id: "20B8ED463B3EC8AE"
+			item: {
+				count: 1
+				id: "minecraft:rabbit"
+			}
+		}
+		{
+			count: 3
+			id: "46031EF5AB43EFE9"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:raw_pork_belly"
+			}
+		}
+		{
+			count: 5
+			id: "3261571A2B4AE311"
+			item: {
+				count: 1
+				id: "rusticdelight:calamari"
+			}
+		}
+		{
+			count: 3
+			id: "10D086313F02B370"
+			item: {
+				count: 1
+				id: "trailandtales_delight:golden_crystal_crabapple"
+			}
+		}
+		{
+			count: 5
+			id: "13021A3D80F28977"
+			item: {
+				count: 1
+				id: "trailandtales_delight:pitcher_plant"
+			}
+		}
+		{
+			count: 5
+			id: "16776F9143BB1271"
+			item: {
+				count: 1
+				id: "minecraft:torchflower"
+			}
+		}
+		{
+			count: 5
+			id: "46ACD061D1463D86"
+			item: {
+				count: 1
+				id: "trailandtales_delight:lantern_fruit"
+			}
+		}
+		{
+			count: 2
+			id: "2DF4E4A1963B542B"
+			item: {
+				count: 1
+				id: "trailandtales_delight:golden_lantern_fruit"
+			}
+		}
+		{
+			count: 6
+			id: "742677D3E5D403AB"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:raw_donkey_meat"
+			}
+		}
+	]
+}

@@ -1,0 +1,54 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1b64fa599bb93b7b"
+	group: "0194D799786DF170"
+	id: "1B64FA599BB93B7B"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7A4A0792153EB888"
+			tasks: [{
+				id: "03AAF3B7F8DE4B63"
+				item: { count: 1, id: "moreburners:copper_coil" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3CD0B44C8A3FC6AD"
+			tasks: [{
+				id: "6D2739E64615BB09"
+				item: { count: 1, id: "moreburners:nickel_coil" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A4A0792153EB888"]
+			id: "1F28C42B321CC4B8"
+			tasks: [{
+				id: "4E3FF163BAF1DCBC"
+				item: { count: 1, id: "moreburners:electric_burner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3CD0B44C8A3FC6AD"]
+			id: "08BF69F8B685EA45"
+			tasks: [{
+				id: "7FE8B58DEA19A669"
+				item: { count: 1, id: "moreburners:heat_upgrade" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+	]
+}

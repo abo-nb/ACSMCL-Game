@@ -1,0 +1,346 @@
+{
+	id: "6FE15DB4E602FB66"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 5
+			id: "71898A75E9007703"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato"
+			}
+		}
+		{
+			count: 5
+			id: "2E4CACE43CA26EC7"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage"
+			}
+		}
+		{
+			count: 5
+			id: "16B421C17BDFF5A2"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:lettuce"
+			}
+		}
+		{
+			count: 5
+			id: "00C419777C88F0BC"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:caterpillar"
+			}
+		}
+		{
+			count: 5
+			id: "21A7CC7166EF5512"
+			item: {
+				count: 1
+				id: "farmersdelight:onion"
+			}
+		}
+		{
+			count: 5
+			id: "1CA019160903445C"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:red_chili"
+			}
+		}
+		{
+			count: 5
+			id: "7912746CA48BA3E2"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:green_chili"
+			}
+		}
+		{
+			count: 5
+			id: "3E8542F2B270D960"
+			item: {
+				count: 1
+				id: "dumplings_delight:eggplant"
+			}
+		}
+		{
+			count: 5
+			id: "18A9244AC474352E"
+			item: {
+				count: 1
+				id: "dumplings_delight:garlic"
+			}
+		}
+		{
+			count: 5
+			id: "3F1895BC8A965C42"
+			item: {
+				count: 1
+				id: "dumplings_delight:greenonion"
+			}
+		}
+		{
+			count: 5
+			id: "52C67A18FC0D9611"
+			item: {
+				count: 1
+				id: "dumplings_delight:chinese_cabbage"
+			}
+		}
+		{
+			count: 5
+			id: "0EF5946168AAB25D"
+			item: {
+				count: 1
+				id: "dumplings_delight:garlic_chive"
+			}
+		}
+		{
+			count: 5
+			id: "31C8FDA5D02619A9"
+			item: {
+				count: 1
+				id: "dumplings_delight:fennel"
+			}
+		}
+		{
+			count: 3
+			id: "43048902521C8F29"
+			item: {
+				count: 1
+				id: "minecraft:chicken"
+			}
+		}
+		{ id: "48BE40B0D7AE7789", item: { count: 1, id: "minecraft:rabbit" } }
+		{
+			count: 3
+			id: "53D92314B06F6BAA"
+			item: {
+				count: 1
+				id: "minecraft:mutton"
+			}
+		}
+		{
+			count: 3
+			id: "071B607727825CBF"
+			item: {
+				count: 1
+				id: "minecraft:beef"
+			}
+		}
+		{
+			count: 3
+			id: "10CF4703478652DC"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+		}
+		{
+			count: 3
+			id: "1344B5F4E0787447"
+			item: {
+				count: 1
+				id: "minecraft:salmon"
+			}
+		}
+		{ id: "29AF41874DC2AA1E", item: { count: 1, id: "kaleidoscope_chinesefood:yellow_croaker" } }
+		{
+			id: "6C0124ADDD3BC1A3"
+			type: "xp"
+			xp: 32
+		}
+		{
+			count: 3
+			id: "29FCDC7471F9DF93"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:raw_dough"
+			}
+		}
+		{
+			count: 5
+			id: "47843C1E838862D5"
+			item: {
+				count: 1
+				id: "farmersdelight:rice"
+			}
+		}
+		{
+			count: 5
+			id: "3AE6B45F98805A3B"
+			item: {
+				count: 1
+				id: "minecraft:beetroot"
+			}
+		}
+		{
+			count: 5
+			id: "535F2418B9B82043"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+		}
+		{
+			count: 5
+			id: "054AB916961595DB"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+		}
+		{
+			count: 5
+			id: "78CC39E978B25F8B"
+			item: {
+				count: 1
+				id: "minecraft:brown_mushroom"
+			}
+		}
+		{
+			count: 5
+			id: "330BF3836C8AA5C4"
+			item: {
+				count: 1
+				id: "minecraft:red_mushroom"
+			}
+		}
+		{
+			count: 5
+			id: "35EC9C4E2B3394EE"
+			item: {
+				count: 1
+				id: "minecraft:sweet_berries"
+			}
+		}
+		{
+			count: 3
+			id: "49DF5BB787205CBA"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+		}
+		{
+			count: 5
+			id: "5485677A697866E2"
+			item: {
+				count: 1
+				id: "minecraft:potato"
+			}
+		}
+		{ id: "5AA0EFAFEF297109", item: { count: 1, id: "minecraft:melon" } }
+		{ id: "167C6090390E1FBE", item: { count: 1, id: "minecraft:pumpkin" } }
+		{
+			count: 3
+			id: "3DD0F18CD19B149D"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:raw_pork_belly"
+			}
+		}
+		{
+			count: 2
+			id: "1061092F2D7BBBBA"
+			item: {
+				count: 1
+				id: "kaleidoscope_chinesefood:chinese_sauerkraut"
+			}
+		}
+		{ id: "01490A997EC384A0", item: { count: 1, id: "kaleidoscope_chinesefood:corn_ristra" } }
+		{
+			count: 3
+			id: "104D05DEA09263C2"
+			item: {
+				count: 1
+				id: "kaleidoscope_grilling:sweet_potato"
+			}
+		}
+		{ id: "7D9AA4B07F0D202D", item: { count: 1, id: "kaleidoscope_grilling:houttuynia" } }
+		{
+			count: 3
+			id: "0AC83AD4FC49ED08"
+			item: {
+				count: 1
+				id: "kaleidoscope_grilling:sichuan_pepper"
+			}
+		}
+		{
+			count: 2
+			id: "00E970C3165BD182"
+			item: {
+				count: 1
+				id: "rusticdelight:bell_pepper_green"
+			}
+		}
+		{
+			count: 2
+			id: "68C59818BA6D8FDE"
+			item: {
+				count: 1
+				id: "rusticdelight:bell_pepper_yellow"
+			}
+		}
+		{
+			count: 2
+			id: "54410608DC28714E"
+			item: {
+				count: 1
+				id: "rusticdelight:bell_pepper_red"
+			}
+		}
+		{
+			count: 2
+			id: "0F8D85F4230DCB89"
+			item: {
+				count: 1
+				id: "rusticdelight:calamari"
+			}
+		}
+		{
+			count: 3
+			id: "3AEFE6A4A83EE134"
+			item: {
+				count: 1
+				id: "minecraft:pitcher_plant"
+			}
+		}
+		{
+			count: 3
+			id: "1139A6FCC21FA89E"
+			item: {
+				count: 1
+				id: "minecraft:torchflower"
+			}
+		}
+		{
+			count: 3
+			id: "1D048F05C349B658"
+			item: {
+				count: 1
+				id: "trailandtales_delight:crystal_crabapple"
+			}
+		}
+		{
+			count: 3
+			id: "706AF9B115A16928"
+			item: {
+				count: 1
+				id: "trailandtales_delight:lantern_fruit"
+			}
+		}
+		{
+			count: 3
+			id: "3FD55EAA8CC53262"
+			item: {
+				count: 1
+				id: "kaleidoscope_cookery:raw_donkey_meat"
+			}
+		}
+	]
+}

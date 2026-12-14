@@ -1,0 +1,84 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5b0e354065e77f9b"
+	group: "0194D799786DF170"
+	id: "5B0E354065E77F9B"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4F4960AF62BAB889"
+			tasks: [{
+				id: "099E950329C94FE8"
+				item: { count: 1, id: "create_hypertube:hypertube" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4F4960AF62BAB889"]
+			id: "33662EDF6F10262F"
+			tasks: [{
+				id: "67A7830695F43513"
+				item: { count: 1, id: "create_hypertube:hypertube_entrance" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4F4960AF62BAB889"]
+			id: "46B06B878CBC8FF7"
+			tasks: [{
+				id: "612231F51272AF1C"
+				item: { count: 1, id: "create_hypertube:hypertube_accelerator" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "468BEFA8066E56D6"
+			tasks: [{
+				id: "40BA9A46E0848FE5"
+				item: { count: 1, id: "create_hypertube:redstone_detector_tube_attachment" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "37652666DE8BDA70"
+			tasks: [{
+				id: "3DDEC9A33B1D2829"
+				item: { count: 1, id: "create_hypertube:tube_scanner_attachment" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "1F928CA2A6834524"
+			tasks: [{
+				id: "5E79C6C48EEB092A"
+				item: { count: 1, id: "create_hypertube:hypertube_junction" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "789C63658F89C0C8"
+			tasks: [{
+				id: "4EAB536156374E16"
+				item: { count: 1, id: "create_hypertube:hypertube_funnel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,203 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0b8bf37d7d71fd20"
+	group: "0194D799786DF170"
+	id: "0B8BF37D7D71FD20"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0BB76034A96186A6"]
+			id: "09CDEB42C283DE67"
+			rewards: [
+				{
+					id: "17BB1104CF6E3226"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "213B1C9E53954CB8"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "549DE2C57D06941A"
+					table_id: 8524799633696555535L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1EC6B9AAD4DD636B"
+					item: { count: 1, id: "createdieselgenerators:pumpjack_bearing" }
+					type: "item"
+				}
+				{
+					id: "3D7FE28F292CCE9F"
+					item: { count: 1, id: "createdieselgenerators:pumpjack_crank" }
+					type: "item"
+				}
+				{
+					id: "4B59578C8B122F58"
+					item: { count: 1, id: "createdieselgenerators:pumpjack_head" }
+					type: "item"
+				}
+				{
+					id: "0F994860895448EC"
+					item: { count: 1, id: "createdieselgenerators:pumpjack_hole" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["09CDEB42C283DE67"]
+			id: "05DBAD5E5F94518E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7933DA33F3919867"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "08B85A5C39584E1C"
+				item: { count: 1, id: "createdieselgenerators:diesel_engine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["05DBAD5E5F94518E"]
+			id: "77675EE66434FDCA"
+			tasks: [{
+				id: "6E04EAB20045ED0E"
+				item: { count: 1, id: "createdieselgenerators:large_diesel_engine" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["05DBAD5E5F94518E"]
+			id: "447CDF7ABABA8D22"
+			tasks: [{
+				id: "7FE28D39B9467577"
+				item: { count: 1, id: "createdieselgenerators:huge_diesel_engine" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "0BB76034A96186A6"
+			tasks: [{
+				id: "69B408B83D4D730F"
+				item: { count: 1, id: "createdieselgenerators:oil_scanner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "5283695AEA264440"
+			tasks: [{
+				id: "2ED4F941EA43454D"
+				item: { count: 1, id: "createdieselgenerators:burner" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02126315FA409BA4"]
+			id: "1088CD5C895ED926"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DBE91768F233080"
+				table_id: 328160242468730257L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F6D5079F67CF3A1"
+				item: { count: 1, id: "createdieselgenerators:chemical_sprayer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1088CD5C895ED926"]
+			id: "4AFE9C1FA0E136A7"
+			tasks: [{
+				id: "1813CF20BA1954CE"
+				item: { count: 1, id: "createdieselgenerators:chemical_turret" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09CDEB42C283DE67"]
+			id: "39BC9B6304460C2A"
+			tasks: [{
+				id: "28838C6CAD0DDCB8"
+				item: { count: 1, id: "createdieselgenerators:oil_barrel" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			id: "02126315FA409BA4"
+			tasks: [{
+				id: "66417BD0F52A16DD"
+				item: { count: 1, id: "createdieselgenerators:lighter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1088CD5C895ED926"]
+			id: "407CCF40D561014C"
+			tasks: [{
+				id: "3FC2FFE48ABC5CCB"
+				item: { count: 1, id: "createdieselgenerators:chemical_sprayer_lighter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["05DBAD5E5F94518E"]
+			id: "4ED3612D1F56E81E"
+			tasks: [{
+				id: "7F6A01FE9BD14A69"
+				item: { count: 1, id: "createdieselgenerators:engine_silencer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["05DBAD5E5F94518E"]
+			id: "44AD09D94CAFB7D2"
+			tasks: [{
+				id: "661B5B262DA12A9C"
+				item: { count: 1, id: "createdieselgenerators:engine_turbocharger" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+	]
+}

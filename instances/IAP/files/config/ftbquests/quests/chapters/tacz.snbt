@@ -1,0 +1,94 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tacz"
+	group: ""
+	id: "55F7681D6017021A"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1F1AAD36E70A74FC"
+			rewards: [
+				{
+					count: 5
+					id: "71A88CC114A0B33F"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "193972EE19C841D3"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "42C557B5411B946B"
+				item: { count: 1, id: "tacz:gun_smith_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F1AAD36E70A74FC"]
+			id: "6B4AEB5CE29362FA"
+			tasks: [{
+				id: "7E6B6FCC844EACB1"
+				item: { components: { "minecraft:custom_data": { BlockId: "create_armorer:create_workbench" } }, count: 1, id: "tacz:workbench_b" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1F1AAD36E70A74FC"]
+			id: "5C0CF62129898335"
+			tasks: [{
+				id: "20E440FBD77E15D5"
+				item: { components: { "minecraft:custom_data": { BlockId: "immersive_armorer:workbench" } }, count: 1, id: "tacz:workbench_b" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6B4AEB5CE29362FA"]
+			id: "48195B9793448F21"
+			tasks: [{
+				id: "43C9280BFD125CA6"
+				item: { components: { "minecraft:custom_data": { GunCurrentAmmoCount: 1, GunFireMode: "SEMI", GunId: "create_armorer:special_melee_wrench", HasBulletInBarrel: 1b } }, count: 1, id: "tacz:modern_kinetic_gun" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1F1AAD36E70A74FC"]
+			id: "24B48BFEE9BCA29B"
+			tasks: [{
+				id: "609A2CE2DE2F1246"
+				item: { components: { "minecraft:custom_data": { BlockId: "tacz:ammo_workbench" } }, count: 1, id: "tacz:workbench_a" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24B48BFEE9BCA29B"]
+			id: "2A21231ED84C02FE"
+			tasks: [{
+				id: "7DB8CCF4D378AF8B"
+				item: { components: { "minecraft:custom_data": { BlockId: "tacz:attachment_workbench" } }, count: 1, id: "tacz:workbench_c" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+}

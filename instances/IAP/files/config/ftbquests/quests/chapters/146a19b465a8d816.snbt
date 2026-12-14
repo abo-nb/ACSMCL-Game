@@ -1,0 +1,332 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "146a19b465a8d816"
+	group: ""
+	id: "146A19B465A8D816"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "14602C1E0DAD730A"
+			tasks: [{
+				id: "735D460144AD45C4"
+				item: { count: 1, id: "kaleidoscope_world_liquor:freezer" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "00588E3659A9E546"
+			tasks: [{
+				id: "6DD17C301E1C9F55"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:bombay_sapphire_gin" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			id: "6A776F37128864FB"
+			tasks: [{
+				id: "449038047CEC9503"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:jack_daniel" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "45CAFE41CF93724C"
+			tasks: [{
+				id: "4C3D44C4C8BD9A62"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:smirnoff_red_vodka" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "553B38EBE37F6032"
+			tasks: [{
+				id: "69DE4DC90C1D0723"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:absolut_vodka" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "769E44E69DC4192A"
+			tasks: [{
+				id: "2E33985712995304"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:pina_colada" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "0460F5E7D6917210"
+			tasks: [{
+				id: "35292DECD7B72537"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:maotai" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "5CC1BCB28C7845F5"
+			tasks: [{
+				id: "74EDCCDBBCA6920B"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:bacardi_carta_blanca" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "7928505922196CAB"
+			tasks: [{
+				id: "156FC0B1511DAD32"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:spiryt_vodka" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "7D152F31D8520E0F"
+			tasks: [{
+				id: "00D190801B414A9C"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:skyy_vodka" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "6436B39A03265E19"
+			tasks: [{
+				id: "1ECAFE42C85F216C"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:johnnie_walker" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "58D1386A8F308DA4"
+			tasks: [{
+				id: "5B59C3D76B02116B"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:lafite_1982" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "007C76C2BF958402"
+			tasks: [{
+				id: "63295664FFFE66C4"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:strongbow" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "6CB7659FB17A8AD1"
+			tasks: [{
+				id: "7776863327053A58"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:dassai" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "282B44965F6C090A"
+			tasks: [{
+				id: "789337A44BF5484E"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:bamboo_leaf_green_liquor" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "74308090E2BEC6F5"
+			tasks: [{
+				id: "772CA2D40A9D89B0"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:kwas_chlebowy" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "0FB7A1D176229589"
+			tasks: [{
+				id: "69E59AE5741E05BF"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:cool_tea" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			id: "29A24C889BE53B7A"
+			tasks: [{
+				id: "00E6751AEE55B5C4"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "kaleidoscope_world_liquor:sour_plum" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "09A03F536ED26D8E"
+			tasks: [{
+				id: "364924FBC81C326D"
+				item: { count: 1, id: "kaleidoscope_world_liquor:cola" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "62A4BC0B61FC0C41"
+			tasks: [{
+				id: "6F5C939B77FB1E0F"
+				item: { count: 1, id: "kaleidoscope_world_liquor:tonic_water" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "75B21D84EC48BD21"
+			tasks: [{
+				id: "5360E3C0C43E0DC3"
+				item: { count: 1, id: "kaleidoscope_world_liquor:jerk" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			id: "01B508C0856C1932"
+			tasks: [{
+				id: "33DE5509B8641A6A"
+				item: { count: 1, id: "kaleidoscope_world_liquor:shrimp_cocktail" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "548A39F7D9C678F0"
+			tasks: [{
+				id: "221A16F23FFAFE1C"
+				item: { count: 1, id: "kaleidoscope_world_liquor:around_the_world" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			id: "6BC9667E9E873B5C"
+			tasks: [{
+				id: "43F78FA1EC2D60BA"
+				item: { count: 1, id: "kaleidoscope_world_liquor:highball" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			id: "2127A6A91ED5AE39"
+			tasks: [{
+				id: "49FD00EA01A8BB06"
+				item: { count: 1, id: "kaleidoscope_world_liquor:long_island_iced_tea" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			id: "28345DC32B81147D"
+			tasks: [{
+				id: "093A32F85A251B0E"
+				item: { count: 1, id: "kaleidoscope_world_liquor:pine_colada" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			id: "49C4F6AC7EF301BC"
+			tasks: [{
+				id: "0BD5DBBDA394258E"
+				item: { count: 1, id: "kaleidoscope_world_liquor:gin_tonic" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			id: "5023BF5A52E953F9"
+			tasks: [{
+				id: "7A0D97806EFCC123"
+				item: { count: 1, id: "kaleidoscope_twilight:liangshan_ice_cone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "4247577ADD2F0EF3"
+			tasks: [{
+				id: "630BB16678160507"
+				item: { count: 1, id: "kaleidoscope_twilight:kita_stuffed_crisp" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1DF0DF4668374920"
+			tasks: [{
+				id: "0C483E04B4CCA1E2"
+				item: { count: 1, id: "kaleidoscope_twilight:pochi_pudding" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "72E9A50A72701584"
+			tasks: [{
+				id: "4CEBCB7590CEBE4A"
+				item: { count: 1, id: "kaleidoscope_twilight:magic_crispy_corner" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "2F0C3BBBDD1ECADB"
+			tasks: [{
+				id: "598E00CC3310E321"
+				item: { components: { "kaleidoscope_tavern:brew_level": 6 }, count: 1, id: "smc:ice_tea" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+	]
+}

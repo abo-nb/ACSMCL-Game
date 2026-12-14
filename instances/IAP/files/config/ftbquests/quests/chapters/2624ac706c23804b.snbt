@@ -1,0 +1,673 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2624ac706c23804b"
+	group: "0194D799786DF170"
+	id: "2624AC706C23804B"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependent_lines: true
+			id: "47E9F47D531A81FF"
+			size: 2.0d
+			tasks: [{
+				id: "734432717D4E542F"
+				item: { count: 1, id: "simulated:physics_assembler" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "41B9AC1B40B0AEF2"
+			tasks: [{
+				id: "3C6ACE4191CD31C9"
+				item: { count: 1, id: "aeronautics:andesite_propeller" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "151C35185B8A283F"
+			tasks: [{
+				id: "4CF66169185E4D76"
+				item: { count: 1, id: "aeronautics:gyroscopic_propeller_bearing" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "3A0EFB04B6D9B1B7"
+			tasks: [{
+				id: "6B5E2B004ACEFC33"
+				item: { count: 1, id: "aeronautics:white_envelope" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			hide_dependent_lines: true
+			id: "7FD433FF67C2C088"
+			optional: true
+			tasks: [{
+				id: "0E7094E877282667"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			hide_dependent_lines: true
+			id: "63A9159F4C6882F2"
+			optional: true
+			tasks: [{
+				id: "2C93FC4F2C11382E"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			hide_dependent_lines: true
+			id: "662C51121F6B1C7F"
+			optional: true
+			tasks: [{
+				id: "0BD39FC1A7C54151"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "3754953B7CD8358E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "31BA780B378C8969"
+					table_id: 7134956648133518612L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51BF2D8942E14668"
+					table_id: 7134956648133518612L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				id: "038A40ACF797CC84"
+				item: { count: 1, id: "offroad:wheel_mount" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "31AF4C8478FE1DF5"
+			tasks: [{
+				id: "536F97EF4F900004"
+				item: { count: 1, id: "simulated:rope_coupling" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "306D12A8D2038E60"
+			tasks: [{
+				id: "5EF82ADDCFC6C174"
+				item: { count: 1, id: "simulated:spring" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "5A06BCD0DCE2FB57"
+			tasks: [{
+				id: "58A8828BE142647D"
+				item: { count: 1, id: "simulated:iron_handle" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"31AF4C8478FE1DF5"
+				"47E9F47D531A81FF"
+			]
+			id: "19E3BBA8A670BA07"
+			tasks: [{
+				id: "79928AAD3C26B54F"
+				item: { count: 1, id: "simulated:rope_connector" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"31AF4C8478FE1DF5"
+				"47E9F47D531A81FF"
+			]
+			id: "6D9306AE1FEB343B"
+			tasks: [{
+				id: "0F6371DA2F297D33"
+				item: { count: 1, id: "simulated:rope_winch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"306D12A8D2038E60"
+				"47E9F47D531A81FF"
+			]
+			id: "38746A5992D68E53"
+			tasks: [{
+				id: "76F87AC6B7A33303"
+				item: { count: 1, id: "simulated:torsion_spring" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			hide_dependent_lines: true
+			id: "7E5770BC0D58AF33"
+			optional: true
+			tasks: [{
+				id: "2BEFF28D6F0DB4E3"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "6BAFA5698EA06B62"
+			tasks: [{
+				id: "0C12E98BF5497634"
+				item: { count: 1, id: "simulated:red_portable_engine" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "3059DCE8BAD16479"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AE421454FEDE6FC"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BB8D9AC5127D9DC"
+				item: { count: 1, id: "simulated:analog_transmission" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "6B8D895DFE65EC9F"
+			tasks: [{
+				id: "683421AA689F3A2C"
+				item: { count: 1, id: "simulated:throttle_lever" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "4033A167319C1781"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23E463589FB2D3D9"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2E618CAE2EF5F217"
+				item: { count: 1, id: "simulated:linked_typewriter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "7D636EFA36763435"
+			tasks: [{
+				id: "32221CFAF9AC11A1"
+				item: { count: 1, id: "simulated:directional_linked_receiver" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "2138A3902176DD8E"
+			tasks: [{
+				id: "59B064DDF5724601"
+				item: { count: 1, id: "simulated:modulating_linked_receiver" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "5BD0448107AC21B9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "101630EEE54D9D0B"
+				table_id: 328160242468730257L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0E4246AFB7CE405D"
+				item: { count: 1, id: "simulated:contraption_diagram" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "02FF87CF3E5F2546"
+			tasks: [{
+				id: "73778BA209DC6925"
+				item: { count: 1, id: "simulated:redstone_magnet" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "452BA3F38C1D54DA"
+			tasks: [{
+				id: "02CC655D44E0564F"
+				item: { count: 1, id: "simulated:honey_glue" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3A0EFB04B6D9B1B7"
+				"47E9F47D531A81FF"
+			]
+			id: "4347BDC1EAD66313"
+			rewards: [{
+				count: 16
+				id: "77AD117950452494"
+				item: {
+					count: 1
+					id: "aeronautics:white_envelope"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5BAE23784FC7F591"
+				item: { count: 1, id: "aeronautics:adjustable_burner" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.75d
+		}
+		{
+			dependencies: [
+				"3A0EFB04B6D9B1B7"
+				"47E9F47D531A81FF"
+			]
+			id: "5100277E3158DA3D"
+			tasks: [{
+				id: "34E5EF3E0D214AEB"
+				item: { count: 1, id: "aeronautics:steam_vent" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "2E0ABC518CFF12F4"
+			tasks: [{
+				id: "59BDF977F920B094"
+				item: { count: 1, id: "aeronautics:levitite" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "2C809A3569AF67EB"
+			tasks: [{
+				id: "4DD07016A9C1E2C1"
+				item: { count: 1, id: "aeronautics:aviators_goggles" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "69C5A45F6C37CF77"
+			tasks: [{
+				id: "66957D809C0838AF"
+				item: { count: 1, id: "aeronautics:music_disc_cloud_skipper" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "46C7AD1024B89DBE"
+			tasks: [{
+				id: "1E21834BA1A528D2"
+				item: { count: 1, id: "aeronautics:mounted_potato_cannon" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "76687F536FD60FFB"
+			tasks: [{
+				id: "2CEFAE0AA2ED481A"
+				item: { count: 1, id: "simulated:plunger_launcher" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "65FEC30F2BA87A42"
+			tasks: [{
+				id: "149797A157AAA4F3"
+				item: { count: 1, id: "offroad:borehead_bearing" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "59C3B7818FE05C52"
+			tasks: [{
+				id: "17B018D050E15790"
+				item: { count: 1, id: "offroad:rockcutting_wheel" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "65D37217CF71CA68"
+			rewards: [{
+				count: 16
+				id: "4F83248D0A145105"
+				item: {
+					count: 1
+					id: "create:white_sail"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C74057646AE8CAD"
+				item: { count: 1, id: "aeronautics:propeller_bearing" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "75443251A2B11DFF"
+			tasks: [{
+				id: "239A3CB577801B17"
+				item: { count: 1, id: "simulated:white_symmetric_sail" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "497339DA182E55D8"
+			tasks: [{
+				id: "78B8BDBE18A72A5D"
+				item: { count: 1, id: "simulated:redstone_accumulator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "3FCFB78784E5D2CC"
+			tasks: [{
+				id: "303384D0F6549192"
+				item: { count: 1, id: "simulated:redstone_inductor" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "4A27FEB84D455FF8"
+			tasks: [{
+				id: "7DE70845E2F52F55"
+				item: { count: 1, id: "simulated:velocity_sensor" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "7D79822A6DD26594"
+			tasks: [{
+				id: "5AC84F189B33DEF2"
+				item: { count: 1, id: "simulated:altitude_sensor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "78DA601F475F1C0B"
+			tasks: [{
+				id: "6415EDBCD681C165"
+				item: { count: 1, id: "simulated:gimbal_sensor" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "479C93DFBCB315FA"
+			tasks: [{
+				id: "61DB7D6494E71D55"
+				item: { count: 1, id: "simulated:navigation_table" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			hide_dependent_lines: true
+			id: "39A87131C710611C"
+			optional: true
+			tasks: [{
+				id: "490BF70DAF00392B"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "3FA8406568FAB2F4"
+			tasks: [{
+				id: "3CE6BB44B56898FD"
+				item: { count: 1, id: "copycat_aeronautics_sails:copycat_sail" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "653E41641CAC45AF"
+			tasks: [{
+				id: "4AB37C2402A9FE21"
+				item: { count: 1, id: "copycat_aeronautics_sails:copycat_symmetrical_sail" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "64D6DCD80844349D"
+			optional: true
+			tasks: [{
+				id: "299746D1E2765495"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3FA8406568FAB2F4"
+				"4347BDC1EAD66313"
+				"6BAFA5698EA06B62"
+				"5BD0448107AC21B9"
+				"4033A167319C1781"
+				"479C93DFBCB315FA"
+				"2E0ABC518CFF12F4"
+				"2138A3902176DD8E"
+				"46C7AD1024B89DBE"
+				"78DA601F475F1C0B"
+				"7D79822A6DD26594"
+				"76687F536FD60FFB"
+				"653E41641CAC45AF"
+				"3059DCE8BAD16479"
+				"7D636EFA36763435"
+				"69C5A45F6C37CF77"
+				"65FEC30F2BA87A42"
+				"75443251A2B11DFF"
+				"5100277E3158DA3D"
+				"65D37217CF71CA68"
+				"452BA3F38C1D54DA"
+				"497339DA182E55D8"
+				"41B9AC1B40B0AEF2"
+				"31AF4C8478FE1DF5"
+				"3FCFB78784E5D2CC"
+				"4A27FEB84D455FF8"
+				"5A06BCD0DCE2FB57"
+				"3A0EFB04B6D9B1B7"
+				"306D12A8D2038E60"
+				"38746A5992D68E53"
+				"02FF87CF3E5F2546"
+				"6B8D895DFE65EC9F"
+				"6D9306AE1FEB343B"
+				"59C3B7818FE05C52"
+				"47E9F47D531A81FF"
+				"2C809A3569AF67EB"
+				"151C35185B8A283F"
+				"3754953B7CD8358E"
+				"19E3BBA8A670BA07"
+				"69A7D198AB24AD8A"
+				"092E06C688B5325B"
+				"04AACE364CA688F0"
+			]
+			hide_dependency_lines: true
+			id: "7A7F8366128A7EC8"
+			rewards: [{
+				id: "68D2787ED82332CE"
+				item: {
+					count: 1
+					id: "simulated:creative_physics_staff"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "171FE5B6EFF00F7B"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "04AACE364CA688F0"
+			tasks: [{
+				id: "54A234B565F59654"
+				item: { count: 1, id: "offroad:copycat_wheel_mount" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "69A7D198AB24AD8A"
+			tasks: [{
+				id: "1FA574764B69B3CF"
+				item: { count: 1, id: "offroad:copycat_wheel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["47E9F47D531A81FF"]
+			id: "092E06C688B5325B"
+			tasks: [{
+				id: "4237EF864CB0ED5B"
+				item: { count: 1, id: "offroad:copycat_remover" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+	]
+}

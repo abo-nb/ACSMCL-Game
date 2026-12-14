@@ -1,0 +1,89 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "13bd0a23b4edc865"
+	group: "0194D799786DF170"
+	id: "13BD0A23B4EDC865"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2EA433F51E6D5037"
+			tasks: [{
+				id: "303F839B7A404E20"
+				item: { count: 1, id: "createnetherindustry:blaze_twig" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["019F184D565F43F2"]
+			id: "2C975DC296059E99"
+			tasks: [{
+				id: "31B8799E9EACA055"
+				item: { count: 1, id: "createnetherindustry:soul_stripping_block" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "508782478C7EBB15"
+			tasks: [{
+				id: "3D9A4CF77CF2C51D"
+				item: { count: 1, id: "createnetherindustry:soul_condenser" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "7418C617187CC408"
+			tasks: [{
+				id: "069C04564F1DF2B2"
+				item: { count: 1, id: "createnetherindustry:lava_stroke_engine" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "019F184D565F43F2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34A76D1C22908C9C"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "534D2C3EF5426F2E"
+				item: { count: 1, id: "createnetherindustry:mysterious_ancient_mechanism" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "14683D7AE2741053"
+			tasks: [{
+				id: "6CEAE0BCC2FCB1CB"
+				item: { count: 1, id: "createnetherindustry:fools_gold" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "282E9AFF788BC4A6"
+			tasks: [{
+				id: "75E2C6879BDE68CE"
+				item: { count: 1, id: "createnetherindustry:lava_speedboat" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+	]
+}

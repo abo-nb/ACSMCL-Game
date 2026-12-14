@@ -1,0 +1,41 @@
+[hot_food]
+	#【熔炉产热食】开启后，从熔炉、烟熏炉取出的可食用成品自动获得🔥热状态。 / When enabled, edible furnace and smoker outputs become hot when taken out.
+	enableSmeltedFoodHeat = false
+	#热食系统配置 / Hot Food System
+	#【森罗厨房联动热食】允许森罗厨房的炒锅、炖锅为食物附加🔥热状态和调料效果。 / Allow Kaleidoscope Cookery pots and stockpots to provide hot-food and special seasoning effects.
+	enableCookeryFoodHeatAndSeasoning = true
+	#【熔炉热食时长】熔炉产出食物的🔥热状态持续时间（秒）。 / Hot duration in seconds for edible furnace and smoker outputs.
+	# Default: 30
+	# Range: 1 ~ 86400
+	smeltedFoodSeconds = 30
+	#【热食饱和度倍率】食物处于🔥热状态时的饱和度倍率百分比。默认 125%，不改变饱食度。 / Saturation multiplier in percent while food is hot. Default 125%. Does not change nutrition.
+	# Default: 125
+	# Range: 100 ~ 200
+	hotSaturationPercent = 125
+
+[rendering]
+	#渲染配置 / Rendering
+	#【烤串GUI缓存】开启后缓存已完成烤串的GUI图标，降低重复生成或模型渲染的性能开销。 / Cache completed skewer icons in GUIs to reduce repeated generation or model rendering.
+	enableSkewerGuiCache = true
+	#【固定串64×64缓存】开启后固定配方串使用生成的64×64 GUI图标；关闭时使用手绘16×16图标（默认）。 / Use generated 64x64 GUI icons for fixed-recipe skewers. When disabled, fixed skewers use the authored 16x16 icons. This does not change custom-skewer caching.
+	useFixedSkewer64xCache = false
+	#【秘制串64×64缓存】开启后秘制烤串使用生成的64×64模型截图；关闭时使用手绘16×16遮罩并按食材取色（默认）。 / Use generated 64x64 GUI captures for custom skewers. When disabled, custom skewers use the authored 16x16 masks and sampled ingredient colors (default).
+	useCustomSkewer64xCache = false
+
+[skewers]
+	#Skewer gameplay
+	#Allow skewers and plated skewers to be eaten at full hunger. Disable this to use vanilla hunger restrictions.
+	allowSkewersAtFullHunger = true
+
+[maid_grilling]
+	#Touhou Little Maid grilling task
+	#Enable the optional maid grilling task.
+	enabled = true
+	#Cooldown for repeated maid status bubbles, in ticks.
+	# Default: 600
+	# Range: 20 ~ 72000
+	bubbleCooldownTicks = 600
+	#Maid grilling animation and action speed multiplier.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	actionSpeedMultiplier = 1.0

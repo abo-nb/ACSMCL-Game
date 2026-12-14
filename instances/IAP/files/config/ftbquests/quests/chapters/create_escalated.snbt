@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_escalated"
+	group: "0194D799786DF170"
+	id: "1E250B6401AF8DA6"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6D46EA5EDCE3F570"
+			tasks: [{
+				id: "37BC8476D6290F0A"
+				item: { count: 1, id: "escalated:wooden_walkway_steps" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6C04C33BE422A78E"
+			tasks: [{
+				id: "1A60AD74A79114FE"
+				item: { count: 1, id: "escalated:metal_walkway_steps" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+	]
+}

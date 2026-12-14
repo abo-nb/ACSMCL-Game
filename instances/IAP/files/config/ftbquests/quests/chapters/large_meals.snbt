@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "large_meals"
+	group: "4657D864596C2199"
+	id: "2BCB5A26BD9ACC8A"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0CFBFD13A8AE72BA"
+			tasks: [{
+				id: "5B813619637E41B5"
+				item: { count: 1, id: "large_meals:cooked_mutton_rack" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			id: "576B704E0B73E203"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6697647AA7AB5DA6"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "67DB95F7088F2AAC"
+				item: { count: 1, id: "large_meals:pufferfish_broth" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "685555FD888B1A90"
+			tasks: [{
+				id: "03C274C17BBED958"
+				item: { count: 1, id: "large_meals:potato_soup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "2B5CA3A5F73FE78B"
+			tasks: [{
+				id: "2F3A074FB2711B61"
+				item: { count: 1, id: "large_meals:red_soup" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "4230EE5C38B6847D"
+			tasks: [{
+				id: "1C7BA1B2B007D29D"
+				item: { count: 1, id: "large_meals:tomato_egg_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "31FB3C4B50830485"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BAACB6493910B8F"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F0CE7941E882D92"
+				item: { count: 1, id: "large_meals:cod_deluxe" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "745646AB90FC0784"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "780C67857DBB2190"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6BFA0B2D40527805"
+				item: { count: 1, id: "large_meals:hearty_lunch" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "76FFBB46CEA101E4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61018DE55156C11B"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "318CB5A90EF3794A"
+				item: { count: 1, id: "large_meals:chicken_curry" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "175FA3507ADCD9A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04BBCDD71A9CF721"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4DB4ACB6C506CE28"
+				item: { count: 1, id: "large_meals:pasta_with_mushroom_sauce" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "395C0EA716A433EE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BD63E57CD54EAA6"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D709F6813F7DA1A"
+				item: { count: 1, id: "large_meals:omurice_block" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "7FE69EA179B233BB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26AC6951F7A70366"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6D4D33FF57E33113"
+				item: { count: 1, id: "large_meals:mushroom_pot_pie_block" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "0AFB4C792E9515A9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C48930777E3F980"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FC3B4B0FCAEE1F7"
+				item: { count: 1, id: "large_meals:roasted_mutton_rack_block" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "24FF0C0DA26C52D5"
+			tasks: [{
+				id: "630C6BDAA923D685"
+				item: { count: 1, id: "large_meals:sweet_berry_custard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "5C305978F24A7BF1"
+			tasks: [{
+				id: "6345865EF3801151"
+				item: { count: 1, id: "large_meals:rice_pudding" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+	]
+}

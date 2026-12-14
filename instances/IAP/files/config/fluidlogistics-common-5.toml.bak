@@ -1,0 +1,4 @@
+#The maximum amount of fluid (in mB) a compressed tank can hold
+# Default: 10000
+# Range: 1000 ~ 10000
+compressedTankCapacity = 10000

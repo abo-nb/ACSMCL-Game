@@ -1,0 +1,132 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "44aea504fc6cb04a"
+	group: "0194D799786DF170"
+	id: "44AEA504FC6CB04A"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "281949BDC93DCEB9"
+			tasks: [{
+				id: "27ED213556D656AF"
+				item: { count: 1, id: "extra_gauges:logic_gauge" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "35560A08531727D1"
+			tasks: [{
+				id: "51D8F98F8F2B9D62"
+				item: { count: 1, id: "extra_gauges:integer_gauge" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "16A2A1C4224A129F"
+			tasks: [{
+				id: "1329D81414F137EA"
+				item: { count: 1, id: "extra_gauges:comparator_gauge" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "24BB0672EA7D1E4B"
+			tasks: [{
+				id: "06C8B4B66729A799"
+				item: { count: 1, id: "extra_gauges:counter_gauge" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "2622A56F2782C6CE"
+			tasks: [{
+				id: "652B0F512CCAE91C"
+				item: { count: 1, id: "extra_gauges:passive_gauge" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "10733B7CA2E19C77"
+			tasks: [{
+				id: "231FF1987810431C"
+				item: { count: 1, id: "extra_gauges:string_gauge" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "4C9DB462053072CF"
+			tasks: [{
+				id: "12D40670C2F92F7B"
+				item: { count: 1, id: "extra_gauges:integer_selector" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "612B2BB1267EC835"
+			tasks: [{
+				id: "14F527092F1C4A73"
+				item: { count: 1, id: "extra_gauges:display_collector" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			id: "77C84DA8B01CF007"
+			tasks: [{
+				id: "01F7C26915B98495"
+				item: { count: 1, id: "extra_gauges:linked_lever" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "6F90BE0A5DEACEA6"
+			tasks: [{
+				id: "391E00ADBC64B062"
+				item: { count: 1, id: "extra_gauges:linked_button" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "064B5C013ABD71F0"
+			tasks: [{
+				id: "4FF7619AC1C70817"
+				item: { count: 1, id: "extra_gauges:redstone_port" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "75764A18394634B3"
+			tasks: [{
+				id: "20C0C5821BB6CD6B"
+				item: { count: 1, id: "extra_gauges:rose_quartz_port" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+	]
+}

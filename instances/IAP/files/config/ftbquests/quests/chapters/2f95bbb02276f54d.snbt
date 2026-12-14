@@ -1,0 +1,322 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2f95bbb02276f54d"
+	group: "0194D799786DF170"
+	id: "2F95BBB02276F54D"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2CE362E3DA0D1637"
+			tasks: [{
+				id: "659DCD8347DA4EE0"
+				item: { count: 1, id: "fluidlogistics:fluid_packager" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			id: "6569F8E93D204DC5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39C2D5BD0DB85231"
+				table_id: 328160242468730257L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2043752D81DDE672"
+				item: { count: 1, id: "fluidlogistics:multi_fluid_tank" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			id: "59EEB68A87A3EF5A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "78ACBA15C5F07494"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "107CD214948D82D7"
+				item: { count: 1, id: "fluidlogistics:multi_fluid_access_port" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			id: "1B94C2D0B39D8DB3"
+			tasks: [{
+				id: "3059762C7DC4DA55"
+				item: { count: 1, id: "fluidlogistics:hand_pointer" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			id: "4DEDFDC4017A1E8B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36A9EFB4401B389A"
+				table_id: 328160242468730257L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2515D559F1A31291"
+				item: { count: 1, id: "fluidlogistics:smart_faucet" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "77C8351C776AF823"
+			tasks: [{
+				id: "1CB932E78DA9F95C"
+				item: { count: 1, id: "fluidlogistics:fluid_transporter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "3324684DC7AC97D1"
+			tasks: [{
+				id: "61BBD93F7B396EE1"
+				item: { count: 1, id: "fluidlogistics:smart_hopper" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "1569D1F30EA1B69F"
+			tasks: [{
+				id: "018F6FAD03D3B610"
+				item: { count: 1, id: "fluidlogistics:fluid_pump" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "6A0EE7E4E9FABE53"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "307678AABD1EFCB5"
+				table_id: 3634588411079423172L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "499E4DCD5627533C"
+				item: { count: 1, id: "fluidlogistics:infinite_fluid_tank" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			id: "6A94A16439B5D509"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0420A34F12DE2771"
+				table_id: 8524799633696555535L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1402C7FF0828ABF1"
+				item: { count: 1, id: "fluidlogistics:mechanical_fluid_gun" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			id: "6C5AE6FF2AE9DDC8"
+			tasks: [{
+				id: "35DFA41768546B85"
+				item: { count: 1, id: "fluidlogistics:fluid_repackager" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			id: "4B089D57A495E645"
+			tasks: [{
+				id: "65946E7EB6FD2D6C"
+				item: { count: 1, id: "fluidlogistics:copper_basin" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "331DF2CA1C8E90EA"
+			tasks: [{
+				id: "0F94593E48DFC330"
+				item: { count: 1, id: "fluidlogistics:phantom_chain" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "3025D514D082CD03"
+			tasks: [{
+				id: "788CF48308A7D498"
+				item: { count: 1, id: "fluidlogistics:water_containing_copper_casing" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			id: "38D2202182F499F6"
+			tasks: [{
+				id: "77D18A3F6DE23A39"
+				item: { count: 1, id: "fluidlogistics:faucet" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "54E403E144B1CA40"
+			tasks: [{
+				id: "342B9ECB827A0542"
+				item: { count: 1, id: "fluidlogistics:fluid_hatch" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "5D07B1A382946359"
+			tasks: [{
+				id: "7460D141F2A57F2F"
+				item: { count: 1, id: "fluidlogistics:copper_frogport" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			id: "184CFCBB86394975"
+			tasks: [{
+				id: "6BC11AFCEBFB7D54"
+				item: { count: 1, id: "fluidlogistics:copper_bucket" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "234C2E79ECAD5D50"
+			tasks: [{
+				id: "50AE3E8646249E1B"
+				item: { count: 1, id: "fluidlogistics:copper_schematicannon" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			id: "1618C8BEFF97B500"
+			tasks: [{
+				id: "2F9097FD2A226F0D"
+				item: { count: 1, id: "fluidlogistics:fluid_factory_gauge" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			id: "1B8AA9DEDC3AACB6"
+			tasks: [{
+				id: "090B753F342314FA"
+				item: { count: 1, id: "fluidlogistics:snow_golem_freezer" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			id: "2AADD131F3E30D04"
+			tasks: [{
+				id: "1AACE800CFD7BAA3"
+				item: { count: 1, id: "fluidlogistics:fluid_inventory_access_port" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			id: "26B9A016E25B3DA5"
+			tasks: [{
+				id: "5C0C33593B57C90F"
+				item: { count: 1, id: "fluidlogistics:flow_meter" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			id: "410FE88547ABCE8D"
+			tasks: [{
+				id: "4424DD25C0EADDA8"
+				item: { count: 1, id: "fluidlogistics:potato_server" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			id: "131CB6FDE543CA72"
+			tasks: [{
+				id: "044FD65219BF445E"
+				item: { count: 1, id: "fluidlogistics:package_list_filter" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			id: "72A89363728E8E1C"
+			tasks: [{
+				id: "663CBB99CB3D9AE6"
+				item: { count: 1, id: "fluidlogistics:copper_basket" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			id: "264A40C2E9FC0144"
+			tasks: [{
+				id: "72E9DD30C5EE32C7"
+				item: { count: 1, id: "fluidlogistics:oscillating_steam_engine" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			id: "35CE0F86652ABB54"
+			tasks: [{
+				id: "233F1E7408B6E306"
+				item: { count: 1, id: "fluidlogistics:redstone_fluid_valve" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+	]
+}

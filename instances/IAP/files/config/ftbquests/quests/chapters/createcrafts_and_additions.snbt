@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "createcrafts_and_additions"
+	group: "0194D799786DF170"
+	id: "3C01090BD370DED8"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1F8D4AFC69DFDDEE"
+			tasks: [{
+				id: "79D89302CD4D59F6"
+				item: { count: 1, id: "createaddition:alternator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F8D4AFC69DFDDEE"]
+			id: "0AFF9E24578EB690"
+			tasks: [{
+				id: "64CE67FDC34F3FE6"
+				item: { count: 1, id: "createaddition:electric_motor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0AFF9E24578EB690"]
+			id: "2218143DD32A2F95"
+			tasks: [{
+				id: "5A4C6D8C2B7914BE"
+				item: { count: 1, id: "createaddition:modular_accumulator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "342FA0A854D9385A"
+			tasks: [{
+				id: "0BF54F86B8879560"
+				item: { count: 1, id: "createaddition:straw" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "2552F2E1362FB653"
+			tasks: [{
+				id: "2486EF63691DB623"
+				item: { count: 1, id: "createaddition:rolling_mill" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "02A4C5AFD4C96456"
+			tasks: [{
+				id: "2A8B5CE4594607F5"
+				item: { count: 1, id: "createaddition:tesla_coil" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "7D42BC31B43F291A"
+			tasks: [{
+				id: "4421F1106680F8D4"
+				item: { count: 1, id: "createaddition:connector" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7D42BC31B43F291A"]
+			id: "26AEF842D6FB0D4C"
+			tasks: [{
+				id: "03F0095CED450DB9"
+				item: { count: 1, id: "createaddition:large_connector" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D42BC31B43F291A"]
+			id: "1C42E4A624ACE736"
+			tasks: [{
+				id: "1456772EBB717FBB"
+				item: { count: 1, id: "createaddition:small_light_connector" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			id: "21112B29F97D1733"
+			tasks: [{
+				id: "719CDEDBAF3EE979"
+				item: { count: 1, id: "createaddition:electric_pump" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "59DE27F61DB585C5"
+			tasks: [{
+				id: "20F15B4953282758"
+				item: { count: 1, id: "createaddition:servo_motor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+	]
+}

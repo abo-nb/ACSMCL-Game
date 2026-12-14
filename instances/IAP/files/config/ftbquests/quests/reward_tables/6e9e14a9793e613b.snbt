@@ -1,0 +1,70 @@
+{
+	id: "6E9E14A9793E613B"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			id: "79ABEF488D7D070B"
+			type: "xp"
+			xp: 100
+		}
+		{
+			id: "26B7A25DB908E6E9"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 0.35f
+		}
+		{
+			count: 5
+			id: "0405051DA176D7D6"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			weight: 0.9f
+		}
+		{
+			count: 8
+			id: "729541302B1F51F3"
+			item: {
+				count: 1
+				id: "minecraft:chorus_fruit"
+			}
+		}
+		{
+			id: "4882F71470507E1A"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 0.45f
+		}
+		{ id: "45B53E521E9ACC35", item: { count: 1, id: "ends_delight:shulker_meat" } }
+		{
+			id: "10666D35A8EAFEE3"
+			item: {
+				count: 1
+				id: "minecraft:dragon_breath"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "7A577B2973E6D4CD"
+			item: {
+				count: 1
+				id: "ends_delight:raw_dragon_meat"
+			}
+			weight: 0.35f
+		}
+		{
+			count: 8
+			id: "77688C3449318ADA"
+			item: {
+				count: 1
+				id: "ends_delight:chorus_succulent"
+			}
+		}
+	]
+}

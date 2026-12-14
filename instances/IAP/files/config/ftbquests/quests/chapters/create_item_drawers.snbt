@@ -1,0 +1,52 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_item_drawers"
+	group: "0194D799786DF170"
+	id: "21B01B11BE48500A"
+	images: [ ]
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7BA5FB086B00FE9A"
+			tasks: [{
+				id: "044E9FFEE0DFCCF4"
+				item: { count: 1, id: "create_item_drawers:item_drawer_single" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "091EC20A29574F7D"
+			tasks: [{
+				id: "23D57A0719CB0196"
+				item: { count: 1, id: "create_item_drawers:item_drawer_double" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "67C3FBC67CC85CF6"
+			tasks: [{
+				id: "09915383DDA57912"
+				item: { count: 1, id: "create_item_drawers:item_drawer_quad" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "41BABFF4C4B53FF6"
+			tasks: [{
+				id: "32443C89D08DEE07"
+				item: { count: 1, id: "create_item_drawers:capacity_upgrade_base" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

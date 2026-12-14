@@ -1,0 +1,204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "35d29001df30e606"
+	group: ""
+	id: "35D29001DF30E606"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "178F57548EF68928"
+			rewards: [
+				{
+					id: "1357620FFBDDA350"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 16
+					id: "6B16FC20BE892C00"
+					item: {
+						count: 1
+						id: "trailandtales_delight:enchanted_golden_crystal_crabapple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 100L
+					id: "109FD9C3DDC51E83"
+					item: { count: 1, id: "create:bar_of_chocolate" }
+					type: "item"
+				}
+				{
+					count: 100L
+					id: "6AD760AF8A6C4830"
+					item: { count: 1, id: "create_confectionery:bar_of_black_chocolate" }
+					type: "item"
+				}
+				{
+					count: 100L
+					id: "06767DB6E4EA9DEA"
+					item: { count: 1, id: "create_confectionery:bar_of_white_chocolate" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3E78847BBA9CD517"
+			rewards: [{
+				count: 20
+				id: "009277B95144353D"
+				item: {
+					count: 1
+					id: "create:blaze_burner"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 512L
+				id: "5082D05A46C3F87B"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "1C9CB8B97DF8B24D"
+			rewards: [
+				{
+					count: 64
+					id: "2934A469F3E25147"
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
+					type: "item"
+				}
+				{
+					count: 256
+					id: "6BA02307208413CB"
+					item: {
+						count: 1
+						id: "minecraft:chain"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "15FD78D901933454"
+					item: {
+						count: 1
+						id: "create:package_frogport"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1D655DEB68779471"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					count: 20
+					id: "21114676498BE8F0"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 512L
+				id: "0376563A2C8C4600"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7F52A7DD58FE92C6"
+			rewards: [
+				{
+					id: "252FBAD060DF3096"
+					item: {
+						count: 1
+						id: "createfactorycontroller:factory_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "67BE82B49A84DD8C"
+					item: {
+						count: 1
+						id: "createimp:batch_mechanical_crafter"
+					}
+					type: "item"
+				}
+				{
+					id: "0B1BA9F318CB44B2"
+					item: {
+						count: 1
+						id: "create:extendo_grip"
+					}
+					type: "item"
+				}
+				{
+					id: "05D40E403A50CE95"
+					item: {
+						components: {
+							"create:banktank_air": 900
+						}
+						count: 1
+						id: "create:netherite_backtank"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 192L
+				id: "0A11BC82A6655384"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "77247EBBCA1BB1DE"
+			rewards: [{
+				id: "479A7A604F37ADC7"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							Creative: 1b
+						}
+					}
+					count: 1
+					id: "tacz:ammo_box"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4096L
+				id: "324CAB0F9D798BDA"
+				item: { components: { "minecraft:custom_data": { AmmoId: "tacz:9mm" }, "minecraft:max_stack_size": 60 }, count: 1, id: "tacz:ammo" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+	]
+}

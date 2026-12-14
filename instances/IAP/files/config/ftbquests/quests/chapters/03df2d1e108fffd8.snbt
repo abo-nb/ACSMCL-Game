@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03df2d1e108fffd8"
+	group: ""
+	id: "03DF2D1E108FFFD8"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4D62CF8D2677768D"
+			tasks: [{
+				id: "01E96CE0A5558A5D"
+				item: { count: 1, id: "kaleidoscope_cookery:barley_tea" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "306322F8250A60E1"
+			tasks: [{
+				id: "3638536A818FE333"
+				item: { count: 1, id: "kaleidoscope_cookery:tieguanyin" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "11400842680E2AE8"
+			tasks: [{
+				id: "1CCCFA7628ECD5C2"
+				item: { count: 1, id: "kaleidoscope_cookery:biluochun" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "14C45B394938E715"
+			tasks: [{
+				id: "075E9072B60FFD42"
+				item: { count: 1, id: "kaleidoscope_cookery:sakura_fubuki" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "4CB6F7FDDB0CB807"
+			tasks: [{
+				id: "07277AEA3103EC3A"
+				item: { count: 1, id: "kaleidoscope_cookery:flower_tea" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "4CA262719C85716B"
+			tasks: [{
+				id: "116595F285AD1C83"
+				item: { count: 1, id: "kaleidoscope_cookery:butter_tea" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "2117EC950E3CA64A"
+			tasks: [{
+				id: "50DD2FD0B80BC9EB"
+				item: { count: 1, id: "kaleidoscope_cookery:oolong" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "76CFB19070E13F4E"
+			tasks: [{
+				id: "3B21F5E3C158DF30"
+				item: { count: 1, id: "kaleidoscope_cookery:clay_pot_milk_tea" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "6E749571331CC3FB"
+			tasks: [{
+				id: "0EF0C062C3DB2A80"
+				item: { count: 1, id: "kaleidoscope_chinesefood:hk_milk_tea" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "0D2F1E6162BBB783"
+			tasks: [{
+				id: "38B227C776DEACEB"
+				item: { count: 1, id: "kaleidoscope_chinesefood:dianhong_tea" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

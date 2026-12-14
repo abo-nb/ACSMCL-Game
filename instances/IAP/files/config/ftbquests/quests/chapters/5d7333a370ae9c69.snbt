@@ -1,0 +1,122 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5d7333a370ae9c69"
+	group: "4657D864596C2199"
+	id: "5D7333A370AE9C69"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "28EC4362B35F5AD8"
+			tasks: [{
+				id: "17BCEBC82A196C6C"
+				item: { count: 1, id: "luncheonmeatsdelight:minced_pork" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "358B2BBDD335FEDE"
+			tasks: [{
+				id: "7145B86D1DCE15BE"
+				item: { count: 1, id: "luncheonmeatsdelight:can_shell" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"28EC4362B35F5AD8"
+				"358B2BBDD335FEDE"
+			]
+			id: "51E4B2E37ADB8341"
+			tasks: [{
+				id: "6ECFFAF04B50560A"
+				item: { count: 1, id: "luncheonmeatsdelight:luncheon_meat_can" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["28EC4362B35F5AD8"]
+			id: "449BEA881E653612"
+			tasks: [{
+				fluid: {
+					amount: 100
+					id: "luncheonmeatsdelight:flesh_mud"
+				}
+				id: "773CB329AAA5A579"
+				type: "fluid"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "1090B2AD57F8D10D"
+			tasks: [{
+				id: "62B348E55F1399F3"
+				item: { count: 1, id: "luncheonmeatsdelight:can_shell_dough" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1090B2AD57F8D10D"]
+			id: "66F78101B3B79881"
+			tasks: [{
+				id: "5804CF83EDC3FFC6"
+				item: { count: 1, id: "luncheonmeatsdelight:can_shell_small_toast" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["51E4B2E37ADB8341"]
+			id: "6699FDFF8982D68B"
+			tasks: [{
+				id: "081D8588BABA353E"
+				item: { count: 1, id: "luncheonmeatsdelight:fry_luncheon_meat" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "3230991698B31AB9"
+			tasks: [{
+				id: "6FAC35C80EB3D678"
+				item: { count: 1, id: "luncheonmeatsdelight:luncheon_meat_sandwich" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "174F7D208B272674"
+			tasks: [{
+				id: "65C6B13E8B79ED8A"
+				item: { count: 1, id: "luncheonmeatsdelight:luncheon_meat_rice_ball" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "1896970672773D63"
+			tasks: [{
+				id: "2E47F2EFB5A7B147"
+				item: { count: 1, id: "luncheonmeatsdelight:fried_egg_luncheon_meat" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+	]
+}

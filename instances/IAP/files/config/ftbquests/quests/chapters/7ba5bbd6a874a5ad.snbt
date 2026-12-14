@@ -1,0 +1,588 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7ba5bbd6a874a5ad"
+	group: "4657D864596C2199"
+	id: "7BA5BBD6A874A5AD"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "083DCBF9F1F7F3C0"
+			tasks: [{
+				id: "126EA3A0C2FDEE2D"
+				item: { count: 1, id: "rusticdelight:cotton_boll" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "649EDD0B244FB97C"
+			tasks: [
+				{
+					id: "07849890DED13260"
+					item: { count: 1, id: "rusticdelight:bell_pepper_red" }
+					type: "item"
+				}
+				{
+					id: "7D495CE4DE5B36C4"
+					item: { count: 1, id: "rusticdelight:bell_pepper_yellow" }
+					type: "item"
+				}
+				{
+					id: "558A8192D580EE65"
+					item: { count: 1, id: "rusticdelight:bell_pepper_green" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "08B1F6C8DFECB538"
+			tasks: [{
+				id: "39A78BF0E4130521"
+				item: { count: 1, id: "rusticdelight:coffee_beans" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "25DF306B39DE5746"
+			tasks: [{
+				id: "2758C335A4EFCE9A"
+				item: { count: 1, id: "rusticdelight:calamari" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "2586AD8784D2A510"
+			tasks: [{
+				id: "0E8F8E191136C829"
+				item: { count: 1, id: "rusticdelight:coffee" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "4CECDC12510B60A2"
+			tasks: [{
+				id: "47028ED318CAC0CA"
+				item: { count: 1, id: "rusticdelight:cooking_oil" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "2DF03D61D5F8C5B4"
+			tasks: [{
+				id: "0BB1D445432164FD"
+				item: { count: 1, id: "rusticdelight:syrup" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "6DF31CF71B393FB8"
+			tasks: [{
+				id: "231257768DFA3DA9"
+				item: { count: 1, id: "rusticdelight:baked_potato_slices" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "7D7F89118BCD0B5C"
+			tasks: [
+				{
+					id: "080D412DF186CC79"
+					item: { count: 1, id: "rusticdelight:roasted_bell_pepper_red" }
+					type: "item"
+				}
+				{
+					id: "5099C2DF3A9CAE9A"
+					item: { count: 1, id: "rusticdelight:roasted_bell_pepper_yellow" }
+					type: "item"
+				}
+				{
+					id: "07A4A7320C79C156"
+					item: { count: 1, id: "rusticdelight:roasted_bell_pepper_green" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "017F52BE93207DA6"
+			tasks: [{
+				id: "32BD23C3F0C8FE2B"
+				item: { count: 1, id: "rusticdelight:cooked_calamari_slice" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "1BBDE6CF68D6F5ED"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "559A5EB02CFCDADF"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58D6C9DE88D831BD"
+				item: { count: 1, id: "rusticdelight:syrup_cheesecake" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			id: "2BF174E3D1171852"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D01273108A32FB2"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F8C62C125A21AD8"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_cheesecake" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			id: "393A234156AAD069"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17B6E6EC6FE2730F"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6B1990EE1BC88A00"
+				item: { count: 1, id: "rusticdelight:syrup_cookie" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			id: "789BA06823601589"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23B94BDC02761D97"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E42EC0F7E41D837"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_cookie" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			id: "38605715966F20F0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "17CD98687705BA32"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5BD3237A5D5AB690"
+				item: { count: 1, id: "rusticdelight:coffee_cookie" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			id: "5DB11AD15CDDBCF7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F754F3B8495B1D1"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "18584720BE54AB7C"
+				item: { count: 1, id: "rusticdelight:syrup_sandwich" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			id: "43CE7663AC969D7C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "083AE04A7C61FE5D"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2186717530F422AF"
+				item: { count: 1, id: "rusticdelight:fruit_beignet" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			id: "3E65005DBE112569"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E90CC7346679528"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6BF0490786B8F7EF"
+				item: { count: 1, id: "rusticdelight:pancakes" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "45DED6023B1FFEF6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6808447BEF939614"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "076C878C9E6BA4D2"
+				item: { count: 1, id: "rusticdelight:honey_pancakes" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "1CF97C249ED983D3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34B421279427F666"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5525BF8752EF9E25"
+				item: { count: 1, id: "rusticdelight:chocolate_pancakes" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "2F4EA23A06264D89"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F9D46C291BD05D1"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "11DE7793A0B1268C"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_pancakes" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "60282976052DDECB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3265BDDB94D01E6B"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3F1AEF312875D0A1"
+				item: { count: 1, id: "rusticdelight:vegetable_pancakes" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "1A764C83C106B288"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E2BB3C680596406"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "365653C3A0E37E06"
+				item: { count: 1, id: "rusticdelight:pumpkin_pancakes" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			id: "2B1E1D16771973B1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "456B436E30657A42"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68D7A28795BE2EF0"
+				item: { count: 1, id: "rusticdelight:potato_salad" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "58F9AD3C8F36CF92"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E1020EB54E7BE3D"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "46CA5DDBA5118D32"
+				item: { count: 1, id: "rusticdelight:sweet_salad" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "70C5D955DC5D571F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "747DF427897EE409"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "1951F2A4E8097078"
+					item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_red" }
+					type: "item"
+				}
+				{
+					id: "7D83814DE0F9B50C"
+					item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_yellow" }
+					type: "item"
+				}
+				{
+					id: "30D6E3C55A8DEDD5"
+					item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_green" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "3038403AD3021BAC"
+			tasks: [{
+				id: "14183C8C6F7B0FDE"
+				item: { count: 1, id: "rusticdelight:fried_dough" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			id: "4F352A7E9F60D27A"
+			tasks: [{
+				id: "243E84453F0C33D0"
+				item: { count: 1, id: "rusticdelight:fried_dumplings" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "6B356571EC9DA883"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "757F7E2218705B6A"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5189CEF1DCA86DCC"
+				item: { count: 1, id: "rusticdelight:spring_rolls" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			id: "4F43B08473181218"
+			tasks: [
+				{
+					id: "6D838004A15CAF46"
+					item: { count: 1, id: "rusticdelight:bell_pepper_roll_red" }
+					type: "item"
+				}
+				{
+					id: "4B36ED0ED22E115E"
+					item: { count: 1, id: "rusticdelight:bell_pepper_roll_yellow" }
+					type: "item"
+				}
+				{
+					id: "2EB351A4E0DD528E"
+					item: { count: 1, id: "rusticdelight:bell_pepper_roll_green" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			id: "3B43DA5F05594DFD"
+			tasks: [{
+				id: "3B013E25E03880D3"
+				item: { count: 1, id: "rusticdelight:calamari_roll" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			id: "71285579B48D610B"
+			tasks: [{
+				id: "1E8414B8FBB83003"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_roll" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			id: "0D42543D2C988AA8"
+			tasks: [{
+				id: "5BF008BD02B095F7"
+				item: { count: 1, id: "rusticdelight:bell_pepper_soup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "7088468E177E34FB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E329A1D480C61B4"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3EB5F2B11AE40CE6"
+				item: { count: 1, id: "rusticdelight:bell_pepper_pasta" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "2345DE6F272F9CC4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77FC6196ABD890FD"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1ADE221B889673F8"
+				item: { count: 1, id: "rusticdelight:fried_calamari" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			id: "2AADB4A202E3236B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AD04A064309CB6F"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7B5BB6455078EC4F"
+				item: { count: 1, id: "rusticdelight:fried_chicken" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			id: "40CD820EDF25439B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50D102AA45165D1C"
+				table_id: 8061827839504350054L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19ED55A34F638F84"
+				item: { count: 1, id: "rusticdelight:fried_mushrooms" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			id: "0CC18BF6F43F771B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41CCD652811FF10D"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7DA74DCCCE1DDFA9"
+				item: { count: 1, id: "rusticdelight:coffee_braised_beef" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "56531B8512642090"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67066DD4B56C78B8"
+				table_id: 4565428742916229598L
+				type: "random"
+			}]
+			tasks: [{
+				id: "558E2E9806AFE95D"
+				item: { count: 1, id: "rusticdelight:rice_roll_royale" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+	]
+}

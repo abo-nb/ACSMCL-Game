@@ -1,0 +1,312 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "543f06a034ed5515"
+	group: "4657D864596C2199"
+	id: "543F06A034ED5515"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5B7593CA7D6EC812"
+			tasks: [{
+				id: "2DA2D9B7654C12E6"
+				item: { count: 1, id: "dumplings_delight:chinese_cabbage" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "064F63F6B1130CDC"
+			tasks: [{
+				id: "6B33D32DF7D2586A"
+				item: { count: 1, id: "dumplings_delight:eggplant" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "2ED7B9624AA55D01"
+			tasks: [{
+				id: "1D1D8CB99100A71E"
+				item: { count: 1, id: "dumplings_delight:greenonion" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "5C134AE36DFA378F"
+			tasks: [{
+				id: "286200E9FB9348DC"
+				item: { count: 1, id: "dumplings_delight:garlic" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "59F82D56A8AB3962"
+			tasks: [{
+				id: "32EE13D470D01E30"
+				item: { count: 1, id: "dumplings_delight:fennel" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "3F69A4F0FFBA1467"
+			tasks: [{
+				id: "70A6F29ED2997D7E"
+				item: { count: 1, id: "dumplings_delight:garlic_chive" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "27AE8D07F892B836"
+			tasks: [{
+				id: "7B5CD162D282E3AA"
+				item: { count: 1, id: "dumplings_delight:vinegar" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "2094C02C3BB52896"
+			tasks: [{
+				id: "1B002A423DE6503C"
+				item: { count: 1, id: "dumplings_delight:pork_cabbage_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			id: "2D99E29015F76603"
+			tasks: [{
+				id: "4440364FCBDCF84D"
+				item: { count: 1, id: "dumplings_delight:pork_celery_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "4BEF182A45DAD687"
+			tasks: [{
+				id: "70AF72C35BEFE729"
+				item: { count: 1, id: "dumplings_delight:pork_kelp_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "55533FFD68BBAF0D"
+			tasks: [{
+				id: "5C79708AE9FFD946"
+				item: { count: 1, id: "dumplings_delight:pork_potato_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "41E61AFA9B548CC6"
+			tasks: [{
+				id: "133397E1B42B0E81"
+				item: { count: 1, id: "dumplings_delight:pork_fennel_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "51B8F206D48E2ECD"
+			tasks: [{
+				id: "470C77DD8804FE18"
+				item: { count: 1, id: "dumplings_delight:tomato_egg_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			id: "67B622D1B0691F4F"
+			tasks: [{
+				id: "1C4820F8BF16323E"
+				item: { count: 1, id: "dumplings_delight:beef_tomato_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "435C0FA68C585E13"
+			tasks: [{
+				id: "63BDD4B6695076D2"
+				item: { count: 1, id: "dumplings_delight:mutton_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			id: "30041746D2B2E400"
+			tasks: [{
+				id: "5B20558A35E13933"
+				item: { count: 1, id: "dumplings_delight:chicken_mushroom_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "632DED671CF04E1C"
+			tasks: [{
+				id: "6EFD777663A52DCF"
+				item: { count: 1, id: "dumplings_delight:eggplant_egg_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "0E5764C8AA37E924"
+			tasks: [{
+				id: "582602ACC33327FC"
+				item: { count: 1, id: "dumplings_delight:mushroom_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "5CB5AF6DFF2907D3"
+			tasks: [{
+				id: "332163877BE3E4F8"
+				item: { count: 1, id: "dumplings_delight:fungus_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "688F20BEB12F65BE"
+			tasks: [{
+				id: "6EBBDA5E1201988E"
+				item: { count: 1, id: "dumplings_delight:calamari_boiled_dumpling" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "3F764AAB7970B31C"
+			tasks: [{
+				id: "4789E37EDE65600B"
+				item: { count: 1, id: "dumplings_delight:garlic_chive_egg_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "41E1ADCBFA3D5ADA"
+			tasks: [{
+				id: "42C244404729D3B0"
+				item: { count: 1, id: "dumplings_delight:dandelion_leaf_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			id: "614F04F51BC6D8C6"
+			tasks: [{
+				id: "6BE727D3CF1B9987"
+				item: { count: 1, id: "dumplings_delight:pufferfish_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "19FFA8BAE1F44AE5"
+			tasks: [{
+				id: "00D2EE1914A0577D"
+				item: { count: 1, id: "dumplings_delight:rabbit_meat_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "44367BEAA6C89B97"
+			tasks: [{
+				id: "072A0A8A6BC14E88"
+				item: { count: 1, id: "dumplings_delight:pork_carrot_wonton" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			id: "1C6888E72017A53B"
+			tasks: [{
+				id: "072DEC52A79AADE6"
+				item: { count: 1, id: "dumplings_delight:pork_mushroom_wonton" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			id: "78CC2AC741C10C08"
+			tasks: [{
+				id: "1E50487C99B6527F"
+				item: { count: 1, id: "dumplings_delight:pork_cabbage_wonton" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			id: "41DED72C29103066"
+			tasks: [{
+				id: "25FA6A7CD8AD932E"
+				item: { count: 1, id: "dumplings_delight:cod_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "2C805902DD87B1E6"
+			tasks: [{
+				id: "6CBB01685F3A9C43"
+				item: { count: 1, id: "dumplings_delight:salmon_boiled_dumpling" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "0E06D2BEC5E59B3F"
+			tasks: [{
+				id: "69C2A4B92EA52036"
+				item: { count: 1, id: "rusticdelight:calamari" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

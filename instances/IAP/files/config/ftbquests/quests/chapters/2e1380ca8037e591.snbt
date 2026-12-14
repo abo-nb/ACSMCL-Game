@@ -1,0 +1,161 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2e1380ca8037e591"
+	group: "4657D864596C2199"
+	id: "2E1380CA8037E591"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7CADB52E3C41A4E1"
+			tasks: [{
+				id: "659A4F10036A00DA"
+				item: { count: 1, id: "barbequesdelight:grill" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1790D4FE38067D3B"
+			tasks: [{
+				id: "237CEAB33A814DD8"
+				item: { count: 1, id: "barbequesdelight:kebab_sandwich" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "586BA3D8F63A7159"
+			tasks: [{
+				id: "20AA18A49CF8A116"
+				item: { count: 1, id: "barbequesdelight:kebab_wrap" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "6950319DA3B5AE06"
+			tasks: [{
+				id: "4CFE354019828677"
+				item: { count: 1, id: "barbequesdelight:basin" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "1F9B72E872EE043A"
+			tasks: [{
+				id: "584B1CC804EB1771"
+				item: { count: 1, id: "barbequesdelight:tray" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "4AF482802CCF0C94"
+			tasks: [{
+				id: "1A1BFB440A7CAA1E"
+				item: { count: 1, id: "barbequesdelight:bibimbap" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "22479DAE925D5523"
+			tasks: [{
+				id: "0CCA37AE018AE9C7"
+				item: { count: 1, id: "barbequesdelight:barbeque_sauce" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "397394F17ED1AB6B"
+			optional: true
+			rewards: [{
+				id: "2D0AEB274F5D10CB"
+				item: {
+					count: 1
+					id: "minecraft:beetroot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "059CF4EF7FAA40BF"
+				item: { count: 1, id: "barbequesdelight:burnt_skewer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "7CA9A6175F16EF5F"
+			tasks: [{
+				id: "0D6AA913925D8F50"
+				item: { count: 1, id: "barbequesdelight:cumin_powder" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "67F12DD1E93C9DD2"
+			tasks: [{
+				id: "1D4528E9168F8108"
+				item: { count: 1, id: "barbequesdelight:pepper_powder" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "4AF0B0D1902830B2"
+			tasks: [{
+				id: "5257A32ADA9FC540"
+				item: { count: 1, id: "barbequesdelight:honey_mustard_sauce" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "1C2EF7C821C68B5B"
+			tasks: [{
+				id: "5E2CCB618E719140"
+				item: { count: 1, id: "barbequesdelight:buffalo_sauce" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "52648FB37711CD8B"
+			tasks: [{
+				id: "28785348BFA7A619"
+				item: { count: 1, id: "barbequesdelight:chili_powder" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "7C0C5A006F0A2AAA"
+			optional: true
+			tasks: [{
+				id: "4C077492C12705A7"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+}

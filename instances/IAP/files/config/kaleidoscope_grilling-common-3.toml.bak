@@ -1,0 +1,17 @@
+[hot_food]
+	#When enabled, edible furnace and smoker outputs become hot when taken out.
+	enableSmeltedFoodHeat = false
+	#Allow Kaleidoscope Cookery pots and stockpots to provide hot-food and special seasoning effects.
+	enableCookeryFoodHeatAndSeasoning = true
+	#Hot duration in seconds for edible furnace and smoker outputs.
+	# Default: 30
+	# Range: 1 ~ 86400
+	smeltedFoodSeconds = 30
+	#Saturation multiplier in percent while food is hot. Default 125%. Does not change nutrition.
+	# Default: 125
+	# Range: 100 ~ 200
+	hotSaturationPercent = 125
+
+[rendering]
+	#Cache completed skewer icons in GUIs to reduce repeated model rendering.
+	enableSkewerGuiCache = true

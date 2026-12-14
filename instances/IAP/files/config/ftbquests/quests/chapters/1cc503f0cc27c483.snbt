@@ -1,0 +1,149 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1cc503f0cc27c483"
+	group: "0194D799786DF170"
+	id: "1CC503F0CC27C483"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3BC2D6D9CC3C8C12"
+			rewards: [{
+				count: 64
+				id: "55BBF25CC7203C86"
+				item: {
+					count: 1
+					id: "create:track"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4EC57E8C0C216D6E"
+				item: { count: 1, id: "createrailwaysnavigator:navigator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "262597643FF0A85B"
+			tasks: [{
+				id: "56221F3AC84DEF56"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["262597643FF0A85B"]
+			id: "03F90C4FF245B3B5"
+			tasks: [{
+				id: "33E758E12A53F32B"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display_block" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["262597643FF0A85B"]
+			id: "7421162842E86E27"
+			tasks: [{
+				id: "483ACF1BE0539215"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display_slab" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["262597643FF0A85B"]
+			id: "433D63D8371D75CF"
+			tasks: [{
+				id: "721AA4ECC25D2AB5"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display_small" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["262597643FF0A85B"]
+			id: "75148EABBD419E44"
+			tasks: [{
+				id: "589D5B7206B9B24C"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display_panel" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["262597643FF0A85B"]
+			id: "5F8DEF5595998DC2"
+			tasks: [{
+				id: "01371B44BAFF0E77"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display_half_panel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["262597643FF0A85B"]
+			id: "0C7DE317A939CCBD"
+			tasks: [{
+				id: "2062A4B88E88B82F"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display_sloped" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5F8DEF5595998DC2"
+				"7421162842E86E27"
+				"03F90C4FF245B3B5"
+				"433D63D8371D75CF"
+				"75148EABBD419E44"
+				"0C7DE317A939CCBD"
+			]
+			id: "0BDA2725958263D1"
+			rewards: [
+				{
+					id: "16206B11F86E3682"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 32
+					id: "1321664CB8BBE939"
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0F9335E0C7D499D9"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "47339B66B38DA3E8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+	]
+}

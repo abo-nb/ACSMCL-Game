@@ -1,0 +1,131 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0f856b70516cb1ce"
+	group: "761C5561B05165A9"
+	id: "0F856B70516CB1CE"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "66EE5044EBF35B91"
+			rewards: [{
+				count: 8
+				id: "33373D7406113EEB"
+				item: {
+					count: 1
+					id: "create:blaze_burner"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "111BA44A93146B4C"
+				item: { count: 1, id: "ratatouille:oven" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3B4D55F05C24B8E0"
+			tasks: [{
+				id: "502A3562989BB42C"
+				item: { count: 1, id: "ratatouille:oven_fan" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "18E78E205B2CCC03"
+			tasks: [{
+				id: "5D3433ED592A0009"
+				item: { count: 1, id: "ratatouille:thresher" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "601748E183FE4D01"
+			tasks: [{
+				id: "5E9240A20070AABE"
+				item: { count: 1, id: "ratatouille:mechanical_demolder" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "4CB7F64522E0A3FE"
+			tasks: [{
+				id: "06C3D52D908AF069"
+				item: { count: 1, id: "ratatouille:squeeze_basin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "02F695718F4EA130"
+			tasks: [{
+				id: "590BAD372A4F81D1"
+				item: { count: 1, id: "ratatouille:irrigation_tower" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			id: "59A4E0F66E288F18"
+			tasks: [{
+				id: "5AEEC81EF3CB288A"
+				item: { count: 1, id: "ratatouille:spreader" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			id: "69B38A3C08BE64E9"
+			tasks: [{
+				id: "1463E1305CC897E9"
+				item: { count: 1, id: "ratatouille:compost_tower" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "46604D85D97FF975"
+			tasks: [{
+				id: "590230AA52F9EE68"
+				item: { count: 1, id: "ratatouille:ripen_matter" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "199F0C8454359020"
+			tasks: [{
+				id: "75C92EFD90B130CA"
+				item: { count: 1, id: "ratatouille:compost_mass" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "0AF6145597C2A956"
+			tasks: [{
+				id: "696069A3DC6995C4"
+				item: { count: 1, id: "ratatouille:chef_hat" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+	]
+}

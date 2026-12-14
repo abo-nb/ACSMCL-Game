@@ -1,0 +1,262 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_stuff_n_additions"
+	group: "0194D799786DF170"
+	id: "7C95CF370B754CE9"
+	images: [ ]
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6837E3909A3E7CDD"
+			tasks: [{
+				id: "6A2EFA562569E490"
+				item: { count: 1, id: "create_sa:copper_jetpack_chestplate" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "1F463AF592580007"
+			tasks: [{
+				id: "675DB5ECE71A4974"
+				item: { count: 1, id: "create_sa:andesite_jetpack_chestplate" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "7282D8C45A2B6C9E"
+			tasks: [{
+				id: "4054C65B1396FE9E"
+				item: { count: 1, id: "create_sa:brass_jetpack_chestplate" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			id: "63D6B1F3BA1CCA7B"
+			tasks: [{
+				id: "2A65ADCEA8176AD8"
+				item: { count: 1, id: "create_sa:small_filling_tank" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "6D6104876FA161CD"
+			tasks: [{
+				id: "1F7D50630C2DCB93"
+				item: { count: 1, id: "create_sa:small_fueling_tank" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "3D69591F9138DEBC"
+			tasks: [{
+				id: "0F38F614F911D719"
+				item: { count: 1, id: "create_sa:brass_pickaxe" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "36153D821E2FB8F7"
+			tasks: [{
+				id: "4D0F20A392906CA6"
+				item: { count: 1, id: "create_sa:brass_axe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "2A6517F00DB31CD8"
+			tasks: [{
+				id: "40C8C69DEC90D30D"
+				item: { count: 1, id: "create_sa:brass_sword" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			id: "7AE42F83727673B0"
+			tasks: [{
+				id: "01B40A7CC746D644"
+				item: { count: 1, id: "create_sa:heap_of_experience" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "4A48358A12143434"
+			tasks: [{
+				id: "2F9F9F89EA66132A"
+				item: { count: 1, id: "create_sa:blazing_pickaxe" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "5EDA2B717BF82906"
+			tasks: [{
+				id: "039ED68D0E6EDAC5"
+				item: { count: 1, id: "create_sa:blazing_axe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			id: "02F6279D40D2F805"
+			tasks: [{
+				id: "65FEAB98E3B9B7F9"
+				item: { count: 1, id: "create_sa:blazing_cleaver" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			id: "725306555A4FB038"
+			tasks: [{
+				id: "05CAA13553CE5354"
+				item: { count: 1, id: "create_sa:zinc_pickaxe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "390E0353E1CBF54A"
+			tasks: [{
+				id: "34425C2542FFBD87"
+				item: { count: 1, id: "create_sa:zinc_axe" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "42357C2E85EB2E5C"
+			tasks: [{
+				id: "6DBBFB5B8DC275DC"
+				item: { count: 1, id: "create_sa:zinc_sword" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "4C9B7EB4189AF0FC"
+			tasks: [{
+				id: "31E96295C8E71126"
+				item: { count: 1, id: "create_sa:slime_helmet" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "13670C475F6529F8"
+			tasks: [{
+				id: "7F44A57F11E3B9EE"
+				item: { count: 1, id: "create_sa:slime_boots" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "442FB037EBF5667F"
+			tasks: [{
+				id: "4DEAF10C302BB84D"
+				item: { count: 1, id: "create_sa:grapplin_whisk" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "6FD83A8603C63575"
+			tasks: [{
+				id: "6A365C1DAF64C90C"
+				item: { count: 1, id: "create_sa:portable_drill" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "50203F055B48E864"
+			tasks: [{
+				id: "122F190E79F94C36"
+				item: { count: 1, id: "create_sa:flamethrower" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "1D46AF55F09666C0"
+			tasks: [{
+				id: "6B482D774FD77078"
+				item: { count: 1, id: "create_sa:block_picker" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "203065D80F8D91CD"
+			tasks: [{
+				id: "7A1C8CC3C228A93E"
+				item: { count: 1, id: "create_sa:brass_drone_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "32CFAF59E60F8391"
+			tasks: [{
+				id: "1D5B9F77E2D39D4C"
+				item: { count: 1, id: "create_sa:copper_pickaxe" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "30975360F9F42297"
+			tasks: [{
+				id: "2033433E093D470E"
+				item: { count: 1, id: "create_sa:copper_sword" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "5AD7F198ACBF6085"
+			tasks: [{
+				id: "688D46409E5595F9"
+				item: { count: 1, id: "create_sa:copper_axe" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+}

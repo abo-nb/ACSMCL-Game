@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2cd8fc10afcdc28a"
+	group: "0194D799786DF170"
+	id: "2CD8FC10AFCDC28A"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3CD0464058A9EF6F"
+			tasks: [{
+				id: "1F0F1B2A8B7EC017"
+				item: { count: 1, id: "create_fantasizing:tree_cutter" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			id: "04458F558CC85E07"
+			rewards: [{
+				count: 256
+				id: "1475B86A37586EC0"
+				item: {
+					count: 1
+					id: "minecraft:cobblestone"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0D34A3ECC990B966"
+				item: { count: 1, id: "create_fantasizing:block_placer" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			id: "747A6D96CF6E091D"
+			tasks: [{
+				id: "774829ECF222AEA0"
+				item: { count: 1, id: "create_fantasizing:transporter" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			id: "66A4ED97E67B1CF0"
+			rewards: [
+				{
+					count: 16
+					id: "0137BD664A59CA11"
+					item: {
+						count: 1
+						id: "minecraft:wind_charge"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5420488D25347FC2"
+					item: {
+						count: 1
+						id: "create:white_sail"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "368187322834139C"
+					table_id: 3634588411079423172L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "62901E1461B7BF0B"
+				item: { count: 1, id: "create_fantasizing:compact_wind_engine" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			id: "5173182A9E7159A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B0CFAC85E4BF3A4"
+				table_id: 3634588411079423172L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D2AC9F79258EA11"
+				item: { count: 1, id: "create_fantasizing:compact_hydraulic_engine" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			id: "515BE4A0F3A89FFA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5AE6DC6DE19306BF"
+				table_id: 3634588411079423172L
+				type: "random"
+			}]
+			tasks: [{
+				id: "387148E7B5461121"
+				item: { count: 1, id: "create_fantasizing:sculk_engine" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			id: "4E41B754D641C44F"
+			tasks: [{
+				id: "72F303C0EE643A68"
+				item: { count: 1, id: "create_fantasizing:taiji_chipset" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E41B754D641C44F"]
+			id: "775B39D9622511CD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "682D8A6A5CCAAD33"
+				table_id: 3634588411079423172L
+				type: "random"
+			}]
+			tasks: [{
+				id: "43E3F92B52742FF5"
+				item: { count: 1, id: "create_fantasizing:yin_yang_engine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "72265DC4891D0BF3"
+			tasks: [{
+				id: "07CB84997ECAE114"
+				item: { count: 1, id: "create_fantasizing:shadow_steel_tunnel" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			id: "784CE1B9A189E3B0"
+			tasks: [{
+				id: "562473437FF6CC14"
+				item: { count: 1, id: "create_fantasizing:refined_radiance_tunnel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			id: "1A113F8AF40D63DB"
+			tasks: [{
+				id: "61113484E35535D8"
+				item: { count: 1, id: "create_fantasizing:phantom_cogwheel" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			id: "03B55BDA071AE2E2"
+			tasks: [{
+				id: "47182B07DCD4BDF7"
+				item: { count: 1, id: "create_fantasizing:phantom_large_cogwheel" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			id: "658EDF0E638F7242"
+			tasks: [{
+				id: "3B08AF2E8FB262E0"
+				item: { count: 1, id: "create_fantasizing:phantom_shaft" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			id: "145459513C7C89D5"
+			tasks: [{
+				id: "7AEF8D65126E7EA8"
+				item: { count: 1, id: "create_fantasizing:sturdy_girder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			id: "4808E9B0B926B5C0"
+			tasks: [{
+				id: "30E9D9EAB19ED9D7"
+				item: { count: 1, id: "create_fantasizing:andesite_crate" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			id: "3F5FE93D2BE0F2AF"
+			tasks: [{
+				id: "270C4659533245D8"
+				item: { count: 1, id: "create_fantasizing:iron_crate" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			id: "73A1CAE3EA09823C"
+			tasks: [{
+				id: "469AC60384333DC0"
+				item: { count: 1, id: "create_fantasizing:brass_crate" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			id: "65B74AC2170F6634"
+			tasks: [{
+				id: "5B83DE8219FBF3D2"
+				item: { count: 1, id: "create_fantasizing:sturdy_crate" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			id: "743C35F6FACF8FCD"
+			tasks: [{
+				id: "6B875561DAF0F71F"
+				item: { count: 1, id: "create_fantasizing:copper_fluid_barrel" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -0.5d
+		}
+	]
+}
