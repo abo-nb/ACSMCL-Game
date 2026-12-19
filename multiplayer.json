@@ -1,0 +1,15 @@
+{
+  "$schema": "acsmcl-multiplayer-v1",
+  "version": 1,
+  "enabled": true,
+  "networkName": "acsmcl-room-c649c067",
+  "networkSecret": "1ee347778aa597c0a878753617473952",
+  "hostVirtualIp": "10.126.126.1",
+  "prefixLength": 24,
+  "serverPort": 25565,
+  "peers": [
+    "tcp://easytier.weiai.org.cn:11010",
+    "tcp://et.sumnight.top:11010",
+    "tcp://43.228.79.100:11010"
+  ]
+}
