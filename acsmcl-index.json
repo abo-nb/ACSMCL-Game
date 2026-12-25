@@ -1,7 +1,7 @@
 {
   "$schema": "acsmcl-index-v1",
   "version": 1,
-  "updatedAt": "2026-12-14T13:51:47Z",
+  "updatedAt": "2026-12-25T10:50:42Z",
   "instances": [
     {
       "id": "jiwen-chicken-power",
@@ -1208,8 +1208,8 @@
       "recommendedJavaMajor": 21,
       "pack": {
         "format": "manifest-v2",
-        "sha512": "547c0676825484f930730bbe66d5bdd3429fb745db4e911422b0bf977c189b66eb21f7082d90bb2b8b742fb019d17d931632772e8825c56b3b6dab8ca3691137",
-        "versionId": "1.0.2"
+        "sha512": "a967eb5d49f9b69d5c4e72c6eedb1b475fa5bbd1887fbfe535f22761fcef967c4f5dcaafef72e7c6f3ff80670303b6ca091052cf27ba83d756f1cc06555bf558",
+        "versionId": "1.0.3"
       },
       "files": [
         {
@@ -3587,6 +3587,17 @@
           ]
         },
         {
+          "path": "mods/stellarcreateoptimization-neoforge-1.21.1-1.1.5.jar",
+          "sha512": "e07e632883f30628554119313e9ac46f6c302a3fa79b131b120bbbc6905dc4afca63433ab85ce2b50b3f239c10e30eb1be8ee8ca7bff6dc1994eefbc8546c3dd",
+          "sha1": null,
+          "size": 2044389,
+          "source": "cdn",
+          "downloads": [
+            "https://mediafilez.forgecdn.net/files/10269/706/stellarcreateoptimization-neoforge-1.21.1-1.1.5.jar",
+            "https://edge.forgecdn.net/files/10269/706/stellarcreateoptimization-neoforge-1.21.1-1.1.5.jar"
+          ]
+        },
+        {
           "path": "mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
           "sha512": "7700ed99a080729c3aa21f9619e018fbe9e2303cfbcaa463175ee5170553a000b692bc4cfa2e8ce0778747eed34dcc0197fb5e4344bb258cff1ba90adc842642",
           "sha1": null,
@@ -3921,6 +3932,18 @@
           ]
         },
         {
+          "path": "mods/[机械动力航空学：工具枪] create_aeronautics_toolgun-0.4.0.jar",
+          "sha512": "451d29e2750321873490e9ae20eeed90b40c71a706736bf6a1160e18fb60305703ae65da4bed42bf7b5aec398a6898d5cd2b3dec5063966b48cb075d95b36ea6",
+          "sha1": null,
+          "size": 1988320,
+          "source": "cdn",
+          "downloads": [
+            "https://mediafilez.forgecdn.net/files/10359/199/create_aeronautics_toolgun-0.4.0.jar",
+            "https://edge.forgecdn.net/files/10359/199/create_aeronautics_toolgun-0.4.0.jar",
+            "https://cdn.modrinth.com/data/5fUBLqeW/versions/UVJ8nuiR/create_aeronautics_toolgun-0.4.0.jar"
+          ]
+        },
+        {
           "path": "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
           "sha512": "40daf2d7bbccd19d38637adc2d14df1e16685aacd6c00af22d686b547d8df675246170137b7372139d34dcb9ad4c3f8606222bc771a85a335242c760254c99b3",
           "sha1": null,
@@ -4141,6 +4164,16 @@
           ]
         },
         {
+          "path": "mods/Axiom-6.2.1-for-MC1.21.1.jar",
+          "sha512": "dcb9532224708acb9e2fcbd8ff9bf7a6e72b51d8d5842daacb55b64959d8673ee7fd5cec292252b4a15df5555810723c0f3c786d2b0d368c27f9e794c9ac35c7",
+          "sha1": null,
+          "size": 46494047,
+          "source": "cdn",
+          "downloads": [
+            "https://cdn.modrinth.com/data/N6n5dqoA/versions/J4zMEDdi/Axiom-6.2.1-for-MC1.21.1.jar"
+          ]
+        },
+        {
           "path": "mods/bettervillage-neoforge-1.21.1-3.3.1.jar",
           "sha512": "db440863f2fd6823c3e10bb4f082b978dddbb59bb8525b1459358a46d4a5d10e92929b6bbc9033d8787467b99c2f98fa7d6685ec5e06a364eb15017e5eabd46b",
           "sha1": null,
@@ -4248,6 +4281,16 @@
           "source": "cdn",
           "downloads": [
             "https://cdn.modrinth.com/data/NNrn7oOR/versions/QfXEpHhj/enderdragoneggrespawn-neoforge-1.21.1-1.21.1-0.1.jar"
+          ]
+        },
+        {
+          "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+          "sha512": "470ae4e8569484e6942a2f7e09a37ae58a58e0ad44f49f0d483db88024db19d41bfac3c68221c38623829871ade9d89bc5aa31cf0e682e798b2f9029b808011d",
+          "sha1": null,
+          "size": 5612888,
+          "source": "cdn",
+          "downloads": [
+            "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar"
           ]
         },
         {
@@ -4391,6 +4434,16 @@
           ]
         },
         {
+          "path": "mods/Vanilla-Backport-X-Farmer's-Delight-Compat.jar",
+          "sha512": "41a49a0883e0c9bb8bf15bad5931db0a2dcd860f89981d1e1c48822500f74c28d417ef4e3af9ff2b0d8452ff6fff880565f0a334118633fc64c5c235da8dc3d7",
+          "sha1": null,
+          "size": 4793,
+          "source": "cdn",
+          "downloads": [
+            "https://cdn.modrinth.com/data/9hQ0bCbc/versions/w5TZD7od/Vanilla-Backport-X-Farmer%27s-Delight-Compat.jar"
+          ]
+        },
+        {
           "path": "mods/vb-compat-2.3-1.21.1.jar",
           "sha512": "59e9a7a0cac41855738eb166024539428a11c41ed9cf4d2256bb11d1fd609cb019bd099e95065f142f77421c2ed88f4820ec6810e454d57e46362878e24973e6",
           "sha1": null,
@@ -4398,6 +4451,16 @@
           "source": "cdn",
           "downloads": [
             "https://cdn.modrinth.com/data/jcYHXHwz/versions/cIu6DvNo/vb-compat-2.3-1.21.1.jar"
+          ]
+        },
+        {
+          "path": "mods/[信雅互联] connector-2.0.0-beta.17+1.21.1-full.jar",
+          "sha512": "cb92b662047208792e61191d372d1e255766200406c35769007101f8c578c1018938610c3b90352afd93ec42d7963acf3607e35c50e669df50ac85d7c5529560",
+          "sha1": null,
+          "size": 4573244,
+          "source": "cdn",
+          "downloads": [
+            "https://cdn.modrinth.com/data/u58R1TMW/versions/IITF0PRC/connector-2.0.0-beta.17%2B1.21.1-full.jar"
           ]
         },
         {
@@ -4475,14 +4538,6 @@
           "sha512": "afbc9c672a4909bdc2699ce2cb13b3374f11787f73156245e3f69267a7a55d15d7b51ad9186419d37838a7d08c04f049b2173bdaf39cf01a85eb4cc7706c688e",
           "sha1": null,
           "size": 94823,
-          "source": "repo",
-          "downloads": null
-        },
-        {
-          "path": "options.txt",
-          "sha512": "aff8f05bf87b4d981892db68772531fbd801f2a1164a14055b977037946f99369f4e70570527dad6ad351e8ff7f268d5095585e19f448ae82c603e1919fc4827",
-          "sha1": null,
-          "size": 15197,
           "source": "repo",
           "downloads": null
         },
@@ -4672,7 +4727,7 @@
         },
         {
           "path": "config/bettervillage_1.properties",
-          "sha512": "7ec511fb713d9337ed9215a7682ece42d509c389338ddcf6b024d0bfeec88059c58cf88f4d819859c72539a276928cd371a18cbf8712a10ddf45f8926e471785",
+          "sha512": "48a6ec8901153e131ed53f2753fe5b51a100ddb2715534a7b2f44fbaa1de881e6ce4be29e79aa53c940c559d835271e37d027abc2454c21a01921c0ddb669148",
           "sha1": null,
           "size": 264,
           "source": "repo",
@@ -4744,9 +4799,9 @@
         },
         {
           "path": "config/cfwinfo-common.toml",
-          "sha512": "21234d758ea1f247a3a63ac01744d12c64df9b8395e91e5ceb54b6233168b4ce18c64e066bde7825271983a08a7b581d73a158b9c8cdfab3b3ccb9ba4a0abe7b",
+          "sha512": "175c0165c4c5cbe491b8d26f31a54565810204a66c2836a3e70d54d9fe20bd36a5208417c865d471a9502dcfc07b56cf997275c2c5846ed7fb71c04f9c88fa01",
           "sha1": null,
-          "size": 903,
+          "size": 902,
           "source": "repo",
           "downloads": null
         },
@@ -4819,6 +4874,14 @@
           "sha512": "5b526a5b3c0a6bbf9048596ea059f528b3ab3fa81f01e147b30c01d513127819338aad7a726540c3d384e1d390d8d01dc626d32daf9ed30538b712a6f73bfbb1",
           "sha1": null,
           "size": 945,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/connector.json",
+          "sha512": "17ac2312db694a9640137b1a298fbfc3066dfc513a5a246d8b42f639338f9290e9f865ec7bf0c529b9034af38f2d381f8be9691ebd6f0b484d71df8783dbb81e",
+          "sha1": null,
+          "size": 176,
           "source": "repo",
           "downloads": null
         },
@@ -5371,6 +5434,22 @@
           "sha512": "4b80579b10309099450ae7427b5d51454227b7b230f53ea5b6ed4fb2200a7544a73c055f761da2fe370ae89bbc2320c7a4699718f52c9fe5825c1e5f717cf95e",
           "sha1": null,
           "size": 462,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/create_aeronautics_toolgun-container.toml",
+          "sha512": "6ec7b8c8dd447adb2ad43c463e55d85fdf255216170d24c718a4f7ccb5ebd3aef439a15f57b97f9fa1c43df9363a16c4e2854baa91415bccaf06c1dc32e14f78",
+          "sha1": null,
+          "size": 1485,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/create_aeronautics_toolgun-server.toml",
+          "sha512": "b05f5562abb16cbcb38e754219251f2dc6bd015aef05246a2d0d80b2df6da565250ed2b902abef0f5f19ce1dba9b1ddb03ffd7adcf13c75c1b259364ddab142d",
+          "sha1": null,
+          "size": 1233,
           "source": "repo",
           "downloads": null
         },
@@ -6472,9 +6551,9 @@
         },
         {
           "path": "config/iris.properties",
-          "sha512": "aade4601f96da89e07b4d977fcd49a84ce105c662926b4206ccb1ab5ae5e202225db9e61df27e16e1f358ea205771805c58d716339634123b36267d63e1efb99",
+          "sha512": "26c6cbdba377f1dd0a0dacb0651e19d644680e13551808307581cf3878d046a9bb444943dee9dd3def284a1cb5d6a793fd8331e63f9b4c58fefd64fb530e3d5b",
           "sha1": null,
-          "size": 300,
+          "size": 301,
           "source": "repo",
           "downloads": null
         },
@@ -6720,17 +6799,17 @@
         },
         {
           "path": "config/keybindatlas-client.toml",
-          "sha512": "278e62479d67e66cc969cf001c8032ba425f07b3bacce032cbd71735d51a10d8e1221f81fc053bd08203cd39c06334b10b738854c47a41ff1d8a90558ee2c873",
+          "sha512": "6ebd861f579866494cd197f4d8422da6d18b064422ebf70223c44856d47665f4e1801620d8a81aabf18c4fc1a70144ef2d1ac86d16a9e5f46b29a613b0c8d067",
           "sha1": null,
-          "size": 4057,
+          "size": 4056,
           "source": "repo",
           "downloads": null
         },
         {
           "path": "config/lambdynlights.toml",
-          "sha512": "c8cc3d24798634c1fb05aa08aa6bb105930fd7696e56e3eee8287c7324d41d8331e7f97dc56affaea9ef2e2d6ffc84329ea9352454144152e3b10303e6ee59c2",
+          "sha512": "63c47181a679612f40960ec101c4512c6cbc5611a943bac78f400e4ffd90ca11eee9753242d042d880e536cde8881b49acb89660ada199331540c2046a7ebb04",
           "sha1": null,
-          "size": 9172,
+          "size": 10546,
           "source": "repo",
           "downloads": null
         },
@@ -6744,7 +6823,7 @@
         },
         {
           "path": "config/libraryferret_1.properties",
-          "sha512": "3009f83c231daac9df69249b78f0463a77081f19041bec4af4694f397dfb3f7ff0194131115b408e419d018f56b019432d1c4f00b81f7bbd6c3bc4814690ab9f",
+          "sha512": "d3569b9ed825f6729f9099b8f14131f9ca54cc43daf4ca86e89544d01aa1decabec6117f253a09ebd66dd657b83b61b2138f84ba53a69a887398e75d7aa731d0",
           "sha1": null,
           "size": 190,
           "source": "repo",
@@ -7456,41 +7535,41 @@
         },
         {
           "path": "config/screenshot_viewer-client-1.toml.bak",
-          "sha512": "e3ec7b1b2942e002a2e769b7bd298b34380ced781b7014ec632b766fecd03a299e04600dae591ba42808bfc89e9b08c2cadcd79671ffbeb972be585517100dd8",
+          "sha512": "0346ff6b4b0464562aaaf8a5be6262adc72d9791fe34fbe4fca393713c53f181a2d8e38a8e01b6da7e8278418a89ab80bc6baa70afc5df9c45940730ee39a41b",
           "sha1": null,
-          "size": 3028,
+          "size": 3064,
           "source": "repo",
           "downloads": null
         },
         {
           "path": "config/screenshot_viewer-client-2.toml.bak",
-          "sha512": "e3ec7b1b2942e002a2e769b7bd298b34380ced781b7014ec632b766fecd03a299e04600dae591ba42808bfc89e9b08c2cadcd79671ffbeb972be585517100dd8",
+          "sha512": "0346ff6b4b0464562aaaf8a5be6262adc72d9791fe34fbe4fca393713c53f181a2d8e38a8e01b6da7e8278418a89ab80bc6baa70afc5df9c45940730ee39a41b",
           "sha1": null,
-          "size": 3028,
+          "size": 3064,
           "source": "repo",
           "downloads": null
         },
         {
           "path": "config/screenshot_viewer-client-3.toml.bak",
-          "sha512": "e3ec7b1b2942e002a2e769b7bd298b34380ced781b7014ec632b766fecd03a299e04600dae591ba42808bfc89e9b08c2cadcd79671ffbeb972be585517100dd8",
+          "sha512": "0346ff6b4b0464562aaaf8a5be6262adc72d9791fe34fbe4fca393713c53f181a2d8e38a8e01b6da7e8278418a89ab80bc6baa70afc5df9c45940730ee39a41b",
           "sha1": null,
-          "size": 3028,
+          "size": 3064,
           "source": "repo",
           "downloads": null
         },
         {
           "path": "config/screenshot_viewer-client-4.toml.bak",
-          "sha512": "e3ec7b1b2942e002a2e769b7bd298b34380ced781b7014ec632b766fecd03a299e04600dae591ba42808bfc89e9b08c2cadcd79671ffbeb972be585517100dd8",
+          "sha512": "0346ff6b4b0464562aaaf8a5be6262adc72d9791fe34fbe4fca393713c53f181a2d8e38a8e01b6da7e8278418a89ab80bc6baa70afc5df9c45940730ee39a41b",
           "sha1": null,
-          "size": 3028,
+          "size": 3064,
           "source": "repo",
           "downloads": null
         },
         {
           "path": "config/screenshot_viewer-client-5.toml.bak",
-          "sha512": "e3ec7b1b2942e002a2e769b7bd298b34380ced781b7014ec632b766fecd03a299e04600dae591ba42808bfc89e9b08c2cadcd79671ffbeb972be585517100dd8",
+          "sha512": "0346ff6b4b0464562aaaf8a5be6262adc72d9791fe34fbe4fca393713c53f181a2d8e38a8e01b6da7e8278418a89ab80bc6baa70afc5df9c45940730ee39a41b",
           "sha1": null,
-          "size": 3028,
+          "size": 3064,
           "source": "repo",
           "downloads": null
         },
@@ -7648,9 +7727,9 @@
         },
         {
           "path": "config/sodium-options.json",
-          "sha512": "0e1ec9d0275b6d99655c635da6435464b52e05ba7d868eb68af292dcee7d8a2b8e843fcf3665ba104fd2fb8397ccefc11c43eac8194b2dc2e710800e450ccf62",
+          "sha512": "60b76f8a5f919a98472913f11112457bd0d52d9d3de9f15a572b072d5a104f7979387def51cf4d9f318c69462717ff8089ae976f8033a6abd8e3bd4746d2ef54",
           "sha1": null,
-          "size": 760,
+          "size": 759,
           "source": "repo",
           "downloads": null
         },
@@ -7775,6 +7854,22 @@
           "downloads": null
         },
         {
+          "path": "config/stellarcreateoptimization-client.toml",
+          "sha512": "fdf796e8a7ec7c3e99ce97c4be25f686c20caca14cb9beb4a5eb9be64fbf8db88fafa7e4b60ac996b2e9351bfa358e970e7d6ebfe863a4c9f5fc16c6cdd8c099",
+          "sha1": null,
+          "size": 26304,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/stellarcreateoptimization-server.toml",
+          "sha512": "e10f503376b17271427bfa1969c14b6c44c94a9c1b2c46b452a92d608059740828bd523cd4c6f537aec3865cbbe250d2cad07e6d98a5e7ccc768248c409cd968",
+          "sha1": null,
+          "size": 1078,
+          "source": "repo",
+          "downloads": null
+        },
+        {
           "path": "config/tacz-client-1.toml.bak",
           "sha512": "918c36f449604acb9616ea47a6162b5889d7d3369234aab1664f6ee80d3d13d0089b72778de21e354862cde99679a5fa84de3053babb6de99b93e0db64bec959",
           "sha1": null,
@@ -7856,17 +7951,17 @@
         },
         {
           "path": "config/todolist.json",
-          "sha512": "69f4c58508469c9c41a40a6a4fb5a4f0b029a213890d0873dfbdf6b38eacd16ee6804b1d06b405c17d9e94a5c030bc24cace3deec2bc8c6ede3c8ef534ae85f3",
+          "sha512": "29f8229c1b16980f12cb84c9e86921b32b4a3006f4251ef04f24287c196298945d01dd5ed8b6cfeb39978b4fa29cd6d3a7531d3e6a25357ddf2fb0df742708ea",
           "sha1": null,
-          "size": 2176,
+          "size": 2133,
           "source": "repo",
           "downloads": null
         },
         {
           "path": "config/todolist.json.bak",
-          "sha512": "69f4c58508469c9c41a40a6a4fb5a4f0b029a213890d0873dfbdf6b38eacd16ee6804b1d06b405c17d9e94a5c030bc24cace3deec2bc8c6ede3c8ef534ae85f3",
+          "sha512": "29f8229c1b16980f12cb84c9e86921b32b4a3006f4251ef04f24287c196298945d01dd5ed8b6cfeb39978b4fa29cd6d3a7531d3e6a25357ddf2fb0df742708ea",
           "sha1": null,
-          "size": 2176,
+          "size": 2133,
           "source": "repo",
           "downloads": null
         },
@@ -8128,7 +8223,7 @@
         },
         {
           "path": "config/asyncparticles/asyncparticles-mixin.properties",
-          "sha512": "3269b8970eeb2b3e8be1bcb02a236968aebddeb64d450350f789d19eef2d3c3b402a7e12c39812634d9a7d3ce8c2cb875c1ed545750c75547270db456e48426b",
+          "sha512": "86f0d06e3debd355ba99b1f651a4674e8876aba38e49ff8d7eb0b8c4b94caba90b4a034dd4250e2f114905a5906bd5cd6a349e4ed9da2c2e465fae92df29d31a",
           "sha1": null,
           "size": 2203,
           "source": "repo",
@@ -8139,6 +8234,46 @@
           "sha512": "37fc6780bec47ec2ba7ddec2563fd8c5ec4094214e05caad77f607998af42716f8dad40e1853fbabe15886737908f594ea9308caec7284eede3f6c3003a8631e",
           "sha1": null,
           "size": 1220,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/axiom/.axiom.json.backup",
+          "sha512": "b06185fb60ec1a534e82cc866c11158146bada0c072130f9747526587e5c323b4878eef016ed991dcf9d514d52fa2c099d811c53afab77f0ee7f98773fe4fd55",
+          "sha1": null,
+          "size": 9535,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/axiom/axiom.json",
+          "sha512": "b06185fb60ec1a534e82cc866c11158146bada0c072130f9747526587e5c323b4878eef016ed991dcf9d514d52fa2c099d811c53afab77f0ee7f98773fe4fd55",
+          "sha1": null,
+          "size": 9535,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/axiom/imgui.ini",
+          "sha512": "c1f540fe36011c015ace83e99efacd823a83017af123c5ab7858d4084f4452c6ceb385e857892b64d0578a7ceabc0fb754a7b53de674d294574fbad5c17b5da7",
+          "sha1": null,
+          "size": 1966,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/axiom/translations.zip",
+          "sha512": "3b5f13276e1cdb1e6ce715505ad3d8e641e34e51261657ee34e7fa29eebca6b9aaf3c082e361aa2dbe0d3b9c06b205e36588fe57b838ff9a20ef1d6620c6fef6",
+          "sha1": null,
+          "size": 1197255,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/axiom/hotbars/新的世界 (2)",
+          "sha512": "30d429b432bd8c0895d5d3810d1ae2f4f4c15522008387adc51b73196c4c23be1ac5e7a5f59c25a94e285f9aa37a8c57afcb53094558e8f9a8ada815a4e6440b",
+          "sha1": null,
+          "size": 378,
           "source": "repo",
           "downloads": null
         },
@@ -8648,7 +8783,7 @@
         },
         {
           "path": "config/CSC/Data/variables.data",
-          "sha512": "b6eefeb008066a9b0e55a5cde5a767c14244a6576e46ccf46d159e4a5440ee8457a5cbdeeb88064c10ec9418e8181c815622f40711c1778397ba748b30697540",
+          "sha512": "75229111f255ba6334f31948a69f9e37d6a92f0d3a64432ec1ed8e050064eb0b6c627f54d0264eee5e5780c5dfec3b29d959d4d63eb9bfa631acd11786e5a1ee",
           "sha1": null,
           "size": 62,
           "source": "repo",
@@ -8667,6 +8802,14 @@
           "sha512": "c5ca5a6ee6c748a20c1c64b4a40d4d8f76a6843a50c4004ca0ff1937aeb7ab5f67314e0097eb6c6fc09500c5bc32bdb5eece5574bbe54a1a543a2cf9c8075474",
           "sha1": null,
           "size": 1876,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/fabric/indigo-renderer.properties",
+          "sha512": "3d6440a75565c3565bc0b49eedd145978c2ef970d42e0b2b1e4f2646046080e84604dae4e3c9750399c7709350cc04c5a193062bd8dbbb40cf7582ced4e82a27",
+          "sha1": null,
+          "size": 281,
           "source": "repo",
           "downloads": null
         },
@@ -9376,9 +9519,9 @@
         },
         {
           "path": "config/jei/client/ingredient-list-mod-sort-order.ini",
-          "sha512": "44b0c3d63a2f3ed266d21037a194694aafe4d2ba2f95b3c5442a95af98ca4b9b219af0805ec73757c94bc22ed00fa90e4496928251fc65b91e5c234540801fe7",
+          "sha512": "0aad89b3306de1d5aa8618665fe43a43185f5e6c45edca41facd62b9948db047c41c90b882c7f05ea4b1a828b024c543ded734f071f474d2283f54de8dc9c984",
           "sha1": null,
-          "size": 2462,
+          "size": 2494,
           "source": "repo",
           "downloads": null
         },
@@ -9392,7 +9535,7 @@
         },
         {
           "path": "config/jei/client/jei-client.ini",
-          "sha512": "d04d99b10c598d878f5c1dd5443289e0d92107871f9b0dc375641c460f35272c58deae4ad11b2d3d16f7d70552768b10782a98a81fea14b5b34c216b752b0082",
+          "sha512": "aa8724bdb149558b49af204c0bec4ae1470e766a5172327293eb715e0851ff8811d8b3ab2357aa89080b8a81ae3734ae5c9bca11b79a8eb1487c00439ffbe7c8",
           "sha1": null,
           "size": 14781,
           "source": "repo",
@@ -9783,6 +9926,22 @@
           "downloads": null
         },
         {
+          "path": "config/touhou_little_maid/file/gugu_gaga-2.1.1.zip",
+          "sha512": "258b6329d5bf3c7b29e9f5f49fdc4c1f0786555e01b63a2e284cb122851d35092a2b85f90d2dcf492edd0c2fa646859cc732b9be311cf92db472f9a938bedb53",
+          "sha1": null,
+          "size": 764622,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "config/touhou_little_maid/file/lilies_model_pack-1.2.2.zip",
+          "sha512": "fe2f14a7835e0f0b0ae330248a5443201a4634e16cf6f6596f9e7d86b30bcf5007ca68c06050987451906c0bd60e2027949f9b02fcc6c3e04aba7cda705444c6",
+          "sha1": null,
+          "size": 221485,
+          "source": "repo",
+          "downloads": null
+        },
+        {
           "path": "config/touhou_little_maid/file/manba_out-1.0.0.zip",
           "sha512": "512b21d7e2691ce73289b0cdd046287242d5d188d3d8267eeab0185b82d1176b5acd1e3e73cbd00d9f709136190a452f068ab1184e2dc2125e39fd4389a51f62",
           "sha1": null,
@@ -9975,14 +10134,6 @@
           "downloads": null
         },
         {
-          "path": "mods/Vanilla-Backport-X-Farmer's-Delight-Compat.jar",
-          "sha512": "41a49a0883e0c9bb8bf15bad5931db0a2dcd860f89981d1e1c48822500f74c28d417ef4e3af9ff2b0d8452ff6fff880565f0a334118633fc64c5c235da8dc3d7",
-          "sha1": null,
-          "size": 4793,
-          "source": "repo",
-          "downloads": null
-        },
-        {
           "path": "PCL/config.json",
           "sha512": "ed501be1cd7c8a997a019daa75c8e57828b4b5010dd39db7b73ad222d4854065ad7d6f5484c75b4d4be2d9254965ea5f7dc48163f72b8730dbd611b00882d657",
           "sha1": null,
@@ -10040,7 +10191,7 @@
         },
         {
           "path": "resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip",
-          "sha512": "aabb3ab585b2259bec66c3f9682b6bbd5cfdca400149547a3830b44132ef1d3799ed9449b570d25d1a78a1724859fb96b4e0829cd577f60d7b8862e96c32ef39",
+          "sha512": "2c559a5a22b1088ed81601ce303ec2aa3cc9972fc9a958cfdc3142ac36ad76e93dfe09019568c67b9ca3adefcb1c752e2e16b5437b43bc002aa2c930ebbee7d6",
           "sha1": null,
           "size": 5232680,
           "source": "repo",
@@ -10051,6 +10202,14 @@
           "sha512": "f0a5417515c28aeb4807d21e09d5c99da5949d84d072a211ad9e88467ca1142fcf1827cc8ef097730066a0ea15872034c3d9aaaad98881f10c26fbbfb35cb906",
           "sha1": null,
           "size": 1148509,
+          "source": "repo",
+          "downloads": null
+        },
+        {
+          "path": "shaderpacks/Helian-MMCO.v1.3.29.Sundial.Lite.edit.zip",
+          "sha512": "8229b8aa90e909d938c7943f5eb6e89a792c06afae255f3de4352b4c18f51926796da3c48be3f9d880dcfa91aefbc29f3d708c178320bfa2243c264eb5b63e6f",
+          "sha1": null,
+          "size": 1409826,
           "source": "repo",
           "downloads": null
         },

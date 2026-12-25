@@ -1,6 +1,6 @@
 [overlay]
 	#Enable or disable the fuel and water information overlay
-	info_enabled = false
+	info_enabled = true
 	#Show a simplified version of the overlay without requiring goggles
 	simplified_enabled = false
 	#Opacity of the overlay (0-100)

@@ -20,7 +20,7 @@
 	# Default: 32
 	# Range: 8 ~ 80
 	maxCompactKeybindTextLength = 32
-	legendCollapsed = false
+	legendCollapsed = true
 	selectedKeybindSet = ""
 	categoryHelpVisible = true
 	editHelpVisible = true

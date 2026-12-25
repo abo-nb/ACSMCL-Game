@@ -64,12 +64,15 @@ chunk_rebuild_scheduler = "culling"
 				lightning_bolt = true
 				tadpole = true
 				ravager = true
+				custom_boat = true
 				evoker_fangs = true
 				tropical_fish = true
 				chest_minecart = true
 				slime = true
 				pillager = true
+				parched = true
 				area_effect_cloud = true
+				cushion = true
 				blaze = true
 				piglin = true
 				end_crystal = true
@@ -84,6 +87,7 @@ chunk_rebuild_scheduler = "culling"
 				wither_skull = true
 				eye_of_ender = true
 				wolf = true
+				zombie_nautilus = true
 				zombie_villager = true
 				tnt_minecart = true
 				block_display = true
@@ -120,6 +124,7 @@ chunk_rebuild_scheduler = "culling"
 				wandering_trader = true
 				piglin_brute = true
 				breeze = true
+				nautilus = true
 				ocelot = true
 				furnace_minecart = true
 				pale_oak_chest_boat = true
@@ -136,12 +141,15 @@ chunk_rebuild_scheduler = "culling"
 				shulker_bullet = true
 				enderman = true
 				dragon_fireball = true
+				copper_golem = true
 				chicken = true
 				sniffer = true
+				custom_chest_boat = true
 				trader_llama = true
 				donkey = true
 				bogged = true
 				fox = true
+				camel_husk = true
 				iron_golem = true
 				zombified_piglin = true
 				cat = true
@@ -171,6 +179,33 @@ chunk_rebuild_scheduler = "culling"
 				irradiated_wolf = true
 				irradiated_cat = true
 				irradiated_chicken = true
+				irradiated_cow = true
+				nuclear_explosion = true
+
+			[light_sources.settings.entities.createbigcannons]
+				smoke_emitter = true
+				drop_mortar_shell = true
+				ap_shot = true
+				primed_propellant = true
+				smoke_shell = true
+				cannon_carriage = true
+				gas_cloud = true
+				pitch_contraption = true
+				traffic_cone = true
+				flak_autocannon = true
+				ap_shell = true
+				shot = true
+				ap_autocannon = true
+				shrapnel_burst = true
+				fluid_blob_burst = true
+				fluid_shell = true
+				flak_burst = true
+				shrapnel_shell = true
+				mortar_stone = true
+				grapeshot_burst = true
+				machine_gun_bullet = true
+				bag_of_grapeshot = true
+				he_shell = true
 
 			[light_sources.settings.entities.kaleidoscope_nether]
 				blaze_heart_projectile = true
@@ -222,6 +257,9 @@ chunk_rebuild_scheduler = "culling"
 			[light_sources.settings.entities.create_mobile_packages]
 				robo_bee = true
 
+			[light_sources.settings.entities.createfirefightingadd]
+				handheld_nozzle_controller = true
+
 			[light_sources.settings.entities.touhou_little_maid]
 				throw_power_point = true
 				tombstone = true
@@ -246,6 +284,10 @@ chunk_rebuild_scheduler = "culling"
 				super_glue = true
 				crafting_blueprint = true
 				potato_projectile = true
+
+			[light_sources.settings.entities.kaleidoscope_tavern]
+				thrown_molotov = true
+				sit = true
 
 			[light_sources.settings.entities.create_sa]
 				vault_module = true
@@ -301,7 +343,12 @@ chunk_rebuild_scheduler = "culling"
 
 			[light_sources.settings.entities.kaleidoscope_chinesefood]
 				firecracker = true
+				yellow_croaker = true
 				kongming_lantern = true
+
+			[light_sources.settings.entities.trailandtales_delight]
+				crystal_wood_boat = true
+				crystal_wood_chest_boat = true
 
 			[light_sources.settings.entities.createdieselgenerators]
 				chemical_sprayer_projectile = true
@@ -320,6 +367,10 @@ chunk_rebuild_scheduler = "culling"
 				sculk_leech = true
 				angler_fish = true
 				sculk_snapper = true
+
+			[light_sources.settings.entities.automobility]
+				automobile = true
+				hitbox = true
 
 			[light_sources.settings.entities.lootr]
 				lootr_minecart = true
@@ -348,6 +399,9 @@ chunk_rebuild_scheduler = "culling"
 
 			[light_sources.settings.entities.tracks_in_bogs]
 				track_buggy = true
+
+			[light_sources.settings.entities.createphantom]
+				air_courier = true
 
 			[light_sources.settings.entities.offroad]
 				borehead_contraption_entity = true

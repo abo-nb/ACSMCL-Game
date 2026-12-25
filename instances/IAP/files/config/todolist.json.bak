@@ -59,7 +59,6 @@
     "hudProjectSource": "ALL",
     "hudStarredProjectIds": [],
     "lastActiveProjectIdsByNamespace": {
-      "local": "default-personal-project",
       "server_[fdfd_1a7f_bd80]_25565": "default-personal-project"
     },
     "projectSidebarWidth": 100
